@@ -11,6 +11,9 @@ STREGA sells leather jackets on Amazon US. Stock is made by MIMA Apparel (Lahore
 
 - "STREGA 3PL Inventory Tracker v2", ID `1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4`. Edit it in place.
 - The **Movement Log** tab is the only place stock moves are typed. One row per SKU per movement. The Movement Types are: Received at 3PL, Sent to Amazon FBA, Customer order (MCF / FBM), On the way to 3PL, Adjustment (+ / -). Product (column E) fills itself in.
+- Movement Log columns: A Date · B Shipment · C Movement Type · D SKU · E Product (auto) · F Units · G Amazon / Ref # · **H Carton no.** · I Notes. Column H holds the Pulse Fashion carton sticker number(s), e.g. "69, 70".
+- Carton numbers run on from one MIMA → 3PL shipment to the next: Ship 55 (sea) = 1–68, Ship 62 = 69–70, Ship 64 = 71–73, Ship 73 = 74–75. The next shipment starts at 76.
+- A new SKU must be added to **Stock by SKU** (insert a row inside its product block, copy the G:T formulas from a neighbouring row, renumber column A) before it can be logged.
 - **Stock by SKU** and **Summary** are formulas. Don't type over them, except the Summary shipments table and the yellow physical-count column.
 - FBM / MCF orders go in the log under Shipment "MCF / FBM orders", with the carrier tracking number in "Amazon / Ref #". If a different SKU is sent as a replacement, log the SKU that actually left the warehouse.
 - Customer returns go in the **Returns Log** tab, not the Movement Log.
