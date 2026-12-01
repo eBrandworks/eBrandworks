@@ -7,6 +7,12 @@ STREGA sells leather jackets on Amazon US. Stock is made by MIMA Apparel (Lahore
 - **Name: MUS Trading** (Chino, CA). It was called **TEXPERTS** until 30-Nov-2026 and changed its name then. Use "MUS Trading" in every sheet, label, checklist and email from now on; mention "formerly TEXPERTS" only where older records need it.
 - Documents made before the change (e.g. `STREGA_3PL_Dispatch_Checklist_220_units_2026-11-25.xlsx`) still say TEXPERTS. Leave them as they are; they are historical.
 
+## 3PL stock report (saved copy, standing permission)
+
+- `3PL_STOCK_REPORT.md` is the saved copy of the 3PL stock position: headline numbers, product lines, stock by SKU with carton locations, shipments and open items. Its first line under the title gives the "As of" date.
+- **Keep it current without asking** (the user gave standing permission on 1-Dec-2026). After every change Claude makes to the tracker sheet, re-read Summary, Stock by SKU and Cartons, rewrite the report in the same layout with the new "As of" date, then commit and push it in the same turn.
+- When asked about 3PL stock, read the live sheet first; the report can lag if someone edited the sheet directly. If the sheet differs from the report, answer from the sheet and refresh the report.
+
 ## 3PL inventory tracker (Google Sheet)
 
 - "STREGA 3PL Inventory Tracker v2", ID `1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4`. Edit it in place.
