@@ -138,7 +138,7 @@ Both cartons are 16 × 13 × 23 in.
 | 3PL Ship 04 | MUS Trading → FBA | picked up 27-Nov-26 | 220 | 21 cartons of Ship 55 | Amazon shipment ID TBC |
 | Ship 77 | MIMA → MUS Trading | dispatched 01-Dec-26 | 23 | 76–77 | **On the way**: FedEx 860006269840, due Mon 7-Dec |
 
-Next MIMA → 3PL shipment starts at **carton 78**. Cartons: 54 at MUS Trading, 21 sent to FBA, 2 on the way (77 in total).
+Ship 79 (37 pcs, packing list 7-Dec-2026) has carton labels 78–80 but is not in the tracker yet. Next MIMA → 3PL shipment starts at **carton 81**. Cartons: 54 at MUS Trading, 21 sent to FBA, 2 on the way (77 in total).
 
 ## Open items
 
