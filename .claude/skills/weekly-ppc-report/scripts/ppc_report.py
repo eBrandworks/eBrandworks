@@ -674,8 +674,9 @@ def build_pl(ws, w, lines, t, cur_row):
     banner(ws, 2, 2, 16, f"Profitability, Returns & Paid Efficiency by Product Line — {dm(s)} – {dm(e)} {e.year}",
            size=13, h="center", v="center", height=24)
     banner(ws, 3, 2, 16, w.get("pl_sources") or (
-        f"Sources: Sellerboard Order Items (sales, COGS, fees, refunds) + Sellerboard Campaigns export "
-        f"(spend, units, ad sales), both {sr}."), size=9, italic=True, bold=False, color=NAVY, fill=None,
+        f"Sources: Sellerboard Order Items (sales, COGS, fees, refunds) + "
+        f"{w.get('campaign_source') or 'Sellerboard Campaigns export'} "
+        f"(spend, {'purchases' if 'console' in (w.get('campaign_source') or '') else 'units'}, ad sales), both {sr}."), size=9, italic=True, bold=False, color=NAVY, fill=None,
         h="center", height=15)
     headers(ws, 5, 2, PL_HEADERS, 36)
 
@@ -1472,9 +1473,8 @@ def ingest_campaigns(path, notes):
         if spend == 0:
             skipped.append(name)
             continue
-        prefix = name.split("|")[0].strip().upper()
         ctype = (r.get("campaign type") or r.get("ad product") or r.get("type") or
-                 ("SD" if prefix.startswith("SD") else "SB" if prefix.startswith("SB") else "SP"))
+                 _type_from_name(name))
         util = _money(r.get(util_k)) if util_k else None
         if util is not None and util > 3:  # given as a percentage
             util = util / 100
@@ -1497,6 +1497,21 @@ def _br_date(r):
         return date(y + 2000 if y < 100 else y, m, dd)
     except ValueError:
         return None
+
+
+def _type_from_name(name):
+    """Ad type from a campaign name: 'SDI | ...' and 'SDVI-NewStyles' are SD, 'SBPC | ...' and
+    'Brand-SB-NewStyles' are SB, everything else SP. Looks at the first segment's tokens."""
+    prefix = name.split("|")[0].strip().upper()
+    tokens = [t for t in re.split(r"[^A-Z0-9]+", prefix) if t]
+    for t in tokens[:3]:
+        if t.startswith("SD"):
+            return "SD"
+        if t == "SB" or t.startswith("SBPC") or t.startswith("SBV") or (t.startswith("SB") and len(t) <= 4):
+            return "SB"
+        if t == "SP":
+            return "SP"
+    return "SP"
 
 
 def ingest_business_report_by_child(rows, notes):
@@ -1601,6 +1616,9 @@ def cmd_ingest(args):
                                  unit_session_pct=br["unit_session_pct"], returns_net_impact=net)
     out["product_lines"] = lines
     out["campaigns"] = camps
+    out["campaign_source"] = ("Amazon Ads console export"
+                              if any(n.startswith("Amazon Ads console export") for n in notes)
+                              else "Sellerboard Campaigns export")
     out["_ingest_notes"] = notes
     out["_colourway_split"] = split
     with open(args.out, "w", encoding="utf-8") as f:

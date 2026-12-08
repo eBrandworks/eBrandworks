@@ -27,6 +27,9 @@ Use them for shape only, and never as a starting draft. Keys that start with `_`
     "ppc_orders": 13, "clicks": 816
   },
 
+  "campaign_source": "Amazon Ads console export",  // set by ingest; names the campaign export on the
+                                                // Profitability tab's Sources line (or override it with "pl_sources")
+
   "product_lines": [                            // Sellerboard Order Items, grouped by line
     {"name": "Men's Bomber", "units": 27, "sales": 4025.48, "cogs": 1566, "fees": 917.99,
      "refunds": 5, "refund_cost": 322.73,

@@ -113,8 +113,11 @@ archived). A campaign paused after spending therefore still shows its spend, and
 keeps it. Don't treat absence from an all-states export as "paused": if a campaign isn't
 there, it didn't exist.
 
-The 8 Dec console export (`Campaign_Dec_8_2026.csv`, used for 9–15 Nov) dropped the `Type`
-column and added `Portfolio`. ingest then reads the type from the name prefix. Budgets
+The 8 Dec console export (`Campaign_Dec_8_2026.csv`, used for 9–15 Nov and again, a different
+file with the same name, for 16–22 Nov) dropped the `Type` column and added `Portfolio`.
+ingest then reads the type from the first tokens of the name: `SDI |` and `SDVI-…` are SD,
+`SBPC |`, `SB-…` and `Brand-SB-…` are SB. Two exports can share a file name, so check the
+figures differ from last week's before using one. Budgets
 are as at the pull date, which can be weeks after the report week, so say "budgets as at
 <pull date>" and don't use them to judge that week's pacing. Campaigns launched after the
 week (e.g. Brand-SB-NewStyles and SDVI-NewStyles, 19 Nov) appear with $0 spend and are
