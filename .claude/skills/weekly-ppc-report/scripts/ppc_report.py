@@ -55,6 +55,11 @@ DEFAULT_SUBTITLE = ("Account level (all STREGA ASINs) | Prepared by: Yasir — B
 # Campaign name -> product line. First match wins, so women's lines come before
 # men's (a bare "men's bomber" pattern would also match inside "Women's Bomber").
 LINE_PATTERNS = [
+    # Multi-product brand campaigns (launched 19 Nov): never charge them to one line
+    (r"new\s*styles", "Brand (multi-product)"),
+    # Its ad sales on 23-29 Nov ($257.85) equalled the two Heritage Patchwork orders exactly;
+    # mapping inferred, not confirmed by Yasir. Must come before the plain "quilted" rule.
+    (r"quilted\s*&\s*premium", "Men's Heritage Patchwork"),
     (r"women'?s?\s+moto", "Women's Moto"),
     (r"women'?s?\s+(oversized|cropped)", "Women's Oversized Cropped"),
     (r"women'?s?\s+bomber|\bWBJ\b", "Women's Bomber"),
@@ -1262,6 +1267,9 @@ def cmd_extract(args):
 SKU_LINES = [
     (r"^MBJBL", "Men's Bomber", "Black"), (r"^MBJB", "Men's Bomber", "Brown"),
     (r"^MB-AGray", "Men's Bomber", "Antique Grey"),
+    # A2 flight bomber (shirt collar, new 24 Nov): same parent ASIN as Men's Bomber but a different jacket
+    (r"^MB-A2-Cognac", "Men's A2 Bomber", "Cognac"), (r"^MB-A2-A\.?Brown", "Men's A2 Bomber", "Distressed Brown"),
+    (r"^MB-A2", "Men's A2 Bomber", ""),
     (r"^WBikerJB", "Women's Moto", "Black"), (r"^WBikerBR", "Women's Moto", "Brown"),
     (r"^WBiker", "Women's Moto", ""),
     (r"^MLVBR", "Men's Puffer Vest", "Brown"), (r"^MLVB", "Men's Puffer Vest", "Black"),
@@ -1270,7 +1278,8 @@ SKU_LINES = [
     (r"^MCLJ", "Men's Classic Collar", "Black"),
     (r"^WOver", "Women's Oversized Cropped", "Black"),
     (r"^MBikerBL", "Men's Cafe Racer", "Black"), (r"^MBiker", "Men's Cafe Racer", ""),
-    (r"^MVest-Cognac", "Men's Puffer Vest", "Cognac"), (r"^MVest", "Men's Puffer Vest", ""),
+    (r"^MVest-Cognac", "Men's Puffer Vest", "Cognac"), (r"^MVestB-AGray", "Men's Puffer Vest", "Antique Grey"),
+    (r"^MVest", "Men's Puffer Vest", ""),
     (r"^W-BikerDChoc", "Women's Cropped Moto", "Dark Chocolate"),
     (r"^W-BikerCognac", "Women's Cropped Moto", "Cognac"),
     (r"^W-BikerAGray", "Women's Cropped Moto", "Antique Grey"), (r"^W-BikerCapri", "Women's Cropped Moto", "Capri Blue"),
@@ -1286,6 +1295,7 @@ TITLE_LINES = [
     (r"women.*(oversized|cropped)", "Women's Oversized Cropped"),
     (r"women.*(motorcycle|biker|moto)", "Women's Moto"),
     (r"women.*bomber", "Women's Bomber"),
+    (r"\bA2\b.*(flight|bomber)", "Men's A2 Bomber"),
     (r"\bmen.*bomber", "Men's Bomber"),
     (r"classic collar", "Men's Classic Collar"),
     (r"cafe racer", "Men's Cafe Racer"),

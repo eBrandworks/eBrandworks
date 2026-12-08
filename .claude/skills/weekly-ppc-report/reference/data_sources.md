@@ -68,6 +68,8 @@ and ingest handles that.
   | `W-BikerDChoc` / `W-BikerCognac` / `W-BikerAGray` | Women's Cropped Moto, Dark Chocolate / Cognac / Antique Grey (new 28 Oct – 6 Nov; label to confirm) |
   | `Mlama` | Men's Heritage Patchwork (FBM, new 28 Oct; label to confirm) |
   | `W-BikerCapri` | Women's Cropped Moto, Capri Blue (first sale 9–15 Nov; label to confirm) |
+  | `MB-A2-Cognac` / `MB-A2-A.Brown` | Men's A2 Bomber, Cognac / Distressed Brown (new 24 Nov; shares the Men's Bomber parent ASIN but is a different jacket; label to confirm) |
+  | `MVestB-AGray` | Men's Puffer Vest, Antique Grey (new 28 Nov; label to confirm) |
   | `MZeg` | Men's Zeg, the stand-collar jacket (new 9–15 Nov; label to confirm). Its title says "Bomber Style", so it must map by SKU, never by title |
   | `FBM-<sku>` | Merchant-fulfilled copy of an FBA SKU. It maps to the same line; its COGS ($40) and $15 shipping differ from FBA |
 
@@ -117,7 +119,10 @@ The 8 Dec console export (`Campaign_Dec_8_2026.csv`, used for 9–15 Nov and aga
 file with the same name, for 16–22 Nov) dropped the `Type` column and added `Portfolio`.
 ingest then reads the type from the first tokens of the name: `SDI |` and `SDVI-…` are SD,
 `SBPC |`, `SB-…` and `Brand-SB-…` are SB. Two exports can share a file name, so check the
-figures differ from last week's before using one. Budgets
+figures differ from last week's before using one. Campaign names map to lines through
+`LINE_PATTERNS`: anything with "NewStyles" is `Brand (multi-product)`, and "Men's Quilted &
+Premium" is charged to Heritage Patchwork (its 23–29 Nov ad sales equalled the two
+Heritage Patchwork orders exactly; Yasir to confirm). Budgets
 are as at the pull date, which can be weeks after the report week, so say "budgets as at
 <pull date>" and don't use them to judge that week's pacing. Campaigns launched after the
 week (e.g. Brand-SB-NewStyles and SDVI-NewStyles, 19 Nov) appear with $0 spend and are
