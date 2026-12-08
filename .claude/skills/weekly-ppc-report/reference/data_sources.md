@@ -47,7 +47,14 @@ and ingest handles that.
 - **Price events**: ingest prints daily units, sales and average price, plus the units sold
   below each line's top price in the week. A two-day dip in average price with a unit
   spike (6–7 Oct 2026: 69 of 107 units at about $118) is a deal. Report sales and
-  conversion with that context.
+  conversion with that context. The top price is not always the old list price: from
+  Thu 3 Dec 2026 Men's Bomber, vests and the A2 Cognac sold at $154.69, above the
+  November $149.95 list, so a week can be "below reference" on most units without a deal.
+  Compare the reference with the previous full-price week before calling a discount.
+- **Unshipped FBA orders several days old** are the stock-out signal. Split them by order
+  date: units 1–3 days old at the pull are normal, while older ones in the same sizes as a
+  jump in FBM units (30 Nov – 6 Dec: 12 FBA units from 30 Nov – 3 Dec, 45 FBM units) mean
+  FBA is short and the 3PL is covering.
 - **`amzn.gr.<SKU>-…`** is an Amazon Grade & Resell sale: a returned unit resold, with no
   COGS. Count it in its line and mention it.
 - ingest maps each SKU to a product line by prefix (`SKU_LINES` in the script), with a
@@ -71,7 +78,7 @@ and ingest handles that.
   | `MB-A2-Cognac` / `MB-A2-A.Brown` | Men's A2 Bomber, Cognac / Distressed Brown (new 24 Nov; shares the Men's Bomber parent ASIN but is a different jacket; label to confirm) |
   | `MVestB-AGray` | Men's Puffer Vest, Antique Grey (new 28 Nov; label to confirm) |
   | `MZeg` | Men's Zeg, the stand-collar jacket (new 9–15 Nov; label to confirm). Its title says "Bomber Style", so it must map by SKU, never by title |
-  | `FBM-<sku>` | Merchant-fulfilled copy of an FBA SKU. It maps to the same line; its COGS ($40) and $15 shipping differ from FBA |
+  | `FBM-<sku>` | Merchant-fulfilled copy of an FBA SKU, also written `FBM- <sku>` with a space (stripped since the 30 Nov – 6 Dec pack). It maps to the same line. Its COGS matched FBA in 30 Nov – 6 Dec ($58 for Men's Bomber; $40 in earlier weeks) and it carries about $15 shipping instead of FBA fees. FBM orders can also carry the plain FBA SKU (7 WBikerJB-M units in 30 Nov – 6 Dec): the channel is the last field of the Order number, so count FBM from there, not from the SKU |
 
   Never map on the word "Quilted": the bomber has a quilted lining and the vest is a
   quilted puffer.

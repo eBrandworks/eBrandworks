@@ -1334,7 +1334,7 @@ def _money(v):
 
 
 def sku_line(sku, title):
-    base = re.sub(r"^(amzn\.gr\.|FBM-)", "", sku or "", flags=re.I)  # Grade & Resell / merchant-fulfilled copies
+    base = re.sub(r"^(amzn\.gr\.|FBM-\s*)", "", (sku or "").strip(), flags=re.I)  # Grade & Resell / merchant-fulfilled copies ("FBM- MBJBL-XL" seen 3 Dec)
     for pat, line, colour in SKU_LINES:
         if re.match(pat, base, re.I):
             return line, colour
