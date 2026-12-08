@@ -1,0 +1,367 @@
+{
+  "week": {
+    "start": "2026-10-19",
+    "end": "2026-10-25"
+  },
+  "account": {
+    "sessions": 5013,
+    "page_views": null,
+    "unit_session_pct": 0.0211,
+    "returns_net_impact": -1121.85
+  },
+  "product_lines": [
+    {
+      "name": "Men's Bomber",
+      "units": 70,
+      "sales": 10421.8,
+      "cogs": 3944.0,
+      "fees": 2424.71,
+      "refunds": 10,
+      "refund_cost": 691.78
+    },
+    {
+      "name": "Men's Puffer Vest",
+      "units": 23,
+      "sales": 3348.93,
+      "cogs": 1288.0,
+      "fees": 806.92,
+      "refunds": 1,
+      "refund_cost": 50.46
+    },
+    {
+      "name": "Women's Moto",
+      "units": 9,
+      "sales": 1259.55,
+      "cogs": 583.0,
+      "fees": 287.8,
+      "refunds": 4,
+      "refund_cost": 247.5,
+      "verdict": "Marginal — 28.5%; 4 of 5 Black returned",
+      "verdict_tone": "amber"
+    },
+    {
+      "name": "Women's Bomber",
+      "units": 3,
+      "sales": 407.85,
+      "cogs": 165.0,
+      "fees": 96.5,
+      "refunds": 2,
+      "refund_cost": 132.11,
+      "verdict": "Marginal — 30.0%; line lost $189.47",
+      "verdict_tone": "amber"
+    },
+    {
+      "name": "Men's Classic Collar",
+      "units": 1,
+      "sales": 169.95,
+      "cogs": 55.0,
+      "fees": 37.4,
+      "refunds": 0,
+      "refund_cost": 0.0,
+      "verdict": "No ad spend — 45.6% CM",
+      "verdict_tone": "grey"
+    },
+    {
+      "name": "Men's Quilted",
+      "units": 0,
+      "sales": 0.0,
+      "cogs": 0.0,
+      "fees": 0.0,
+      "refunds": 0,
+      "refund_cost": 0.0,
+      "verdict": "Not serving — $0.61 spent",
+      "verdict_tone": "grey"
+    }
+  ],
+  "campaigns": [
+    {
+      "name": "SP | Men's Bomber Leather Jacket | KW | Lumian",
+      "type": "SP",
+      "status": "Delivering",
+      "daily_budget": 25.0,
+      "utilisation": null,
+      "spend": 307.86,
+      "clicks": 315,
+      "orders": 8,
+      "sales": 1177.11,
+      "product_line": "Men's Bomber"
+    },
+    {
+      "name": "SP | Women's Moto Leather Jacket (Black) | Exact 6 KW's | Yasir",
+      "type": "SP",
+      "status": "Delivering",
+      "daily_budget": 30.0,
+      "utilisation": null,
+      "spend": 171.05,
+      "clicks": 165,
+      "orders": 2,
+      "sales": 279.9,
+      "product_line": "Women's Moto"
+    },
+    {
+      "name": "SP | Men's Leather Puffer Vest | Auto | Lumian",
+      "type": "SP",
+      "status": "Delivering",
+      "daily_budget": 35.0,
+      "utilisation": null,
+      "spend": 159.28,
+      "clicks": 230,
+      "orders": 10,
+      "sales": 1447.32,
+      "product_line": "Men's Puffer Vest"
+    },
+    {
+      "name": "SP | Women's Bomber Leather Jacket | KW | Lumian",
+      "type": "SP",
+      "status": "Delivering",
+      "daily_budget": 25.0,
+      "utilisation": null,
+      "spend": 119.73,
+      "clicks": 159,
+      "orders": 4,
+      "sales": 543.8,
+      "product_line": "Women's Bomber"
+    },
+    {
+      "name": "SDI | Men's Bomber Leather Jacket | Brand | Views Remarketing | VCPM | Lumian",
+      "type": "SD",
+      "status": "Delivering",
+      "daily_budget": 20.0,
+      "utilisation": null,
+      "spend": 58.61,
+      "clicks": 73,
+      "orders": 11,
+      "sales": 1626.96,
+      "product_line": "Men's Bomber"
+    },
+    {
+      "name": "SP | Women's Bomber Leather Jacket | Auto | Lumian",
+      "type": "SP",
+      "status": "Delivering",
+      "daily_budget": 18.0,
+      "utilisation": null,
+      "spend": 42.31,
+      "clicks": 102,
+      "orders": 1,
+      "sales": 135.95,
+      "product_line": "Women's Bomber"
+    },
+    {
+      "name": "Campaign for MSKU WBJ-L",
+      "type": "SP",
+      "status": "Paused",
+      "daily_budget": 6.0,
+      "utilisation": null,
+      "spend": 41.67,
+      "clicks": 56,
+      "orders": 0,
+      "sales": 0.0,
+      "product_line": "Women's Bomber"
+    },
+    {
+      "name": "SDI | Men's Leather Puffer Vest | Brand | Views Remarketing | VCPM | Lumian",
+      "type": "SD",
+      "status": "Delivering",
+      "daily_budget": 18.0,
+      "utilisation": null,
+      "spend": 39.25,
+      "clicks": 32,
+      "orders": 5,
+      "sales": 730.69,
+      "product_line": "Men's Puffer Vest"
+    },
+    {
+      "name": "SDI | Women's Moto Leather Jacket | Brand | Views Remarketing | VCPM | Lumian",
+      "type": "SD",
+      "status": "Delivering",
+      "daily_budget": 20.0,
+      "utilisation": null,
+      "spend": 36.03,
+      "clicks": 44,
+      "orders": 1,
+      "sales": 139.95,
+      "product_line": "Women's Moto"
+    },
+    {
+      "name": "SP | Women's Moto Leather Jacket (Brown) | Exact 5 KW's | Yasir",
+      "type": "SP",
+      "status": "Delivering",
+      "daily_budget": 20.0,
+      "utilisation": null,
+      "spend": 32.27,
+      "clicks": 43,
+      "orders": 3,
+      "sales": 419.85,
+      "product_line": "Women's Moto"
+    },
+    {
+      "name": "SP | Men's Bomber Leather Jacket | Phrase 1 KW | Yasir",
+      "type": "SP",
+      "status": "Delivering",
+      "daily_budget": 20.0,
+      "utilisation": null,
+      "spend": 1.0,
+      "clicks": 1,
+      "orders": 0,
+      "sales": 0.0,
+      "product_line": "Men's Bomber"
+    },
+    {
+      "name": "SP | Men's Quilted & Premium Jacket | 6 Exact KW | Yasir",
+      "type": "SP",
+      "status": "Delivering",
+      "daily_budget": 12.0,
+      "utilisation": null,
+      "spend": 0.61,
+      "clicks": 1,
+      "orders": 0,
+      "sales": 0.0,
+      "product_line": "Men's Quilted"
+    }
+  ],
+  "_ingest_notes": [
+    "Order Items: 106 units sold in the week; 17 refunds processed and 11 refund adjustment rows without a refund count; net refund impact $-1,121.85",
+    "Refund cost: gross losses $1,121.85, credits +$0.00 ([])",
+    "25 of this week's units are already marked Return in Sellerboard: amzn.gr.MBJBL-L-Vriam7t-wn-waWuTg51JW-LN, MBJB-M, WBikerJB-XXL, MBJBN-XXL, MBJB-L, MLVBR-3XL, MBJB-L, WBikerJB-L, WBikerJB-M, MBJBL-XXL, MBJB-S, MBJBN-XXL, MBJB-L, WBikerJB-M, MBJBL-XL, MBJB-XL, WBJ-M, MBJB-S, MBJBL-M, MBJBN-XXL, MBJB-L, MLVB-3XL, MBJBL-XL, MBJB-S, WBikerBR-L",
+    "amzn.gr.MBJBL-L-Vriam7t-wn-waWuTg51JW-LN sold at $127.46 (Grade & Resell, COGS 0.00)",
+    "amzn.gr.MBJB-XL-GZ_uwYuTcL-FClej-49qz-LN sold at $127.46 (Grade & Resell, COGS 0.00)",
+    "2 zero-price shipment(s) (replacements?) counted for COGS/fees only, not as units or sales: ['WBikerJB-S (2026-10-23) COGS 53.00', 'WBikerJB-M (2026-10-23) COGS 53.00']",
+    "2 of 104 units (excluding Grade & Resell) sold more than $1 below their listing's reference price (highest price sold at least twice this week, per SKU family; a listing selling at one price can't show a discount here) — MBJB: ref $149.95, low $135.23; MLVBR: ref $148.95, low $128.27; MBJBN: ref $149.95; WBikerJB: ref $139.95; WBikerBR: ref $139.95; MLVB: ref $148.95; MBJBL: ref $149.95; MVest-Cognac: ref $134.89; WBJ: ref $135.95; MB-AGray: ref $134.95; MCLJ: ref $169.95",
+    "Daily units / sales / avg price: Mon 19 Oct 14 / $2,055.81 / $146.84; Tue 20 Oct 19 / $2,810.33 / $147.91; Wed 21 Oct 11 / $1,593.28 / $144.84; Thu 22 Oct 19 / $2,802.99 / $147.53; Fri 23 Oct 17 / $2,507.09 / $147.48; Sat 24 Oct 14 / $2,079.24 / $148.52; Sun 25 Oct 12 / $1,759.34 / $146.61",
+    "Campaign export has no Units column; PPC orders use 'purchases'",
+    "Campaign export has no budget-utilisation column; utilisation left blank",
+    "Amazon Ads console export: the file does not state its date range; confirm it was exported for the report week. Budgets and states are as at the export date; it includes Archived, Enabled, Paused campaigns, so a campaign paused mid-week still shows its spend",
+    "Paused/archived at the pull but spent in the week (kept): ['Campaign for MSKU WBJ-L']",
+    "Left out 53 campaign(s) with $0 spend: [\"SP | Men's Quilted | Non | Self Targeted Expanded ASIN | Lumian\", \"SP | Men's Quilted | Non | Exact | Lumian\", \"SP | Men's Quilted | Non | Phrase | Lumian\", \"SP | Men's Quilted | Non | Auto | Lumian\", \"SP | Men's Quilted | Non | Related Keywords | Lumian\", 'SBPC | Best Sellers | Non | Themes - Landing Page | Lumian', \"SP | Women's Moto Leather Jacket | Phrase | Lumian\", 'SBPC | Prime Day Deals | Phrase | Best Keywords | Lumian', \"STREGA | SP | Men's Quilted | Exact Performance\", \"SP | Women's Moto Leather Jacket (Brown) | Exact ASIN | Yasir\", \"SP | Women's Moto Leather Jacket (26th Oct) | Spanish Exact 5 KW's | Yasir\", \"SP | Men's Bomber  | 4 Exact KW | Yasir (28th Oct)\", 'SP | Auto Women Bomber UD', 'SP | Auto Womens Blazer UD', 'SP Auto Women Bomber UD - US to MX', 'SP | Auto Women Moto UD', 'SP | Auto Mens Puffer DO', 'SP | Auto Mens Bomber UD', 'Brand Ad Mens PP', 'SD Mens Bomber PP Conv', 'Mens Brand Ad $200', 'SP | Manual Mens Bomber DO', 'SP | M Quilted | Auto UD', 'SP | M Collar Auto DO', 'SB-Video M Bomber', 'SB Mens jackets Broad', '[ProductAI] US-Lumian-SP-KW-Sep192025', '[ProductAI] US-Lumian-SP-Auto-Sep192025', '[ProductAI] US-Lumian-SP-PAT-Sep192025', 'SP | Puffer Vest Men  |  Test Campaign  |  Exact', \"SP | Men's Leather Puffer Vest | Exact ASIN | Lumian\", \"SP | Men's Leather Puffer Vest | KW | Lumian\", \"SP | Women's Moto Leather Jacket | Auto | Lumian\", \"SP | Women's Moto Leather Jacket | Best Performing Keywords | Lumian\", \"SP | Women's Moto Leather Jacket | Exact ASIN | Lumian\", \"SP | Men's Bomber Leather Jacket | Auto\", \"SP | Men's Bomber Leather Jacket | Exact ASIN | Lumian\", \"SP | Women's Leather Blazer | Auto | Lumian\", \"SP | Women's Leather Blazer | Exact ASIN | Lumian\", \"SP | Women's Leather Blazer | KW | Lumian\", \"SP | Men's Biker Leather Jacket (Quilted) | Exact ASIN | Lumian\", \"SP | Men's Biker Leather Jacket (Quilted) | Auto | Lumian\", \"SP | Men's Biker Leather Jacket (Quilted) | KW | Lumian\", \"SP | Women's Bomber Leather Jacket | Exact ASIN | Lumian\", 'SP | MZeg | KW | Lumian', 'SP | MZeg | Exact ASIN | Lumian', 'SP | MZeg | Auto | Lumian', 'SP | Women Oversized | Auto | Lumian', 'SP | Women Oversized | Exact ASIN | Lumian', 'SP | Women Oversized | KW | Lumian', 'Prime Big Day Deal 2026 | Men', 'Prime Big Day Deal 2026 | Women', 'Prime Big Day Deal 2026 | Men Bomber']",
+    "Business Report is by day: summed 7 daily rows for Mon 19 Oct – Sun 25 Oct (our own Mon–Sun week, so no one-day offset this time): sessions 5,013, units 106; Unit Session % = units ÷ sessions = 2.11%",
+    "Business Report has no Page Views column; page views left blank"
+  ],
+  "_colourway_split": [
+    {
+      "line": "Men's Bomber",
+      "colourway": "Brown",
+      "units": 54,
+      "sales": 8060.09,
+      "refunds": 4,
+      "refund_cost": 305.25,
+      "returned_in_week": 12
+    },
+    {
+      "line": "Men's Bomber",
+      "colourway": "Black",
+      "units": 15,
+      "sales": 2226.76,
+      "refunds": 6,
+      "refund_cost": 386.53,
+      "returned_in_week": 5
+    },
+    {
+      "line": "Women's Bomber",
+      "colourway": "Black",
+      "units": 3,
+      "sales": 407.85,
+      "refunds": 2,
+      "refund_cost": 132.11,
+      "returned_in_week": 1
+    },
+    {
+      "line": "Men's Puffer Vest",
+      "colourway": "Black",
+      "units": 9,
+      "sales": 1340.55,
+      "refunds": 0,
+      "refund_cost": 4.79,
+      "returned_in_week": 1
+    },
+    {
+      "line": "Men's Puffer Vest",
+      "colourway": "Brown",
+      "units": 10,
+      "sales": 1468.82,
+      "refunds": 1,
+      "refund_cost": 45.67,
+      "returned_in_week": 1
+    },
+    {
+      "line": "Women's Moto",
+      "colourway": "Black",
+      "units": 5,
+      "sales": 699.75,
+      "refunds": 3,
+      "refund_cost": 179.58,
+      "returned_in_week": 4
+    },
+    {
+      "line": "Women's Moto",
+      "colourway": "Brown",
+      "units": 4,
+      "sales": 559.8,
+      "refunds": 1,
+      "refund_cost": 67.92,
+      "returned_in_week": 1
+    },
+    {
+      "line": "Men's Puffer Vest",
+      "colourway": "Cognac",
+      "units": 4,
+      "sales": 539.56,
+      "refunds": 0,
+      "refund_cost": 0.0,
+      "returned_in_week": 0
+    },
+    {
+      "line": "Men's Bomber",
+      "colourway": "Antique Grey",
+      "units": 1,
+      "sales": 134.95,
+      "refunds": 0,
+      "refund_cost": 0.0,
+      "returned_in_week": 0
+    },
+    {
+      "line": "Men's Classic Collar",
+      "colourway": "Black",
+      "units": 1,
+      "sales": 169.95,
+      "refunds": 0,
+      "refund_cost": 0.0,
+      "returned_in_week": 0
+    }
+  ],
+  "pl_note": "Note: Men’s Bomber includes the first Antique Grey unit and 2 Grade & Resell units; Men’s Puffer Vest includes the first 4 Cognac units. All 4 Cognac orders and the Antique Grey order were still unshipped at the 11 Nov pull. COGS includes two $0 replacement shipments of Women’s Moto Black ($106.00).",
+  "campaign_subtitle": "Latest week 19–25 Oct highlighted (Amazon Ads console export pulled 11 Nov: budgets and states as at 11 Nov, no utilisation column). GAP REMAINS: 13 Jul – 13 Sep (nine weeks) still missing. Red = zero sales. Green = 4x ROAS or better.",
+  "data_note": "This pack was written on 11 Nov, after 26 Oct – 1 Nov, to fill the week that had gone unreported. Sales, orders, COGS, fees and refunds from the Sellerboard Order Items export (19–25 Oct, pulled 11 Nov): 106 units, including 2 Grade & Resell units and 5 orders still unshipped at the pull (all new listings: 4 Cognac vests and 1 Antique Grey Men’s Bomber); two $0 replacement shipments of Women’s Moto Black count for COGS only; 17 refunds plus 11 return adjustments processed in the week. PPC figures from the Amazon Ads console campaign export pulled 11 Nov, taken as 19–25 Oct: it lists enabled, paused and archived campaigns, so Campaign for MSKU WBJ-L (paused later) shows its $41.67; budgets and states are as at 11 Nov, not as they were during the week; there is no utilisation column (left blank) and PPC Orders uses Purchases. Pulled 17 days after the week, its attribution is complete. Sessions and Unit Session % from the Business Report by day: the seven rows for Mon 19 – Sun 25 Oct are summed, so there is no one-day offset; that export has no Page Views or Unit Session Percentage column, so page views are blank and Unit Session % is Units Ordered ÷ Sessions = 106 ÷ 5,013 = 2.11%.",
+  "summary": [
+    "THE GATE HELD FOR A THIRD CONSECUTIVE WEEK, AND THE STAGE 2 TEST WAS MET. Unit Session % was 2.11% and click-to-order 3.69%; Sponsored Products alone converted 2.61% of clicks. Sponsored Products ACOS was 21.9%, inside the ≤ 25% condition set for releasing Stage 2. 5–11, 12–18 and 19–25 Oct have now all cleared.",
+    "Targets set on 19 Oct: 3 met, 3 missed, 2 unconfirmed. Met — both gate conditions, SP ACOS ≤ 25% (21.9%) and account ACOS ≤ 22% (15.5%). Missed — zero-return spend under $30 ($43.28), spend $600–700 for Stage 1 ($1,009.67) and Women’s Bomber spend ≤ $63 ($203.71). Unconfirmed — Men’s Bomber reason codes and the size chart.",
+    "Record week, at full price: $15,608.08 on 106 units, +41.4% sales and +41.3% units week-on-week, and 13.4% above the Prime Big Deal Days week ($13,759.29). Only 2 of 104 units (excluding Grade & Resell) sold below their listing’s usual price, and AOV held at $147.25. Men’s Bomber sold 70 units, 54 of them Brown. The last four weeks took $49,819.81 against $20,255.97 in the four before (+146.0%).",
+    "Spend ran past both stages, and it paid. Spend was $1,009.67 (+25.2%), against about $630 a week for Stage 1 and $810 for Stage 2. Account ACOS fell to 15.5% from 18.6%, ROAS rose to 6.44x and TACOS fell to 6.47%, each second-best of the period. Sponsored Products spent $875.78 for 28 orders and $4,003.93 (21.9%, from 29.9%); Sponsored Display $133.89 for 17 orders and $2,497.60 (5.4%). Men’s Bomber KW ran at about $44 a day for 8 orders (3.82x), Puffer Vest Auto returned 10 orders at 9.09x, Women’s Bomber KW 4.54x and Brown Exact 5 KW 13.01x (3 orders on $32.27).",
+    "Organic orders were 61, the second-best of the period, but PPC orders rose 50% to 45, so organic share slipped to 57.5% from 60.0%, under the 60% goal.",
+    "Profit was the best of the period. Contribution before advertising was $5,919.75 (37.9%); after $1,121.85 of returns and $1,009.67 of ad spend, net profit was $3,788.23, a 24.3% net margin, against $1,786.22 and 16.2% the week before (+112.1%). Higher contribution added $1,586.81 and lighter returns $618.43; higher spend took $203.23.",
+    "Women’s Moto Black showed the warning sign. Black Exact 6 KW spent $171.05 (about $24 a day) for 2 orders, 1.64x; the following week, at $30 a day, it returned nothing. Moto Black sold 5 units, and 4 of them were already marked as returns by 11 Nov. Brown sold 4 and its campaign returned 13.01x.",
+    "Women’s Bomber lost money. It sold 3 units for $407.85 on $203.71 of ad spend (20.2% of all spend). Campaign for MSKU WBJ-L spent $41.67 for nothing and has since been paused; Women’s Bomber Auto returned 1 order (3.21x). After 2 refunds ($132.11) and advertising, the line lost $189.47.",
+    "Returns eased but stayed above ad spend. 17 refunds were processed at a net $1,121.85 — 1.11x ad spend, down from 2.2x — 11 of them on Prime Big Deal Days orders. By order week, 28 Sep – 4 Oct orders are 27.5% refunded, 5–11 Oct 26.2%, 12–18 Oct 14.7% so far, and 19–25 Oct orders already 23.6% (25 of 106) by 11 Nov. Five of this week’s refunds repeat a refund already recorded for the same order in 12–18 Oct ($367.23); if they are duplicates, net profit was $4,155.46.",
+    "The new listings are not shipping. The first 4 Cognac vest orders ($539.56) and the first Antique Grey Men’s Bomber ($134.95) were still unshipped when the export was pulled on 11 Nov, 17–20 days after they were placed.",
+    "Bottom line for Director. This was the best week of the period on sales, profit and efficiency, at full price, and it is the week that justified the move beyond Stage 2. It also carried the two problems that showed up in force the following week: Women’s Moto Black converting poorly with heavy returns, and new listings taking orders they cannot ship."
+  ],
+  "recommendations": [
+    "THIS PACK IS A BACKFILL — ACT ON THE 26 OCT – 1 NOV PACK (owner: Yasir). It was written on 11 Nov to complete the record. The recommendations below record what this week showed and are carried, with current dates, in the 26 Oct – 1 Nov pack.",
+    "RECORD THAT SPEND OUTRAN THE STAGES, AND THAT THE STAGE 2 TEST WAS MET (owner: Director). Spend was $1,009.67 against Stage 1’s $630 and Stage 2’s $810, with SP ACOS 21.9% and both gate conditions cleared. The scale-up was justified on the numbers but ran without sign-off; the ceiling is set in the next pack.",
+    "WOMEN’S MOTO BLACK EXACT 6 KW: 1.64x HERE, ZERO NEXT WEEK (owner: PPC). On the two-week ladder it sat at 30.9%, the hold band, while its budget was raised to $30 a day. Pull its search terms for 19 Oct – 1 Nov.",
+    "WOMEN’S BOMBER: KEEP MSKU WBJ-L PAUSED; DECIDE ON THE AUTO CAMPAIGN (owner: PPC). MSKU spent $41.67 for nothing before it was paused. Women’s Bomber Auto sits at 59.3% ACOS over 12–25 Oct (halve-or-pause band) and returned nothing the following week.",
+    "CHECK THE REPEAT REFUNDS (owner: Brand). Seven orders now carry a refund in two different weeks’ exports: $96.29 in 12–18 Oct and $367.23 in this week (orders 114-7216811-7566604, 113-6528000-5118621, 113-0633047-3392257, 112-2899065-7641861 and 111-5703983-8303448). Confirm in Sellerboard whether each is a second, genuine refund or a duplicate record.",
+    "SHIP THE NEW LISTINGS (owner: Brand). Cognac vest and Antique Grey Men’s Bomber orders from 22 Oct onwards were unshipped at 11 Nov. Check FBA inventory and inbound for MVest-Cognac and MB-AGray before the orders cancel.",
+    "PUBLISH THE STREGA SIZE CHART — TENTH CARRY-FORWARD (status unconfirmed since 27 Sep). 19–25 Oct orders are already 23.6% returned, and Black Men’s Bomber is 5 of 15.",
+    "TARGETS. Superseded: the 26 Oct – 1 Nov pack carries the current targets. For the record, the week met 3 of the 8 targets set on 19 Oct."
+  ],
+  "what_this_means": [
+    "Net profit for the week was $3,788.23 on $15,608.08 of sales — a 24.3% net margin, against $1,786.22 and 16.2% the week before (+112.1%). Higher contribution added $1,586.81, lighter returns $618.43, and higher spend took $203.23.",
+    "Break-even ACOS is 37.9% before returns and 30.7% fully loaded. Account ACOS was 15.5%, 15.2 points inside; excluding Women’s Bomber it is 13.8%.",
+    "Sponsored Products against Sponsored Display: SP spent $875.78 for $4,003.93 (21.9% ACOS); SD spent $133.89 for $2,497.60 (5.4%). By line, SP ACOS was Puffer Vest 11.0%, Men’s Bomber 26.2%, Women’s Moto 29.1% and Women’s Bomber 30.0%.",
+    "Women’s Bomber lost $189.47 after refunds and advertising: $146.35 of contribution, less $132.11 of refunds and $203.71 of ad spend.",
+    "Returns cost $1,121.85 net against $1,009.67 of ad spend — 1.11x. 17 refunds against 106 units reads as 16.0%, but all 17 were on orders from 28 Sep – 18 Oct, 11 of them from the Prime Big Deal Days week.",
+    "Returns reconciliation: 17 refunds and 11 return adjustments, with no credits, for a net $1,121.85. $367.23 of it may repeat refunds already recorded in 12–18 Oct.",
+    "Unshipped at the 11 Nov pull: 4 Cognac vests and 1 Antique Grey Men’s Bomber, $674.51 of this week’s sales.",
+    "Caveat: budgets in the campaign export are as at 11 Nov, not as they were during the week. COGS are Sellerboard’s per-unit figures ($53–$58); re-verify against Mima’s landed cost."
+  ]
+}
