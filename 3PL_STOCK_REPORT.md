@@ -184,7 +184,7 @@ Next MIMA → 3PL shipment starts at **carton 83**. Cartons: 48 at MUS Trading, 
 4. Amazon shipment ID for 3PL Ship 04 (220 pcs).
 5. MUS Trading to count cartons 50, 56 and 68. The marks differ from the packing list for MBJBL-L/XL (±3), MBJB-L/XL (±3) and MLVBR-XL/XXL (±8); after the count, add Adjustment rows.
 6. Cartons for 5 FBM orders with no carton noted: 23-Nov MBJBL-M ×1, MBJB-L ×1, MBJBL-L ×2; and the 30-Nov MBJBL-L replacement.
-7. MUS Trading to confirm handover of the 60 FBM orders from 29-Nov to 10-Dec (labels created). Live check on 10-Dec: all 21 GOFO parcels and the UPS/USPS parcels re-checked (rows 39–44, 57, 68, 72 of the handover checklist) are now scanned by the carrier; the other UPS, USPS and Amazon parcels still need a re-check.
+7. MUS Trading to confirm handover of the 60 FBM orders from 29-Nov to 10-Dec (labels created), using the FBM Handover tab of the tracker. Live check on 10-Dec: all 21 GOFO parcels and the UPS/USPS parcels re-checked (rows 39–44, 57, 68, 72 of the handover checklist) are now scanned by the carrier; the other UPS, USPS and Amazon parcels still need a re-check.
 8. Check that Amazon received 3PL Ship 03 (43 pcs, 5-Oct).
 9. ASINs for SKUs marked TBC: W-BikerDChoc, MVest-Cognac S/M/XXL, MB-AGray, MB-A2-A.Brown, W-BikerAGray-M, WOver-L, MZegBL-L.
 10. Exact receipt date for Ship 55 and MUS Trading's box count.
