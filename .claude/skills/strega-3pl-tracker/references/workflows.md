@@ -20,6 +20,7 @@ Every recipe also ends the same way:
 - Adjustments (counts)
 - Returns
 - Tracking status refresh
+- Billing ledger
 
 ---
 
@@ -47,6 +48,7 @@ Every recipe also ends the same way:
    - Link the tracking no.
    - Bump the order count in row 2 and the date range in row 1.
    - Extend the by-date summary.
+5a. **3PL Ledger.** One `FBM order` line per parcel (Qty 1, even with 2 jackets in one parcel): Reference = order ID, Details = `SKU · carton N · carrier tracking`, Check it in = `FBM Handover #N`. Orders sent from Amazon FBA by MCF get no line.
 6. **Stacking Plan.**
    - Update K "Do this" for cartons that are nearly empty, e.g. "Its last Brown M goes to the 10-Dec FBM order. Then flatten carton 25 and tell STREGA."
    - Delete a row only if the carton is gone.
@@ -76,6 +78,7 @@ Every recipe also ends the same way:
    - Update the B57 data note.
 6. **Stacking Plan.** Delete the rows of whole cartons that left, update K for opened ones, and check that row 43 reads ✔.
 7. **Totals check.** The plan's stated total must equal the sum of its boxes. If the name says 128 but the boxes add to 127, log what is in the boxes and flag it.
+7a. **3PL Ledger.** One `Carton out` line with Qty = boxes that left (whole cartons + new boxes). If any boxes were packed from loose units, add a `Single order to FBA` line with Qty = those loose units and list them per box in Details.
 8. List the FBA shipment ID and tracking as an open item until Yasir gives them. Later, find/replace `FBA ID TBC` in Movement Log G/I, the Cartons G column and the Summary row.
 
 ### Building a plan before it ships (no writes)
@@ -132,6 +135,7 @@ Cancelling it in Seller Central is Yasir's job; list it as an open item.
 4. **Summary.** Set the shipment row's status to `Delivered to 3PL dd-Mmm · cartons …` and I to `Delivered`. Update the J6 caption.
 5. **Warehouse Notice.** Set the status to `Delivered to MUS Trading (dd-Mmm)`.
 6. **Stacking Plan.** The status follows automatically. Check that row 43 reads ✔.
+7. **3PL Ledger.** One `Carton in` line dated the delivery date, Qty = cartons delivered, Details = carton numbers, pcs and AWB.
 
 ## Adjustments (counts)
 
@@ -163,3 +167,21 @@ Customer returns go in the **Returns Log**, never the Movement Log.
    - label only: grey;
    - exception or delay: red.
 5. Reply with a short table: order · carrier · status. Flag any parcel that is late against its deliver-by date.
+
+## Billing ledger (3PL Billing + 3PL Ledger)
+
+What MUS Trading charges and how each line is written (rates on the 3PL Billing rate card):
+
+| Service | When to add a line | Qty | Date |
+|---|---|---|---|
+| Carton in | A MIMA shipment is delivered to MUS Trading | cartons delivered | delivery date |
+| Carton out | An FBA shipment leaves (whole cartons or new boxes) | boxes that left | dispatch / pickup date |
+| FBM order | Each FBM parcel packed and handed over (not MCF from FBA) | 1 per parcel | order date in FBM Handover |
+| Single order to FBA | Units picked loose into a new FBA box, or returns re-sent to FBA | loose units | same as the FBA shipment |
+| Storage | Once a month, dated the last day of the month | pallets used (MUS Trading confirms; blank until then) | month end |
+| Shipping label (at cost) | Only a label MUS Trading bought itself | 1, cost typed in Label cost | label date |
+
+- Labels STREGA sends (Amazon Buy Shipping, FBA box labels) are not charged. Returns checked and repacked have no rate yet: flag it if MUS Trading bills one.
+- "Single order to FBA" is taken as per unit packed loose into an FBA box. MUS Trading has not confirmed this yet; if they define it differently, fix the lines and the rate card text together.
+- When MUS Trading sends an invoice: set 3PL Billing B15 to the month, type their total in F24, and compare line by line. Report missing or extra charges; once a line matches, Status = Checked (accounts set Invoiced / Paid and the invoice no.).
+- If a rate changes: lines already invoiced must keep the old amount. Before changing the rate card, ask Yasir; one way is to add the new rate as a new service row (e.g. "FBM order (from Jan-27)") so older lines keep their price.

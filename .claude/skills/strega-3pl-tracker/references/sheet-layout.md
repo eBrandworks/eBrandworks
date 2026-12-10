@@ -13,7 +13,8 @@ Spreadsheet ID `1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4`. The layout below 
 7. Warehouse Notice
 8. Stacking Plan
 9. FBM Handover
-10. Writing to the sheet: practical notes
+10. 3PL Billing and 3PL Ledger (billing)
+11. Writing to the sheet: practical notes
 
 ## 1. Tabs and sheet IDs
 
@@ -29,6 +30,8 @@ Spreadsheet ID `1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4`. The layout below 
 | Warehouse Notice | 777001 | Inbound MIMA shipments list for MUS Trading |
 | Stacking Plan | 777003 | Stacks by style and colour plus a carton list, for warehouse staff |
 | FBM Handover | 1963281018 | FBM order checklist for MUS Trading. Holds customer PII |
+| 3PL Billing | 777004 | Rate card, one-month invoice check, month-by-month totals |
+| 3PL Ledger | 777005 | One line per MUS Trading charge |
 
 ## 2. Movement Log
 
@@ -135,7 +138,20 @@ Spreadsheet ID `1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4`. The layout below 
 - Conditional formatting covers A16:K82 and L16:M82. The drop-downs are L:M (✔/✘) and N (date). When adding rows, insert them **above row 83** (inside the ranges) so the formatting, drop-downs and summary formulas extend.
 - Columns A–C are frozen; no rows are frozen (Yasir asked for that on 10-Dec).
 
-## 10. Writing to the sheet: practical notes
+## 10. 3PL Billing and 3PL Ledger (billing)
+
+**3PL Billing (777004)**
+- Rows 5–11: rate card. A6:A11 are the service names, which the ledger's drop-down and lookups use: `Carton in`, `Carton out`, `FBM order`, `Storage`, `Shipping label (at cost)`, `Single order to FBA`. C = unit, D = rate (yellow, typed; D10 is the text "at cost"), E:I merged = when it is charged and where to check. Rename a service only here; never rename it in ledger rows.
+- B15: the month to check (yellow drop-down from A29:A39). Rows 17–22: lines, qty, unit, rate, amount and TBC lines for that month (formulas); row 23 TOTAL; F24 = MUS Trading's invoice total (yellow, typed); F25/G25 = difference and ✔ / ✖.
+- Rows 29–39: months Aug-2026 to Jun-2027 (A29 typed, A30 on `=EDATE(A29,1)`), one column per service, H total, I TBC lines. Row 40 TOTAL. **H41/I41: check that all ledger lines are inside these months** (must say ✔ adds up). Before Jul-2027, insert rows above row 40 and copy the row above.
+
+**3PL Ledger (777005)**
+- Rows 1–2 title and how-to; A3 is a formula summary line (lines, total, TBC lines, not yet invoiced). Row 4 headers; lines from row 5, frozen at row 4.
+- Columns: A Date (serial, dd-mmm-yy) · B Service (drop-down from the rate card) · C Reference (shipment name or Amazon order ID) · D Details (cartons, SKU, carrier and tracking) · E Qty (blank = not known yet) · **F Unit, G Rate, I Amount are pre-filled formulas down to row 500: never type in them** · H Label cost (only for `Shipping label (at cost)`) · J Check it in (tab and row/# to check against) · K Status (To check / Checked / Invoiced / Paid / Not charged; accounts fill) · L MUS Trading invoice no. (accounts fill) · M Notes.
+- Amount = Qty × Rate, or the label cost; it shows `TBC` while Qty (or the label cost) is blank. Write new lines with A–E, H, J–M only, after the last filled row, in date order where possible. Status for a new line = `To check`.
+- Ranges run to row 500. When lines pass about row 480, widen `$5:$500` in 3PL Billing and copy F:I formulas further down.
+
+## 11. Writing to the sheet: practical notes
 
 - Read the target range first. Write values with `update_values` (USER_ENTERED) and formulas with `update_formulas`. Use `update_spreadsheet` batchUpdate for inserts, deletes, formatting and find/replace.
 - Movement Log rows: send `A{r}:D{r}` and `F{r}:I{r}` in one call so E keeps its formula.

@@ -1,6 +1,6 @@
 ---
 name: strega-3pl-tracker
-description: Read and update STREGA's 3PL stock sheet, the Google Sheet "STREGA 3PL Inventory Tracker v2" (ID 1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4) for MUS Trading, Chino CA (formerly TEXPERTS). Use it whenever Yasir asks about 3PL stock or "how many left" at the 3PL, or wants the tracker updated after any in/out movement - FBM / MCF orders, a 3PL → FBA dispatch or FBA plan check, a MIMA → 3PL shipment sent or received, cartons opened, the Cartons tab, Stacking Plan, FBM Handover checklist and parcel tracking, 3PL returns, or the saved 3PL stock report. Use it even when he only pastes a pick-list email, Send to Amazon screenshot, packing list or tracking numbers with "update the sheet". Not for the Amazon FBA inventory report, the export Shipment Tracker xlsx, or MIMA GSR / packing-list files.
+description: Read and update STREGA's 3PL stock sheet, the Google Sheet "STREGA 3PL Inventory Tracker v2" (ID 1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4) for MUS Trading, Chino CA (formerly TEXPERTS). Use it whenever Yasir asks about 3PL stock or "how many left" at the 3PL, or wants the tracker updated after any in/out movement - FBM / MCF orders, a 3PL → FBA dispatch or FBA plan check, a MIMA → 3PL shipment sent or received, cartons opened, the Cartons tab, Stacking Plan, FBM Handover checklist and parcel tracking, 3PL returns, the MUS Trading billing ledger / 3PL invoice check, or the saved 3PL stock report. Use it even when he only pastes a pick-list email, Send to Amazon screenshot, packing list or tracking numbers with "update the sheet". Not for the Amazon FBA inventory report, the export Shipment Tracker xlsx, or MIMA GSR / packing-list files.
 ---
 
 # STREGA 3PL stock tracker
@@ -51,12 +51,14 @@ In short, after any movement:
 3. **Summary:** add or update the shipments-table row for a shipment, and its data note in B57.
 4. **Stacking Plan:** delete the rows of cartons that left, and add rows for cartons that arrived or came back. Then check the plan's row 43 still says ✔.
 5. **FBM Handover tab:** add the FBM orders here as well.
-6. **Verify:**
+6. **3PL Ledger tab (billing):** add the charge line(s) for the movement. See "Billing ledger" in `references/workflows.md`.
+7. **Verify:**
    - Re-read Summary (J8 must say "✔ adds up").
    - Check the changed SKUs in Stock by SKU.
    - Check the Cartons TOTAL row.
+   - 3PL Billing row 41 must say "✔ adds up".
    - If a SKU goes negative or the check breaks, stop and tell Yasir. Don't paper over it.
-7. **Report** (when working in the eBrandworks repo): refresh `3PL_STOCK_REPORT.md` and commit/push it in the same turn (see below).
+8. **Report** (when working in the eBrandworks repo): refresh `3PL_STOCK_REPORT.md` and commit/push it in the same turn (see below).
 
 ## Things that need a flag, not a guess
 
@@ -101,12 +103,16 @@ In the eBrandworks repo, `3PL_STOCK_REPORT.md` is the saved copy of the stock po
 
 Before committing, check that the SKU table's "In stock" and "On the way" columns add up to the Summary totals. Keep the Stacking Plan out of the report until Yasir says it has been shared with the warehouse. Outside the repo (e.g. a plain chat), skip the report and say so.
 
+## Billing ledger (3PL Billing + 3PL Ledger tabs)
+
+MUS Trading bills STREGA per carton in/out, per FBM order, per pallet of storage per month, for labels it buys (at cost), and per unit packed loose into an FBA box ("Single order to FBA"). The rates live on the **3PL Billing** rate card; the **3PL Ledger** has one line per charge, and accounts match it against MUS Trading's monthly invoice. Every logged movement that MUS Trading charges for gets its ledger line in the same turn. If Yasir asks what the 3PL invoice should be for a month, set 3PL Billing B15 to that month (or read the month-by-month table) and list the TBC lines. The ledger never changes stock.
+
 ## Privacy
 
 The Movement Log notes and the FBM Handover tab hold customer names and addresses. Keep them in the Google Sheet only:
 
 - Never put them in the repo, the stock report, or anything sent outside.
-- Keep customer names out of tabs meant for warehouse staff, such as the Stacking Plan and the Cartons "Where now" text it shows.
+- Keep customer names out of tabs meant for warehouse staff or accounts, such as the Stacking Plan, the Cartons "Where now" text it shows, and the 3PL Ledger (use the order ID).
 
 ## Reply style
 
