@@ -11,7 +11,7 @@ Claude refreshes this file every time it changes the tracker. If someone edits t
 
 Check: 942 − 415 − 63 + 0 = 464 ✔
 
-Ship 77 (23 pcs, cartons 76–77) was delivered to MUS Trading on 8-Dec-2026 and is in stock. Ships 79 (37 pcs, cartons 78–80) and 81 (22 pcs, cartons 81–82) left MIMA on 9-Dec-2026 and are on the way. FBM orders are logged up to 9-Dec: the 6 orders of 7–9 Dec (MBJB-M ×3 from carton 25, MBJB-L ×2 from carton 15, MBJBL-XXL ×1 from carton 73) were added to the sheet directly. 3PL Ship 05 is the **EP-27 FBA shipment, 103 pcs in 11 boxes**, logged as sent on 10-Dec-2026 (FBA shipment ID, pickup date and tracking still to come). It replaces the 127-pc plan FBA1B0KFBMCN, which was logged earlier the same day and then taken out because it used the same cartons.
+Ship 77 (23 pcs, cartons 76–77) was delivered to MUS Trading on 8-Dec-2026 and is in stock. Ships 79 (37 pcs, cartons 78–80) and 81 (22 pcs, cartons 81–82) left MIMA on 9-Dec-2026 and are on the way. FBM orders are logged up to 9-Dec: the 6 orders of 7–9 Dec (MBJB-M ×3 from carton 25, MBJB-L ×2 from carton 15, MBJBL-XXL ×1 from carton 73) were added to the sheet directly. 3PL Ship 05 is the **EP-27 FBA shipment, 103 pcs in 11 boxes**, dispatched from MUS Trading on 3-Dec-2026 and logged in the tracker on 10-Dec-2026 (FBA shipment ID and tracking still to come). It replaces the 127-pc plan FBA1B0KFBMCN, which was logged earlier the same day and then taken out because it used the same cartons.
 
 ## By product line
 
@@ -131,7 +131,7 @@ MIMA → MUS Trading, dispatched 1-Dec-2026, FedEx 860006269840 (30 kg), invoice
 
 Both cartons are 16 × 13 × 23 in.
 
-## 3PL Ship 05 → FBA (EP-27, 103 pcs, 10-Dec-2026)
+## 3PL Ship 05 → FBA (EP-27, 103 pcs, dispatched 3-Dec-2026)
 
 STREGA's email to MUS Trading sent the FBA box labels, shipping labels and the final packing list ("EP-27 FBA Shipment Packing list of 103 pcs"). Carton numbers are Pulse Fashion sticker numbers. Each box gets one FBA box label and one shipping label, in box-number order ("Box 1 of 11" = P1-B1, and so on). The labels must not cover the carton barcodes, and old shipping labels are removed or covered.
 
@@ -150,9 +150,9 @@ STREGA's email to MUS Trading sent the FBA box labels, shipping labels and the f
 | 11 | new box | WBJ-XXL ×3 (carton 51) + WBikerJB-XXL ×2 (carton 46, Black only) | 5 |
 | **Total** | | | **103** |
 
-By SKU: MBJB-XL 20, MBJB-L 20, MBJB-M 20, MBJBN-XXL 10, MBJB-3XL 9, MBJB-S 5, MBJBL-XL 5, MLVBR-L 5, MLVBR-M 2, MLVB-L 2, WBJ-XXL 3, WBikerJB-XXL 2. Every unit must be poly-bagged and carry its ASIN barcode. MUS Trading confirms once the 11 boxes are labelled, then sends the pickup date and tracking/PRO numbers.
+By SKU: MBJB-XL 20, MBJB-L 20, MBJB-M 20, MBJBN-XXL 10, MBJB-3XL 9, MBJB-S 5, MBJBL-XL 5, MLVBR-L 5, MLVBR-M 2, MLVB-L 2, WBJ-XXL 3, WBikerJB-XXL 2. Every unit must be poly-bagged and carry its ASIN barcode. The shipment left MUS Trading on 3-Dec-2026. Box 9 took 5 of the 10 MBJBL-XL in carton 49; 1 of the 5 left went to an FBM order on 6-Dec, so about 4 are in the carton now.
 
-In the tracker: 12 Movement Log rows (237–248, "3PL Ship 05 → FBA", Sent to Amazon FBA, ref "EP-27 · FBA ID TBC"); cartons 5, 6, 13, 14, 23, 24, 27, 32 marked "Sent to Amazon FBA"; cartons 36, 46, 49, 51, 63 and 64 marked opened, with the pieces left in each; a Summary shipments row (To be delivered).
+In the tracker: 12 Movement Log rows (237–248, dated 3-Dec-2026, "3PL Ship 05 → FBA", Sent to Amazon FBA, ref "EP-27 · FBA ID TBC"); cartons 5, 6, 13, 14, 23, 24, 27, 32 marked "Sent to Amazon FBA"; cartons 36, 46, 49, 51, 63 and 64 marked opened, with the pieces left in each; a Summary shipments row (To be delivered).
 
 **The 127-pc plan FBA1B0KFBMCN** ("3PL to FBA 128 Pcs STA (12/10/2026)-MIT2", 13 whole cartons to Amazon MIT2 by UPS) was logged on 10-Dec-2026 and then removed: it used cartons 5, 6, 13, 14, 23, 24, 27, 32 and 49, which EP-27 had already taken. Cartons 7, 8, 16 and 28 are back at MUS Trading, sealed.
 
@@ -172,13 +172,13 @@ In the tracker: 12 Movement Log rows (237–248, "3PL Ship 05 → FBA", Sent to 
 | Ship 77 | MIMA → MUS Trading | dispatched 01-Dec-26 | 23 | 76–77 | **Delivered** 8-Dec (FedEx 860006269840) |
 | Ship 79 | MIMA → MUS Trading | dispatched 09-Dec-26 | 37 | 78–80 | **On the way** (44.65 kg, AWB TBC) |
 | Ship 81 | MIMA → MUS Trading | dispatched 09-Dec-26 | 22 | 81–82 | **On the way** (27.05 kg, AWB TBC) |
-| 3PL Ship 05 | MUS Trading → FBA | 10-Dec-26 | 103 | 8 whole cartons + 3 new boxes | EP-27 · FBA ID, pickup date and tracking TBC |
+| 3PL Ship 05 | MUS Trading → FBA | dispatched 03-Dec-26 | 103 | 8 whole cartons + 3 new boxes | EP-27 · FBA ID and tracking TBC |
 
 Next MIMA → 3PL shipment starts at **carton 83**. Cartons: 48 at MUS Trading, 29 sent to FBA, 5 on the way (82 in total). New SKUs added 10-Dec from the New UPCs list (ASIN TBC): MZegBL-L (Men's Zeg, new product line), MB-AGray-3XL, W-BikerAGray-M, WOver-L.
 
 ## Open items
 
-1. EP-27 (3PL Ship 05, 103 pcs): FBA shipment ID, the actual pickup date and the tracking/PRO numbers. If the dispatch date was not 10-Dec, or any box differs, correct rows 237–248 of the Movement Log. Also AWB numbers for Ships 79 and 81.
+1. EP-27 (3PL Ship 05, 103 pcs, dispatched 3-Dec): FBA shipment ID and tracking/PRO numbers, and check that Amazon receives all 103. Also AWB numbers for Ships 79 and 81.
 2. MUS Trading to send the received quantity for each Ship 77 line (Warehouse Notice column H). If any line differs from the label, add an Adjustment row.
 3. Mlama colour: carton 77 is labelled "M-Lama R/Earth" (Rustic Earth). The sheet lists Men's Heritage Patchwork as Black, so confirm that the 3 pcs now in stock belong under Mlama-L (B0GQCP9547).
 4. Amazon shipment ID for 3PL Ship 04 (220 pcs).
@@ -188,5 +188,4 @@ Next MIMA → 3PL shipment starts at **carton 83**. Cartons: 48 at MUS Trading, 
 8. Check that Amazon received 3PL Ship 03 (43 pcs, 5-Oct).
 9. ASINs for SKUs marked TBC: W-BikerDChoc, MVest-Cognac S/M/XXL, MB-AGray, MB-A2-A.Brown, W-BikerAGray-M, WOver-L, MZegBL-L.
 10. Exact receipt date for Ship 55 and MUS Trading's box count.
-11. Carton 49 had 9 MBJBL-XL left after the 6-Dec FBM order, so after the 5 for EP-27 box 9 it holds about 4, not the 5 the email says. MUS Trading to confirm the count.
-12. FBA1B0KFBMCN (127-pc plan) did not ship. Cancel it in Seller Central, or make a new plan from the stock now at MUS Trading.
+11. FBA1B0KFBMCN (127-pc plan) did not ship. Cancel it in Seller Central, or make a new plan from the stock now at MUS Trading.
