@@ -1,41 +1,43 @@
 # STREGA · 3PL stock report (MUS Trading, Chino CA)
 
-**As of 9-Dec-2026**, copied from the live tracker: [STREGA 3PL Inventory Tracker v2](https://docs.google.com/spreadsheets/d/1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4) (Summary, Stock by SKU, Cartons).
+**As of 10-Dec-2026**, copied from the live tracker: [STREGA 3PL Inventory Tracker v2](https://docs.google.com/spreadsheets/d/1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4) (Summary, Stock by SKU, Cartons).
 Claude refreshes this file every time it changes the tracker. If someone edits the sheet directly, the sheet wins: read it first, then refresh this file.
 
 ## Headline
 
 | Received at 3PL | Sent to Amazon FBA | Customer orders (MCF/FBM) | **In stock now** | On the way | After arrival | Returns held |
 |---|---|---|---|---|---|---|
-| 942 | 312 | 57 | **573** | 0 | 573 | 0 |
+| 942 | 312 | 57 | **573** | 59 (Ships 79 + 81) | 632 | 0 |
 
 Check: 942 − 312 − 57 + 0 = 573 ✔
 
-Ship 77 (23 pcs, cartons 76–77) was received at MUS Trading (both cartons, reported 9-Dec-2026) and is now in stock. Customer orders include the 12 FBM units of 5–6 Dec.
+Ship 77 (23 pcs, cartons 76–77) was delivered to MUS Trading on 8-Dec-2026 and is in stock. Ships 79 (37 pcs, cartons 78–80) and 81 (22 pcs, cartons 81–82) left MIMA on 9-Dec-2026 and are on the way. FBM orders are logged up to 6-Dec; orders of 7–9 Dec are not in the sheet yet.
 
 ## By product line
 
 | Product line | Received | Sent to FBA | Customer orders | In stock | On the way | After arrival |
 |---|---|---|---|---|---|---|
-| Women Biker (Moto) | 183 | 80 | 11 | 92 | – | 92 |
+| Women Biker (Moto) | 183 | 80 | 11 | 92 | 19 | 111 |
 | Women's Bomber | 33 | 4 | 1 | 28 | – | 28 |
-| Women's Oversized | 7 | – | – | 7 | – | 7 |
-| Men's Bomber | 523 | 164 | 36 | 323 | – | 323 |
+| Women's Oversized | 7 | – | – | 7 | 1 | 8 |
+| Men's Bomber | 523 | 164 | 36 | 323 | 17 | 340 |
 | Men's A2 Aviator | 8 | – | – | 8 | – | 8 |
-| Men's Puffer Vest | 132 | 64 | 6 | 62 | – | 62 |
+| Men's Puffer Vest | 132 | 64 | 6 | 62 | 17 | 79 |
 | Men's Quilted Biker | 26 | – | – | 26 | – | 26 |
-| Men's Collar | 20 | – | 1 | 19 | – | 19 |
-| Men's Heritage Patchwork | 10 | – | 2 | 8 | – | 8 |
-| **Total** | **942** | **312** | **57** | **573** | **0** | **573** |
+| Men's Collar | 20 | – | 1 | 19 | 1 | 20 |
+| Men's Zeg | – | – | – | – | 2 | 2 |
+| Men's Heritage Patchwork | 10 | – | 2 | 8 | 2 | 10 |
+| **Total** | **942** | **312** | **57** | **573** | **59** | **632** |
 
 ## Stock by SKU (SKUs with stock or on the way)
 
-Cartons = Pulse Fashion carton sticker numbers still at MUS Trading, with the quantity left in each after the FBM orders logged against it. `*` = carton 50, 56 or 68: the marks differ from MIMA's packing list and MUS Trading still has to count them. Ship 54 units have no carton numbers.
+Cartons = Pulse Fashion carton sticker numbers still at MUS Trading, with the quantity left in each after the FBM orders logged against it. `*` = carton 50, 56 or 68: the marks differ from MIMA's packing list and MUS Trading still has to count them. Ship 54 units have no carton numbers. "On the way" cartons are Ships 79/81 (78–82).
 
 | SKU | Product · colour · size | ASIN | In stock | On the way | Cartons at MUS Trading |
 |---|---|---|---|---|---|
-| WBikerJB-M | Women Biker · Black · M | B0DLH1L2WW | 1 | – | 45 (1) |
-| WBikerJB-L | Women Biker · Black · L | B0DLGZ2SBK | 3 | – | 45 (3) |
+| WBikerJB-M | Women Biker · Black · M | B0DLH1L2WW | 1 | 7 | 45 (1) · on the way: 79 (3), 80 (2), 81 (2) |
+| WBikerJB-L | Women Biker · Black · L | B0DLGZ2SBK | 3 | 4 | 45 (3) · on the way: 80 (4) |
+| WBikerJB-XL | Women Biker · Black · XL | B0DLGZ8KTF | – | 7 | on the way: 80 (1), 81 (6) |
 | WBikerJB-XXL | Women Biker · Black · XXL | B0DLGY566C | 7 | – | 46 (7) |
 | WBikerBR-XS | Women Biker · Brown · XS | B0GJKCDW98 | 3 | – | 52 (3) |
 | WBikerBR-S | Women Biker · Brown · S | B0GJJTZCDM | 13 | – | 48 (7), 52 (6) |
@@ -47,6 +49,7 @@ Cartons = Pulse Fashion carton sticker numbers still at MUS Trading, with the qu
 | W-BikerDChoc-M | Women Biker · Dark Chocolate · M | TBC | 2 | – | 73 (2) |
 | W-BikerDChoc-L | Women Biker · Dark Chocolate · L | TBC | 1 | – | 73 (1) |
 | W-BikerDChoc-XL | Women Biker · Dark Chocolate · XL | TBC | 1 | – | 73 (1) |
+| W-BikerAGray-M | Women Biker · Antique Grey · M | TBC | – | 1 | on the way: 82 (1) |
 | W-BikerAGray-L | Women Biker · Antique Grey · L | B0HLT38KPS | 1 | – | 77 (1) |
 | W-BikerAGray-XL | Women Biker · Antique Grey · XL | B0HLSXV1D2 | 2 | – | 76 (2) |
 | W-BikerCapri-M | Women Biker · Capri · M | B0HLSTR32C | 1 | – | 77 (1) |
@@ -59,22 +62,24 @@ Cartons = Pulse Fashion carton sticker numbers still at MUS Trading, with the qu
 | WBJ-XXL | Women's Bomber · Black · XXL | B0DL3GLSWB | 6 | – | 43 (2), 51 (4) |
 | WOver-S | Women's Oversized · Black · S | B0G24KJMZQ | 3 | – | 52 (3) |
 | WOver-M | Women's Oversized · Black · M | B0G24SMKN5 | 4 | – | 51 (2), 52 (2) |
-| MBJBL-S | Men's Bomber · Black · S | B0DSV7DJFS | 3 | – | 73 (3) |
+| WOver-L | Women's Oversized · Black · L | TBC | – | 1 | on the way: 82 (1) |
+| MBJBL-S | Men's Bomber · Black · S | B0DSV7DJFS | 3 | 4 | 73 (3) · on the way: 78 (1), 79 (3) |
 | MBJBL-M | Men's Bomber · Black · M | B0DSV6T4ZS | 7 | – | 59 (8) · 1 order (23-Nov) has no carton noted, likely from 59 |
-| MBJBL-L | Men's Bomber · Black · L | B0DSV6WYX9 | 1 | – | 50* (3), 56* (3), 70 (1) · cartons show 7: packing list is 3 fewer than the marks on 50/56, and 3 orders (23-Nov ×2, 30-Nov replacement) have no carton noted |
+| MBJBL-L | Men's Bomber · Black · L | B0DSV6WYX9 | 1 | 4 | 50* (3), 56* (3), 70 (1) · cartons show 7: packing list is 3 fewer than the marks on 50/56, and 3 orders (23-Nov ×2, 30-Nov replacement) have no carton noted · on the way: 78 (4) |
 | MBJBL-XL | Men's Bomber · Black · XL | B0DSV7146G | 20 | – | 49 (9), 56* (4), 77 (4) · +3 by packing list vs carton marks (50/56) |
 | MBJBL-XXL | Men's Bomber · Black · XXL | B0DSV6XNDX | 1 | – | 73 (1) |
-| MBJBL-3XL | Men's Bomber · Black · 3XL | B0DSV7M6V6 | 3 | – | 50* (3) |
+| MBJBL-3XL | Men's Bomber · Black · 3XL | B0DSV7M6V6 | 3 | 5 | 50* (3) · on the way: 78 (5) |
 | MBJB-S | Men's Bomber · Brown · S | B0DLGTXQ73 | 13 | – | 9 (5), 36 (8) |
 | MBJB-M | Men's Bomber · Brown · M | B0DLGTW2K4 | 44 | – | 23 (10), 24 (10), 25 (4), 26 (10), 72 (10) |
 | MBJB-L | Men's Bomber · Brown · L | B0DLGV2J73 | 81 | – | 13 (10), 14 (10), 15 (10), 16 (10), 17 (10), 18 (10), 19 (10), 56* (3), 69 (11), 70 (1) · cartons show 85: packing list is 3 fewer than the marks on 56, and 1 order (23-Nov) has no carton noted |
 | MBJB-XL | Men's Bomber · Brown · XL | B0DLGRRFP7 | 68 | – | 4 (3), 5 (10), 6 (10), 7 (10), 8 (10), 9 (5), 70 (5), 71 (11), 73 (1) · +3 by packing list vs carton marks (56) |
 | MBJBN-XXL | Men's Bomber · Brown · XXL | B0DR7HFB53 | 45 | – | 27 (10), 28 (9), 29 (9), 30 (9), 37 (8) |
 | MBJB-3XL | Men's Bomber · Brown · 3XL | B0DLGV163B | 32 | – | 32 (9), 33 (9), 34 (9), 37 (1), 50* (4) |
-| MB-AGray-M | Men's Bomber · Antique Grey · M | TBC | 1 | – | 74 (1) |
-| MB-AGray-L | Men's Bomber · Antique Grey · L | TBC | 1 | – | 74 (1) |
+| MB-AGray-M | Men's Bomber · Antique Grey · M | TBC | 1 | 1 | 74 (1) · on the way: 81 (1) |
+| MB-AGray-L | Men's Bomber · Antique Grey · L | TBC | 1 | 1 | 74 (1) · on the way: 81 (1) |
 | MB-AGray-XL | Men's Bomber · Antique Grey · XL | TBC | 2 | – | 75 (2) |
 | MB-AGray-XXL | Men's Bomber · Antique Grey · XXL | TBC | 1 | – | 75 (1) |
+| MB-AGray-3XL | Men's Bomber · Antique Grey · 3XL | TBC | – | 2 | on the way: 79 (2) |
 | MB-A2-A.Brown-S | Men's A2 Aviator · Antique Brown · S | TBC | 1 | – | 75 (1) |
 | MB-A2-A.Brown-M | Men's A2 Aviator · Antique Brown · M | TBC | 1 | – | 75 (1) |
 | MB-A2-A.Brown-L | Men's A2 Aviator · Antique Brown · L | TBC | 2 | – | 75 (2) |
@@ -84,11 +89,12 @@ Cartons = Pulse Fashion carton sticker numbers still at MUS Trading, with the qu
 | MLVB-S | Men's Puffer Vest · Black · S | B0DSV6KKF9 | 2 | – | 58 (2) |
 | MLVB-M | Men's Puffer Vest · Black · M | B0DSV7RWZV | 4 | – | 63 (4) |
 | MLVB-L | Men's Puffer Vest · Black · L | B0DSV6VR8R | 6 | – | 63 (6) |
-| MLVB-XL | Men's Puffer Vest · Black · XL | B0DSV8QR4Z | 1 | – | 65 (1) |
-| MLVB-3XL | Men's Puffer Vest · Black · 3XL | B0DSV78J8T | 3 | – | 65 (3) |
+| MLVB-XL | Men's Puffer Vest · Black · XL | B0DSV8QR4Z | 1 | 6 | 65 (1) · on the way: 80 (4), 82 (2) |
+| MLVB-3XL | Men's Puffer Vest · Black · 3XL | B0DSV78J8T | 3 | 4 | 65 (3) · on the way: 82 (4) |
 | MLVBR-M | Men's Puffer Vest · Brown · M | B0DLLGR7Q9 | 7 | – | 64 (2) + 5 Ship 54 stock (no carton no.) |
 | MLVBR-L | Men's Puffer Vest · Brown · L | B0DLLJNF4G | 10 | – | 64 (8), 68* (2) |
 | MLVBR-XL | Men's Puffer Vest · Brown · XL | B0DLLHQ8HH | 8 | – | 68* (8, marked 2XL) |
+| MLVBR-XXL | Men's Puffer Vest · Brown · XXL | B0DLLHWVW4 | – | 7 | 68* (8) · on the way: 79 (4), 82 (3) |
 | MLVBR-3XL | Men's Puffer Vest · Brown · 3XL | B0DLLJCYT1 | 3 | – | 65 (3) |
 | MVest-Cognac-S | Men's Puffer Vest · Cognac · S | TBC | 2 | – | 74 (1), 76 (1) |
 | MVest-Cognac-M | Men's Puffer Vest · Cognac · M | TBC | 3 | – | 74 (1), 76 (2) |
@@ -106,16 +112,17 @@ Cartons = Pulse Fashion carton sticker numbers still at MUS Trading, with the qu
 | MCLJ-L | Men's Collar · Black · L | B0F5WXM9RZ | 5 | – | 58 (5) |
 | MCLJ-XL | Men's Collar · Black · XL | B0F5WZ1CWL | 4 | – | 57 (3), 58 (1) |
 | MCLJ-XXL | Men's Collar · Black · XXL | B0F5WWTF9T | 5 | – | 57 (5) |
-| MCLJ-3XL | Men's Collar · Black · 3XL | B0F5WXBH3J | 2 | – | 57 (2) |
+| MCLJ-3XL | Men's Collar · Black · 3XL | B0F5WXBH3J | 2 | 1 | 57 (2) · on the way: 81 (1) |
+| MZegBL-L | Men's Zeg · Black · L | TBC | – | 2 | on the way: 80 (2) |
 | Mlama-M | Men's Heritage Patchwork · Black · M | B0GQF1RC8D | 2 | – | Ship 54 stock (no carton no.) |
-| Mlama-L | Men's Heritage Patchwork · Black · L | B0GQCP9547 | 3 | – | 77 (3) · carton 77 label says R/Earth (Rustic Earth), see open items |
+| Mlama-L | Men's Heritage Patchwork · Black · L | B0GQCP9547 | 3 | 2 | 77 (3) · carton 77 label says R/Earth (Rustic Earth), see open items · on the way: 78 (2) |
 | Mlama-XL | Men's Heritage Patchwork · Black · XL | B0GQCL8HLZ | 3 | – | Ship 54 stock (no carton no.) |
 
-**Nil at 3PL:** WBikerJB-XS, WBikerJB-S, WBikerJB-XL, MLVBR-S, MLVBR-XXL (MLVBR-XXL may be 8 if carton 68 is really 2XL).
+**Nil at 3PL:** WBikerJB-XS, WBikerJB-S, MLVBR-S. WBikerJB-XL and MLVBR-XXL are nil now but on the way (MLVBR-XXL may be 8 more if carton 68 is really 2XL).
 
-## Ship 77 (delivered, reported 9-Dec-2026)
+## Ship 77 (delivered 8-Dec-2026)
 
-MIMA → MUS Trading, dispatched 1-Dec-2026, FedEx 860006269840 (30 kg), invoice MA/SAMP/2026-27/127. MUS Trading confirmed both cartons received (9-Dec-2026). The 12 log rows are now "Received at 3PL" at the label quantities, because MUS Trading has not sent a line count yet.
+MIMA → MUS Trading, dispatched 1-Dec-2026, FedEx 860006269840 (30 kg), invoice MA/SAMP/2026-27/127. Both cartons were delivered to MUS Trading on 8-Dec-2026. The 12 log rows are now "Received at 3PL" at the label quantities, because MUS Trading has not sent a line count yet.
 
 | Carton | Contents | Pcs | Gross kg |
 |---|---|---|---|
@@ -138,18 +145,21 @@ Both cartons are 16 × 13 × 23 in.
 | Ship 64 | MIMA → MUS Trading | dispatched 31-Oct-26 | 35 | 71–73 | Received |
 | Ship 73 | MIMA → MUS Trading | GSR 21-Nov-26 | 22 | 74–75 | Delivered 30-Nov (FedEx 880114191532) |
 | 3PL Ship 04 | MUS Trading → FBA | picked up 27-Nov-26 | 220 | 21 cartons of Ship 55 | Amazon shipment ID TBC |
-| Ship 77 | MIMA → MUS Trading | dispatched 01-Dec-26 | 23 | 76–77 | **Delivered** (both cartons, reported 9-Dec; FedEx 860006269840) |
+| Ship 77 | MIMA → MUS Trading | dispatched 01-Dec-26 | 23 | 76–77 | **Delivered** 8-Dec (FedEx 860006269840) |
+| Ship 79 | MIMA → MUS Trading | dispatched 09-Dec-26 | 37 | 78–80 | **On the way** (44.65 kg, AWB TBC) |
+| Ship 81 | MIMA → MUS Trading | dispatched 09-Dec-26 | 22 | 81–82 | **On the way** (27.05 kg, AWB TBC) |
 
-Ship 79 (37 pcs, packing list 7-Dec-2026, cartons 78–80) and Ship 81 (22 pcs, packing list 9-Dec-2026, cartons 81–82) have carton labels but are not in the tracker yet. Next MIMA → 3PL shipment starts at **carton 83**. Cartons: 56 at MUS Trading, 21 sent to FBA, 0 on the way (77 in total).
+Next MIMA → 3PL shipment starts at **carton 83**. Cartons: 56 at MUS Trading, 21 sent to FBA, 5 on the way (82 in total). New SKUs added 10-Dec from the New UPCs list (ASIN TBC): MZegBL-L (Men's Zeg, new product line), MB-AGray-3XL, W-BikerAGray-M, WOver-L.
 
 ## Open items
 
-1. MUS Trading to send the received quantity for each Ship 77 line (Warehouse Notice column H). If any line differs from the label, add an Adjustment row.
-2. Mlama colour: carton 77 is labelled "M-Lama R/Earth" (Rustic Earth). The sheet lists Men's Heritage Patchwork as Black, so confirm that the 3 pcs now in stock belong under Mlama-L (B0GQCP9547).
-3. Amazon shipment ID for 3PL Ship 04 (220 pcs).
-4. MUS Trading to count cartons 50, 56 and 68. The marks differ from the packing list for MBJBL-L/XL (±3), MBJB-L/XL (±3) and MLVBR-XL/XXL (±8); after the count, add Adjustment rows.
-5. Cartons for 5 FBM orders with no carton noted: 23-Nov MBJBL-M ×1, MBJB-L ×1, MBJBL-L ×2; and the 30-Nov MBJBL-L replacement.
-6. MUS Trading to confirm handover of the 48 FBM orders from 29-Nov to 6-Dec (labels created). GOFO check on 8-Dec: 9 GOFO parcels of 5–6 Dec were still "label created only".
-7. Check that Amazon received 3PL Ship 03 (43 pcs, 5-Oct).
-8. ASINs for SKUs marked TBC: W-BikerDChoc, MVest-Cognac S/M/XXL, MB-AGray, MB-A2-A.Brown.
-9. Exact receipt date for Ship 55 and MUS Trading's box count.
+1. FBM orders of 7–9 Dec and any new 3PL → FBA dispatch are not in the sheet yet (no order list or shipment ID on file). Also AWB numbers for Ships 79 and 81.
+2. MUS Trading to send the received quantity for each Ship 77 line (Warehouse Notice column H). If any line differs from the label, add an Adjustment row.
+3. Mlama colour: carton 77 is labelled "M-Lama R/Earth" (Rustic Earth). The sheet lists Men's Heritage Patchwork as Black, so confirm that the 3 pcs now in stock belong under Mlama-L (B0GQCP9547).
+4. Amazon shipment ID for 3PL Ship 04 (220 pcs).
+5. MUS Trading to count cartons 50, 56 and 68. The marks differ from the packing list for MBJBL-L/XL (±3), MBJB-L/XL (±3) and MLVBR-XL/XXL (±8); after the count, add Adjustment rows.
+6. Cartons for 5 FBM orders with no carton noted: 23-Nov MBJBL-M ×1, MBJB-L ×1, MBJBL-L ×2; and the 30-Nov MBJBL-L replacement.
+7. MUS Trading to confirm handover of the 48 FBM orders from 29-Nov to 6-Dec (labels created). GOFO check on 8-Dec: 9 GOFO parcels of 5–6 Dec were still "label created only".
+8. Check that Amazon received 3PL Ship 03 (43 pcs, 5-Oct).
+9. ASINs for SKUs marked TBC: W-BikerDChoc, MVest-Cognac S/M/XXL, MB-AGray, MB-A2-A.Brown, W-BikerAGray-M, WOver-L, MZegBL-L.
+10. Exact receipt date for Ship 55 and MUS Trading's box count.
