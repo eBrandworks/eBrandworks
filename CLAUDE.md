@@ -25,4 +25,5 @@ STREGA sells leather jackets on Amazon US. Stock is made by MIMA Apparel (Lahore
 - **Stock by SKU** and **Summary** are formulas. Don't type over them, except the Summary shipments table and the yellow physical-count column.
 - FBM / MCF orders go in the log under Shipment "MCF / FBM orders", with the carrier tracking number in "Amazon / Ref #". If a different SKU is sent as a replacement, log the SKU that actually left the warehouse.
 - Customer returns go in the **Returns Log** tab, not the Movement Log.
+- The **Stacking Plan** tab (made 10-Dec-2026, revised the same day, for MUS Trading staff) groups the cartons into stacks by style and colour (A1–F2). Its stacks table is all formulas. In its carton list, column A (stack) and column B (carton no.) are typed and the rest is looked up from Cartons. When cartons are sent to Amazon, delete their rows from the carton list. When a new MIMA shipment is booked, add a row for each new carton with its stack code. Keep the Stacking Plan out of `3PL_STOCK_REPORT.md` until the user says it has been shared with the warehouse.
 - FNSKU = ASIN for STREGA products.
