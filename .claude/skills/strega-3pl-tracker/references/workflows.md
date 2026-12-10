@@ -48,7 +48,7 @@ Every recipe also ends the same way:
    - Link the tracking no.
    - Bump the order count in row 2 and the date range in row 1.
    - Extend the by-date summary.
-5a. **3PL Ledger.** One `FBM order` line per parcel (Qty 1, even with 2 jackets in one parcel): Reference = order ID, Details = `SKU · carton N · carrier tracking`, Check it in = `FBM Handover #N`. Orders sent from Amazon FBA by MCF get no line.
+5a. **3PL Ledger.** One `FBM order` line per parcel (Qty 1, even with 2 jackets in one parcel): Reference = order ID, Details = `SKU · carton N · carrier tracking`, Check it in = `FBM Handover #N`. If MUS Trading bought the label, type its cost in H (Label cost) on the same line; Amount becomes $3.50 + label. Orders sent from Amazon FBA by MCF get no line.
 6. **Stacking Plan.**
    - Update K "Do this" for cartons that are nearly empty, e.g. "Its last Brown M goes to the 10-Dec FBM order. Then flatten carton 25 and tell STREGA."
    - Delete a row only if the carton is gone.
@@ -179,8 +179,9 @@ What MUS Trading charges and how each line is written (rates on the 3PL Billing 
 | FBM order | Each FBM parcel packed and handed over (not MCF from FBA) | 1 per parcel | order date in FBM Handover |
 | Single order to FBA | Units picked loose into a new FBA box, or returns re-sent to FBA | loose units | same as the FBA shipment |
 | Storage | Once a month, dated the last day of the month | pallets used (MUS Trading confirms; blank until then) | month end |
-| Shipping label (at cost) | Only a label MUS Trading bought itself | 1, cost typed in Label cost | label date |
+| Shipping label (at cost) | Only a label MUS Trading bought that has no line of its own; for an FBM order, put the cost in H on the order's line instead | 1, cost typed in Label cost | label date |
 
+- Amount (column I) = Qty × Rate + Label cost, so a label bought by MUS Trading can sit on any line.
 - Labels STREGA sends (Amazon Buy Shipping, FBA box labels) are not charged. Returns checked and repacked have no rate yet: flag it if MUS Trading bills one.
 - "Single order to FBA" is taken as per unit packed loose into an FBA box. MUS Trading has not confirmed this yet; if they define it differently, fix the lines and the rate card text together.
 - When MUS Trading sends an invoice: set 3PL Billing B15 to the month, type their total in F24, and compare line by line. Report missing or extra charges; once a line matches, Status = Checked (accounts set Invoiced / Paid and the invoice no.).
