@@ -152,6 +152,7 @@ Customer returns go in the **Returns Log**, never the Movement Log.
 1. Add a row with A the date received, B the ASIN (C and D fill themselves in), E units, F condition, and G Action. Leave G blank while the item is held: a held return counts in stock (Stock by SKU T → K).
 2. When the return is sent back to FBA, set G to `Sent back to Amazon FBA` and fill I–L (batch, date sent, FBA shipment ID, Amazon reference ID).
 3. If the ASIN shows `⚠ ASIN not found`, check it for typos.
+4. **3PL Ledger.** One `Return check & restock` line per batch of returns MUS Trading checks, Qty = jackets, Check it in = `Returns Log rows N–M`. If they go back to FBA, the box is a separate `Carton out` line.
 
 ## Tracking status refresh (FBM Handover column J)
 
@@ -177,12 +178,13 @@ What MUS Trading charges and how each line is written (rates on the 3PL Billing 
 | Carton in | A MIMA shipment is delivered to MUS Trading | cartons delivered | delivery date |
 | Carton out | An FBA shipment leaves (whole cartons or new boxes) | boxes that left | dispatch / pickup date |
 | FBM order | Each FBM parcel packed and handed over (not MCF from FBA) | 1 per parcel | order date in FBM Handover |
-| Single order to FBA | Units picked loose into a new FBA box, or returns re-sent to FBA | loose units | same as the FBA shipment |
+| Return check & restock | A customer return MUS Trading checks and repacks (whether it stays at the 3PL or goes back to FBA) | returned jackets | date received (Returns Log) |
+| Single order to FBA | Units picked loose from an opened carton into a new FBA box | loose units | same as the FBA shipment |
 | Storage | Once a month, dated the last day of the month | pallets used (MUS Trading confirms; blank until then) | month end |
 | Shipping label (at cost) | Only a label MUS Trading bought that has no line of its own; for an FBM order, put the cost in H on the order's line instead | 1, cost typed in Label cost | label date |
 
 - Amount (column I) = Qty × Rate + Label cost, so a label bought by MUS Trading can sit on any line.
-- Labels STREGA sends (Amazon Buy Shipping, FBA box labels) are not charged. Returns checked and repacked have no rate yet: flag it if MUS Trading bills one.
+- Labels STREGA sends (Amazon Buy Shipping, FBA box labels) are not charged. Returns have their own rate (Return check & restock, $3 a jacket, added 10-Dec-2026); a return sent on to FBA also gets a Carton out line for its box.
 - "Single order to FBA" is taken as per unit packed loose into an FBA box. MUS Trading has not confirmed this yet; if they define it differently, fix the lines and the rate card text together.
-- When MUS Trading sends an invoice: set 3PL Billing B15 to the month, type their total in F24, and compare line by line. Report missing or extra charges; once a line matches, Status = Checked (accounts set Invoiced / Paid and the invoice no.).
+- When MUS Trading sends an invoice: set 3PL Billing B16 to the month, type their total in F26, and compare line by line. Report missing or extra charges; once a line matches, Status = Checked (accounts set Invoiced / Paid and the invoice no.).
 - If a rate changes: lines already invoiced must keep the old amount. Before changing the rate card, ask Yasir; one way is to add the new rate as a new service row (e.g. "FBM order (from Jan-27)") so older lines keep their price.

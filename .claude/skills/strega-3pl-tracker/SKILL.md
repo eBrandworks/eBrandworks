@@ -56,7 +56,7 @@ In short, after any movement:
    - Re-read Summary (J8 must say "✔ adds up").
    - Check the changed SKUs in Stock by SKU.
    - Check the Cartons TOTAL row.
-   - 3PL Billing row 41 must say "✔ adds up".
+   - 3PL Billing row 43 must say "✔ adds up".
    - If a SKU goes negative or the check breaks, stop and tell Yasir. Don't paper over it.
 8. **Report** (when working in the eBrandworks repo): refresh `3PL_STOCK_REPORT.md` and commit/push it in the same turn (see below).
 
@@ -105,7 +105,7 @@ Before committing, check that the SKU table's "In stock" and "On the way" column
 
 ## Billing ledger (3PL Billing + 3PL Ledger tabs)
 
-MUS Trading bills STREGA per carton in/out, per FBM order, per pallet of storage per month, for labels it buys (at cost), and per unit packed loose into an FBA box ("Single order to FBA"). The rates live on the **3PL Billing** rate card; the **3PL Ledger** has one line per charge, and accounts match it against MUS Trading's monthly invoice. Every logged movement that MUS Trading charges for gets its ledger line in the same turn. If Yasir asks what the 3PL invoice should be for a month, set 3PL Billing B15 to that month (or read the month-by-month table) and list the TBC lines. The ledger never changes stock.
+MUS Trading bills STREGA per carton in/out, per FBM order, per pallet of storage per month, for labels it buys (at cost), per customer return checked and restocked ($3 a jacket), and per unit packed loose into an FBA box ("Single order to FBA"). The rates live on the **3PL Billing** rate card; the **3PL Ledger** has one line per charge, and accounts match it against MUS Trading's monthly invoice. Every logged movement that MUS Trading charges for gets its ledger line in the same turn. If Yasir asks what the 3PL invoice should be for a month, set 3PL Billing B16 to that month (or read the month-by-month table) and list the TBC lines. The ledger never changes stock.
 
 ## Privacy
 

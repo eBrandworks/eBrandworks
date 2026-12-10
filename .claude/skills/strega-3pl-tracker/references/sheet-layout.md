@@ -141,9 +141,10 @@ Spreadsheet ID `1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4`. The layout below 
 ## 10. 3PL Billing and 3PL Ledger (billing)
 
 **3PL Billing (777004)**
-- Rows 5–11: rate card. A6:A11 are the service names, which the ledger's drop-down and lookups use: `Carton in`, `Carton out`, `FBM order`, `Storage`, `Shipping label (at cost)`, `Single order to FBA`. C = unit, D = rate (yellow, typed; D10 is the text "at cost"), E:I merged = when it is charged and where to check. Rename a service only here; never rename it in ledger rows.
-- B15: the month to check (yellow drop-down from A29:A39). Rows 17–22: lines, qty, unit, rate, amount and TBC lines for that month (formulas); row 23 TOTAL; F24 = MUS Trading's invoice total (yellow, typed); F25/G25 = difference and ✔ / ✖.
-- Rows 29–39: months Aug-2026 to Jun-2027 (A29 typed, A30 on `=EDATE(A29,1)`), one column per service, H total, I TBC lines. Row 40 TOTAL. **H41/I41: check that all ledger lines are inside these months** (must say ✔ adds up). Before Jul-2027, insert rows above row 40 and copy the row above.
+- Rows 5–12: rate card. A6:A12 are the service names, which the ledger's drop-down and lookups use: `Carton in`, `Carton out`, `FBM order`, `Storage`, `Shipping label (at cost)`, `Return check & restock`, `Single order to FBA`. C = unit, D = rate (yellow, typed; D10 is the text "at cost"), E:J merged = when it is charged and where to check. Rename a service only here; never rename it in ledger rows.
+- To add a service: insert the row *above* the last service (row 12) so `A6:A12` / `A6:D12` in the ledger drop-down and lookups stretch by themselves; insert its invoice-check row above the last service row there (copy the formulas from the row above and point A at the new rate-card row); insert a month-table column after the last service column, copy the formulas from the column to its left, set the headers in order (`=$A$6`…) and widen the Total formula.
+- B16: the month to check (yellow drop-down from A31:A41). Rows 18–24: one row per service with lines, qty, unit, rate, amount and TBC lines for that month (formulas); row 25 TOTAL; F26 = MUS Trading's invoice total (yellow, typed); F27/G27 = difference and ✔ / ✖.
+- Row 30 headers; rows 31–41: months Aug-2026 to Jun-2027 (A31 typed, A32 on `=EDATE(A31,1)`), B–H one column per service in rate-card order, I total, J TBC lines. Row 42 TOTAL. **I43/J43: check that all ledger lines are inside these months** (must say ✔ adds up). Before Jul-2027, insert rows above row 42 and copy the row above.
 
 **3PL Ledger (777005)**
 - Rows 1–2 title and how-to; A3 is a formula summary line (lines, total, TBC lines, not yet invoiced). Row 4 headers; lines from row 5, frozen at row 4.
