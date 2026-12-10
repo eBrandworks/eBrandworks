@@ -15,6 +15,8 @@ STREGA sells leather jackets on Amazon US. Stock is made by MIMA Apparel (Lahore
 
 ## 3PL inventory tracker (Google Sheet)
 
+- The skill `.claude/skills/strega-3pl-tracker/` holds the full method (tab layout, one recipe per movement, GOFO tracking script). Use it for any 3PL stock question or update.
+
 - "STREGA 3PL Inventory Tracker v2", ID `1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4`. Edit it in place.
 - The **Movement Log** tab is the only place stock moves are typed. One row per SKU per movement. The Movement Types are: Received at 3PL, Sent to Amazon FBA, Customer order (MCF / FBM), On the way to 3PL, Adjustment (+ / -). Product (column E) fills itself in.
 - Movement Log columns: A Date · B Shipment · C Movement Type · D SKU · E Product (auto) · F Units · G Amazon / Ref # · **H Carton no.** · I Notes. Column H holds the Pulse Fashion carton sticker number(s), e.g. "69, 70".

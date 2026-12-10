@@ -1,0 +1,147 @@
+# Sheet layout: STREGA 3PL Inventory Tracker v2
+
+Spreadsheet ID `1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4`. The layout below was checked on 10-Dec-2026. Rows move when people insert things, so confirm a row number by reading its label before you write to it.
+
+## Contents
+
+1. Tabs and sheet IDs
+2. Movement Log
+3. Stock by SKU (formulas)
+4. Summary
+5. Cartons
+6. Returns Log
+7. Warehouse Notice
+8. Stacking Plan
+9. FBM Handover
+10. Writing to the sheet: practical notes
+
+## 1. Tabs and sheet IDs
+
+`updateCells`, `repeatCell`, `insertDimension` and `deleteDimension` need the numeric sheet ID.
+
+| Tab | sheetId | What it is |
+|---|---|---|
+| Summary | 1647085748 | Headline numbers, shipments table, product lines, data notes |
+| Stock by SKU | 591973124 | One row per SKU. Formulas only, except the yellow count column |
+| Movement Log | 1576515383 | The only place stock moves are typed |
+| Cartons | 777002 | One row per numbered carton and where it is now |
+| Returns Log | 631097545 | Customer returns that come back to the 3PL |
+| Warehouse Notice | 777001 | Inbound MIMA shipments list for MUS Trading |
+| Stacking Plan | 777003 | Stacks by style and colour plus a carton list, for warehouse staff |
+| FBM Handover | 1963281018 | FBM order checklist for MUS Trading. Holds customer PII |
+
+## 2. Movement Log
+
+- Row 4 holds the headers and data starts at row 5. Always find the last filled row by reading column A and appending after it; never assume a row number.
+- Columns:
+  - **A Date**: write a date serial, e.g. 46366 = 10-Dec-2026 or 46359 = 3-Dec-2026 (serial = days since 30-Dec-1899). The cells are formatted dd-Mmm-yy.
+  - **B Shipment / Reference**, e.g. `MCF / FBM orders`, `3PL Ship 05 → FBA`, `Ship 81 · MIMA → 3PL`, `Ship 55 · MIMA → 3PL (sea)`.
+  - **C Movement Type**: exactly one of `Received at 3PL`, `Sent to Amazon FBA`, `Customer order (MCF / FBM)`, `On the way to 3PL`, `Adjustment (+ / -)`.
+  - **D SKU**: must already exist in Stock by SKU column E.
+  - **E Product (auto)**: a pre-filled formula. Never write to it; when writing a row, send A–D and F–I as two ranges.
+  - **F Units**: always positive. An Adjustment can be negative.
+  - **G Amazon / Ref #**: FBA shipment ID, carrier tracking no., or `EP-27 · FBA ID TBC`.
+  - **H Carton no.**: Pulse Fashion sticker number(s), e.g. `5, 6 (10 each)` or `36 (5)`. For FBM rows people often type `15 · Order 112-… · name (city) · Status: …` here; leave rows typed by others as they are.
+  - **I Notes**.
+- Stock by SKU counts Movement Log rows **5–388** only. Once the log passes about row 370, widen the ranges `'Movement Log'!$F$5:$F$388` (and D, C) in Stock by SKU G:L for every SKU row. Tell Yasir when you do this.
+
+## 3. Stock by SKU (formulas, don't type over)
+
+- Rows 4–5 are headers, SKU rows run 6–90 and **row 91 is TOTAL**. The rows are grouped in product blocks; column B is the product line name that Summary uses.
+- Columns:
+  - A # · B Product · C Colour · D Size · E SKU · F ASIN (FNSKU = ASIN)
+  - G Received at 3PL · H Sent to Amazon FBA · I Customer orders · J Adjustments
+  - **K IN STOCK AT 3PL NOW** `=G-H-I+J+T` · **L On the way** · M Expected after arrival `=K+L` · N Status
+  - **O MUS Trading physical count** (yellow, typed) · P Difference `=O-K`
+  - Q–T Returns from the Returns Log (T = returns held at the 3PL, included in K)
+- G, H, I, J and L are `SUMIFS('Movement Log'!$F$5:$F$388, …D…, $E6, …C…, "<type>")`.
+- **To add a new SKU:**
+  1. Insert a row inside its product block, not at the end, so the Summary SUMIFS ranges and the TOTAL row pick it up.
+  2. Type A–F.
+  3. Copy G:T from the row above (copyPaste PASTE_NORMAL keeps the relative `$E` reference).
+  4. Renumber column A.
+  5. Check that TOTAL row 91 (now 92) still sums the whole block.
+  6. If the SKU is new, add it to the Movement Log SKU drop-down validation too.
+
+## 4. Summary
+
+- **B5:J8 headline**: B5 Received, D5 Sent to FBA, F5 Customer orders, H5 In stock now, J5 On the way (all SUMs of Stock by SKU). Row 6 has captions; **J6 is typed text** describing what is on the way (e.g. "Ships 79 & 81 · cartons 78–82 · dispatched 9-Dec"), so update it when that changes. **J8 is the check**: it must read `✔ adds up`.
+- **Shipments table**: header row 11, data rows 12–24 (as of 10-Dec). The columns are B Shipment · D From → To · E Mode · F Date · G Units · H Status text · I Delivery (`Delivered` / `To be delivered`). This table is typed.
+  - The MCF / FBM row (row 15) holds a running G total of customer orders (it should equal F5) and a status text listing order batches. When you log FBM orders, update both.
+  - **Row 25** is a formula counting MIMA shipments over `$G$12:$G$23` / `$I$12:$I$23` / `$D$12:$D$23`. When you add a shipment row, insert it *inside* that range (above the last row), or widen the formula's ranges so new MIMA rows are counted.
+- **By product line**: header row 27, lines from row 28 (Women Biker (Moto), Men's Bomber, Women's Bomber, Men's Puffer Vest, …) to about row 38. These are formulas: `SUMIFS('Stock by SKU'!…, 'Stock by SKU'!$B$6:$B$90, $B28)`.
+- **B57**: data notes, typed text. Rewrite it when a shipment is added or changed, keeping it short and dated.
+
+## 5. Cartons
+
+- Row 4 holds the headers; **carton n is at row n + 4** (carton 1 = row 5, carton 82 = row 86). TOTAL is at row 87 (it moves down as cartons are added).
+- Columns: A Carton no. · B Shipment (`Ship 55 · sea`, `Ship 81`, …) · C Contents as marked · D SKU × qty · E Pcs · F Gross kg · **G Where now** · H Notes.
+- "Where now" always starts with one of these, because the TOTAL row and the Stacking Plan count by prefix:
+  - `At MUS Trading` (sealed), or `At MUS Trading · opened (…) · ≈N SKU left`
+  - `Sent to Amazon FBA · 3PL Ship 05 · EP-27, 103 pcs, dispatched 3-Dec-2026 (whole carton, box 1 of 11) · FBA ID TBC`
+  - `On the way · Ship 81 (dispatched 9-Dec-2026)`
+  - `At MUS Trading · count pending` (cartons 50, 56 and 68 of Ship 55)
+- TOTAL row: B `=COUNTIF(G5:G86,"At MUS Trading*")&" cartons at MUS Trading"`, E and F are sums, G counts `Sent*` and `On the way*`. When you add carton rows, insert them above TOTAL and widen these ranges.
+- No customer names in "Where now": the Stacking Plan shows this text to warehouse staff. Use the order date instead ("1 out for FBM 10-Dec").
+
+## 6. Returns Log
+
+- Headers are at row 4 and data starts at row 5.
+- Warehouse columns: A Date received · B ASIN · C SKU (auto) · D Product (auto) · E Units · F Condition after check · G Action (`Sent back to Amazon FBA`, `Sent back to MIMA`, `Disposed`, or blank while held) · H Notes.
+- STREGA columns: I Return batch · J Date sent out · K FBA shipment ID · L Amazon reference ID.
+- Stock by SKU Q–T read rows 5–154. C and D are formulas.
+
+## 7. Warehouse Notice
+
+- A2 is the "Updated …" line.
+- Rows 5+ list one MIMA shipment each, in columns A–G: Shipment · Packed / dispatched · Cartons · Pieces · Gross kg · Tracking / AWB · Status.
+- The Total row follows; keep its sums covering every shipment row.
+- Update it when a MIMA shipment is dispatched or delivered.
+
+## 8. Stacking Plan (for MUS Trading staff)
+
+- A2 is the "Revised …" line. Rows 4–12 are the rules. E14 is the max cartons per stack and E15 the number of front stacks; both are yellow and typed by the warehouse.
+- **Stacks table**: header row 18, stacks A1–F2 in rows 19–41, TOTAL row 42, **check row 43** (E43 must start with `✔`). The whole table is formulas.
+- **Carton list**: header row 46, data from row 47, in stacking order. The columns are:
+
+  | Column | What it holds | Typed or formula |
+  |---|---|---|
+  | A | Stack | typed |
+  | B | Carton no. | typed |
+  | C | Shipment | lookup from Cartons |
+  | D | Pcs packed | lookup from Cartons |
+  | E | Gross kg | lookup from Cartons |
+  | F | Status (Opened / Sealed / On the way) | lookup |
+  | G | Stacks inside | typed |
+  | H | Put it | lookup |
+  | I | Contents | lookup from Cartons |
+  | J | Where now | lookup from Cartons |
+  | K | Do this | typed instruction |
+
+  The formulas use open ranges such as `$A$47:$A`, so deleting or inserting carton-list rows is safe.
+- When cartons leave for Amazon, **delete** their rows (deleteDimension). When cartons arrive or a plan is cancelled, **insert** rows in their stack and copy the C:J formulas from a neighbour.
+- No customer names anywhere on this tab. Keep it out of `3PL_STOCK_REPORT.md` until Yasir says it has been shared.
+
+## 9. FBM Handover (customer PII, sheet only)
+
+- Rows 1–3 are the title, the subtitle ("… · 67 orders · …") and the warehouse instructions. Update the order count and date range in rows 1–2 when you add orders.
+- Rows 4–14 are the summary block: C5:D9 counts (total, packed ✔, handed ✔, not yet, on hold) and F5:I14 by order date. These are COUNTIF/COUNTIFS formulas. When you add a new order date, extend the by-date list or fold it into the last bucket (e.g. "07–10 Dec").
+- **Row 15 holds the headers and orders run from row 16** (67 orders = rows 16–82). Notes are at rows 84–85.
+- Columns:
+  - A # · B Order date · C Order ID · D Carton no. · E Item (as on label) · F SKU · G ASIN · H Ship to (name, city, state)
+  - I Carrier · **J Delivery status** · K Tracking no. (hyperlinked to the carrier's tracking page; copy the link format of an existing row for the same carrier)
+  - **L Packed & labelled ✔ · M Handed to carrier ✔ · N Handover date · O Warehouse remarks** (yellow, filled in by the warehouse; never overwrite them)
+  - P Note from STREGA
+- Conditional formatting covers A16:K82 and L16:M82. The drop-downs are L:M (✔/✘) and N (date). When adding rows, insert them **above row 83** (inside the ranges) so the formatting, drop-downs and summary formulas extend.
+- Columns A–C are frozen; no rows are frozen (Yasir asked for that on 10-Dec).
+
+## 10. Writing to the sheet: practical notes
+
+- Read the target range first. Write values with `update_values` (USER_ENTERED) and formulas with `update_formulas`. Use `update_spreadsheet` batchUpdate for inserts, deletes, formatting and find/replace.
+- Movement Log rows: send `A{r}:D{r}` and `F{r}:I{r}` in one call so E keeps its formula.
+- After writing, re-read Summary B5:J8 and the changed Stock by SKU rows. Never leave the check showing `✖`.
+- Copying a formatted .xlsx in as a new tab:
+  1. Upload it with Drive `create_file` (it converts to a Google Sheet).
+  2. Run `copy_sheet_to_another_spreadsheet` into the tracker.
+  3. Rename the tab and set its index.
+  4. Trash the temporary Drive file.
