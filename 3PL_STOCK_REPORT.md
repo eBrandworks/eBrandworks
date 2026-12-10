@@ -150,10 +150,6 @@ Both cartons are 16 × 13 × 23 in.
 
 Next MIMA → 3PL shipment starts at **carton 83**. Cartons: 56 at MUS Trading, 21 sent to FBA, 5 on the way (82 in total). New SKUs added 10-Dec from the New UPCs list (ASIN TBC): MZegBL-L (Men's Zeg, new product line), MB-AGray-3XL, W-BikerAGray-M, WOver-L.
 
-## Stacking plan
-
-The **Stacking Plan** tab (added 10-Dec-2026) gives every carton a stack code by style and colour, so MUS Trading can stack tighter and pick faster: A1–A6 Men's Bomber Brown (one stack per size), B Men's Bomber Black / Antique Grey and A2 Aviator, C Puffer Vests, D Collar, Quilted Biker, Heritage Patchwork and Zeg, E Women Biker, F Women's Bomber and Oversized. It lists 58 carton positions at MUS Trading (56 numbered cartons plus the unnumbered Ship 54 Quilted Biker and Patchwork lots) and 5 on the way; at 4 cartons high that is 25 floor spots. Front stacks (most customer orders): Men's Bomber Brown L, M and XL, Men's Bomber Black, Women Biker Black and Cognac Vest. Stock and carton details in the tab are formulas over Stock by SKU and Cartons, and its check row confirms every unit has a stack.
-
 ## Open items
 
 1. Any new 3PL → FBA dispatch is not in the sheet yet (no shipment ID on file). Also AWB numbers for Ships 79 and 81.
@@ -166,4 +162,3 @@ The **Stacking Plan** tab (added 10-Dec-2026) gives every carton a stack code by
 8. Check that Amazon received 3PL Ship 03 (43 pcs, 5-Oct).
 9. ASINs for SKUs marked TBC: W-BikerDChoc, MVest-Cognac S/M/XXL, MB-AGray, MB-A2-A.Brown, W-BikerAGray-M, WOver-L, MZegBL-L.
 10. Exact receipt date for Ship 55 and MUS Trading's box count.
-11. MUS Trading to count the unnumbered Ship 54 cartons (Quilted Biker, Heritage Patchwork) and fill in the bay for each stack on the Stacking Plan tab. Carton 12 looks empty and carton 25 has about 1 left: flatten them once empty.
