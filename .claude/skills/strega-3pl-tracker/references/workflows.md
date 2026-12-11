@@ -183,6 +183,7 @@ What MUS Trading charges and how each line is written (rates on the 3PL Billing 
 | Storage | Once a month, dated the last day of the month | pallets used (MUS Trading confirms; blank until then) | month end |
 | Shipping label (at cost) | Only a label MUS Trading bought that has no line of its own; for an FBM order, put the cost in H on the order's line instead | 1, cost typed in Label cost | label date |
 
+- MUS Trading staff update these billing tabs themselves (from 11-Dec-2026). Read both tabs live before writing; never overwrite their rates, quantities, label costs or statuses; before adding a line, look for one they already entered for the same shipment / order / return.
 - Amount (column I) = Qty × Rate + Label cost, so a label bought by MUS Trading can sit on any line.
 - Labels STREGA sends (Amazon Buy Shipping, FBA box labels) are not charged. Returns have their own rate (Return check & restock, $3 a jacket, added 10-Dec-2026); a return sent on to FBA also gets a Carton out line for its box.
 - "Single order to FBA" is taken as per unit packed loose into an FBA box. MUS Trading has not confirmed this yet; if they define it differently, fix the lines and the rate card text together.
