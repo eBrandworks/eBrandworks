@@ -77,14 +77,17 @@ Spreadsheet ID `1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4`. The layout below 
 
 ## 5. Cartons
 
-- Row 4 holds the headers; **carton n is at row n + 4** (carton 1 = row 5, carton 82 = row 86). TOTAL is at row 87 (it moves down as cartons are added).
+- Rows 3–5 (added 11-Dec-2026): summary block, all formulas — A3:B4 cartons with stock at MUS Trading, C4 units in stock (`=Summary!$H$5`), D4 sealed / opened / count pending, E3:F4 empty cartons, G4 cartons sent to Amazon FBA, H4 cartons and pcs on the way (`Summary!$J$5`); row 5 is the legend. They count column G over `$G$8:$G$90` (TOTAL row included so the range stretches when cartons are inserted above TOTAL).
+- Row 7 holds the headers (rows 1–7 frozen); **carton n is at row n + 7** (carton 1 = row 8, carton 82 = row 89). TOTAL is at row 90 (it moves down as cartons are added).
+- **Hot red rows:** a conditional format on A8:H90 fills a row red with white bold text when G starts `Sent to Amazon FBA` or contains `Empty`. So when a carton ships to FBA or its last piece goes, the row turns red by itself once G is updated.
 - Columns: A Carton no. · B Shipment (`Ship 55 · sea`, `Ship 81`, …) · C Contents as marked · D SKU × qty · E Pcs · F Gross kg · **G Where now** · H Notes.
 - "Where now" always starts with one of these, because the TOTAL row and the Stacking Plan count by prefix:
   - `At MUS Trading` (sealed), or `At MUS Trading · opened (…) · ≈N SKU left`
   - `Sent to Amazon FBA · 3PL Ship 05 · EP-27, 103 pcs, dispatched 3-Dec-2026 (whole carton, box 1 of 11) · FBA ID TBC`
   - `On the way · Ship 81 (dispatched 9-Dec-2026)`
   - `At MUS Trading · count pending` (cartons 50, 56 and 68 of Ship 55)
-- TOTAL row: B `=COUNTIF(G5:G86,"At MUS Trading*")&" cartons at MUS Trading"`, E and F are sums, G counts `Sent*` and `On the way*`. When you add carton rows, insert them above TOTAL and widen these ranges.
+  - `At MUS Trading · Empty · opened for FBM (…) · 0 SKU left` when every piece is out (the row turns red; the Stacking Plan shows "Flatten and remove")
+- TOTAL row: B `=COUNTIF(G8:G89,"At MUS Trading*")&" cartons at MUS Trading"` (includes empty ones), E and F are sums, G counts `Sent*` and `On the way*`. When you add carton rows, insert them above TOTAL and widen these ranges.
 - No customer names in "Where now": the Stacking Plan shows this text to warehouse staff. Use the order date instead ("1 out for FBM 10-Dec").
 
 ## 6. Returns Log

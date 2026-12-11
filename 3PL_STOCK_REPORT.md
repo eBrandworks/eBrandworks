@@ -1,6 +1,6 @@
 # STREGA · 3PL stock report (MUS Trading, Chino CA)
 
-**As of 10-Dec-2026**, copied from the live tracker: [STREGA 3PL Inventory Tracker v2](https://docs.google.com/spreadsheets/d/1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4) (Summary, Stock by SKU, Cartons).
+**As of 11-Dec-2026**, copied from the live tracker: [STREGA 3PL Inventory Tracker v2](https://docs.google.com/spreadsheets/d/1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4) (Summary, Stock by SKU, Cartons).
 Claude refreshes this file every time it changes the tracker. If someone edits the sheet directly, the sheet wins: read it first, then refresh this file.
 
 ## Headline
@@ -10,6 +10,8 @@ Claude refreshes this file every time it changes the tracker. If someone edits t
 | 942 | 415 | 69 | **458** | 59 (Ships 79 + 81) | 517 | 0 |
 
 Check: 942 − 415 − 69 + 0 = 458 ✔
+
+Cartons (Cartons tab summary): **46 with stock at MUS Trading** (27 sealed · 16 opened · 3 count pending) · 2 empty (12 and 25, to flatten) · 29 sent to Amazon FBA · 5 on the way (78–82). Sent and empty cartons show in hot red on the Cartons tab.
 
 Ship 77 (23 pcs, cartons 76–77) was delivered to MUS Trading on 8-Dec-2026 and is in stock. Ships 79 (37 pcs, cartons 78–80) and 81 (22 pcs, cartons 81–82) left MIMA on 9-Dec-2026 and are on the way. FBM orders are logged up to 9-Dec: the 6 orders of 7–9 Dec (MBJB-M ×3 from carton 25, MBJB-L ×2 from carton 15, MBJBL-XXL ×1 from carton 73) were added to the sheet directly. 6 more FBM orders (entered 9-Dec, to ship 10-Dec: MBJB-L ×3 from carton 15, MBJB-S ×1 from 36, MBJB-M ×1 from 25, MBJB-XL ×1 from 4) are in the log too. 3PL Ship 05 is the **EP-27 FBA shipment, 103 pcs in 11 boxes**, dispatched from MUS Trading on 3-Dec-2026 and logged in the tracker on 10-Dec-2026 (FBA shipment ID and tracking still to come). It replaces the 127-pc plan FBA1B0KFBMCN, which was logged earlier the same day and then taken out because it used the same cartons.
 

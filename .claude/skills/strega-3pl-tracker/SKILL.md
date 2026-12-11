@@ -23,7 +23,7 @@ If the live sheet and anything you remember (or the saved report) disagree, the 
 ## Answering "what's in stock / is this available"
 
 1. Read `Stock by SKU!A6:L91` (column K = in stock now, L = on the way) and `Summary!B5:J8` for the headline numbers.
-2. For cartons, read `Cartons!A5:H86` ("Where now" in column G).
+2. For cartons, read `Cartons!A3:H89`: the summary in rows 3–4, then one row per carton from row 8 ("Where now" in column G; red rows = sent to FBA or empty).
 3. Answer SKU-wise with the ASIN, and give the carton numbers where the units are. Say which cartons are sealed and whole and which are opened. A "≈" count in a carton is an estimate from the orders logged against it, so say that.
 4. For an FBA plan, check every SKU against column K. Then build it from sealed whole cartons first, so MUS Trading doesn't have to open boxes. Use opened cartons only for the remainder. Then show:
    - a box list: box no. · carton · SKU · ASIN · qty · condition · gross kg from the Cartons tab;
