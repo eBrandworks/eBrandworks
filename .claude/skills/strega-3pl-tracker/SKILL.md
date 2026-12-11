@@ -46,7 +46,7 @@ Each kind of movement has its own recipe in `references/workflows.md`. Read the 
 
 In short, after any movement:
 
-1. **Movement Log:** append rows after the last filled row. Write columns A–D and F–I only; column E (Product) is a pre-filled formula. Write dates as date serial numbers (formatted dd-Mmm-yy).
+1. **Movement Log:** append rows after the last filled row. Write columns A–D and F–J only (G order ID, H tracking / FBA ID, I carton, J notes); column E (Product) is a pre-filled formula. Write dates as date serial numbers (formatted dd-Mmm-yy).
 2. **Cartons tab, "Where now":** update every carton that shipped, was opened, or arrived. When pieces leave an opened carton, say how many are left ("≈3 MBJB-S left").
 3. **Summary:** add or update the shipments-table row for a shipment, and its data note in B57.
 4. **Stacking Plan:** delete the rows of cartons that left, and add rows for cartons that arrived or came back. Then check the plan's row 43 still says ✔.

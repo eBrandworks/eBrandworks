@@ -41,11 +41,13 @@ Spreadsheet ID `1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4`. The layout below 
   - **B Shipment / Reference**, e.g. `MCF / FBM orders`, `3PL Ship 05 → FBA`, `Ship 81 · MIMA → 3PL`, `Ship 55 · MIMA → 3PL (sea)`.
   - **C Movement Type**: exactly one of `Received at 3PL`, `Sent to Amazon FBA`, `Customer order (MCF / FBM)`, `On the way to 3PL`, `Adjustment (+ / -)`.
   - **D SKU**: must already exist in Stock by SKU column E.
-  - **E Product (auto)**: a pre-filled formula. Never write to it; when writing a row, send A–D and F–I as two ranges.
+  - **E Product (auto)**: a pre-filled formula. Never write to it; when writing a row, send A–D and F–J as two ranges.
   - **F Units**: always positive. An Adjustment can be negative.
-  - **G Amazon / Ref #**: FBA shipment ID, carrier tracking no., or `EP-27 · FBA ID TBC`.
-  - **H Carton no.**: Pulse Fashion sticker number(s), e.g. `5, 6 (10 each)` or `36 (5)`. For FBM rows people often type `15 · Order 112-… · name (city) · Status: …` here; leave rows typed by others as they are.
-  - **I Notes**.
+  - **G Amazon Order ID** (added 11-Dec-2026): the Amazon order ID on FBM / MCF rows, e.g. `111-4388600-7640225`; blank on other rows. A 2-jacket parcel has the same order ID on both SKU rows. Formatted as plain text.
+  - **H Amazon / Ref #**: carrier tracking no. (FBM / MCF), FBA shipment ID, AWB, or `EP-27 · FBA ID TBC`.
+  - **I Carton no.**: Pulse Fashion sticker number(s) only, e.g. `5, 6 (10 each)`, `36 (5)` or `TBC`. If someone types `15 · Order 112-… · name · Status` here, move the order ID to G and the rest to J.
+  - **J Notes**: buyer first name (city), status and anything else.
+- Cross-check: every FBM row's order ID + SKU should match one FBM Handover row with the same tracking no. (H = Handover K). On 11-Dec-2026 all 66 FBM rows with order IDs matched; the 12-Nov order 114-1626327-7641829 predates the Handover tab.
 - Stock by SKU counts Movement Log rows **5–388** only. Once the log passes about row 370, widen the ranges `'Movement Log'!$F$5:$F$388` (and D, C) in Stock by SKU G:L for every SKU row. Tell Yasir when you do this.
 
 ## 3. Stock by SKU (formulas, don't type over)

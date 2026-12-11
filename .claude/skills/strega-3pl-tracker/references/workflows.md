@@ -35,9 +35,11 @@ Every recipe also ends the same way:
    - C: `Customer order (MCF / FBM)`
    - D: the SKU that actually leaves. If a replacement SKU is sent, log that SKU.
    - F: 1
-   - G: the carrier tracking no.
-   - H: `15 · Order 112-8697139-2292246 · First name (City, ST) · Status: Labels created`
-   - I: notes, if any.
+   - G: the Amazon order ID, e.g. `112-8697139-2292246`
+   - H: the carrier tracking no.
+   - I: the carton, e.g. `15`
+   - J: `First name (City, ST) · Status: Labels created`
+   - Then cross-check G + D + H against the FBM Handover row for the same order.
 3. **Cartons.** Update G for each carton picked from. Example: `At MUS Trading · opened (… ; 3 out for FBM 10-Dec) · ≈5 MBJB-L left`. Use no customer names. When a carton reaches ≈0, say so and point to the next carton ("next from 72").
 4. **Summary.**
    - Row 15 (MCF / FBM): set G to the new customer-order total, which must equal F5.
@@ -65,10 +67,10 @@ Every recipe also ends the same way:
 2. **Check stock.** Check every SKU against Stock by SKU K, and check that every carton named is still `At MUS Trading`.
 3. **Movement Log.** Add one row per SKU per carton group, for example:
    ```
-   03-Dec-26 | 3PL Ship 05 → FBA | Sent to Amazon FBA | MBJB-XL | (auto) | 20 | EP-27 · FBA ID TBC | 5, 6 (10 each) |
+   03-Dec-26 | 3PL Ship 05 → FBA | Sent to Amazon FBA | MBJB-XL | (auto) | 20 | (no order ID) | EP-27 · FBA ID TBC | 5, 6 (10 each) |
    Whole cartons, kept sealed · boxes 1–2 of 11 · EP-27 FBA shipment, 103 pcs in 11 boxes · dispatched from MUS Trading 3-Dec-2026 · FBA shipment ID and tracking TBC
    ```
-   For a new mixed box, use `36 (5)` in H and `Box 9 of 11 (new box: 5 MBJB-S + 5 MBJBL-XL)` in I.
+   For a new mixed box, use `36 (5)` in I and `Box 9 of 11 (new box: 5 MBJB-S + 5 MBJBL-XL)` in J.
 4. **Cartons.**
    - Whole cartons: `Sent to Amazon FBA · 3PL Ship 05 · EP-27, 103 pcs, dispatched 3-Dec-2026 (whole carton, box X of N) · FBA ID TBC`.
    - Cartons that only gave some pieces: `At MUS Trading · opened (5 to FBA EP-27 (3-Dec) box 9; …) · ≈N SKU left`.
@@ -79,7 +81,7 @@ Every recipe also ends the same way:
 6. **Stacking Plan.** Delete the rows of whole cartons that left, update K for opened ones, and check that row 43 reads ✔.
 7. **Totals check.** The plan's stated total must equal the sum of its boxes. If the name says 128 but the boxes add to 127, log what is in the boxes and flag it.
 7a. **3PL Ledger.** One `Carton out` line with Qty = boxes that left (whole cartons + new boxes). If any boxes were packed from loose units, add a `Single order to FBA` line with Qty = those loose units and list them per box in Details.
-8. List the FBA shipment ID and tracking as an open item until Yasir gives them. Later, find/replace `FBA ID TBC` in Movement Log G/I, the Cartons G column and the Summary row.
+8. List the FBA shipment ID and tracking as an open item until Yasir gives them. Later, find/replace `FBA ID TBC` in Movement Log H/J, the Cartons G column and the Summary row.
 
 ### Building a plan before it ships (no writes)
 
@@ -112,9 +114,9 @@ Cancelling it in Seller Central is Yasir's job; list it as an open item.
 2. **Movement Log.** Add one row per SKU:
    - B: `Ship NN · MIMA → 3PL`
    - C: `On the way to 3PL`
-   - G: the AWB (or `AWB TBC`)
-   - H: the cartons, e.g. `81, 82`
-   - I: e.g. `Dispatched by MIMA 9-Dec-2026 · invoice …`
+   - H: the AWB (or `AWB TBC`)
+   - I: the cartons, e.g. `81, 82`
+   - J: e.g. `Dispatched by MIMA 9-Dec-2026 · invoice …`
 3. **Cartons.**
    - Insert one row per carton above TOTAL, with A–F from the labels and G `On the way · Ship NN (dispatched dd-Mmm-yyyy)`.
    - Widen the TOTAL formulas' ranges.
@@ -129,7 +131,7 @@ Cancelling it in Seller Central is Yasir's job; list it as an open item.
 
 **Input**: MUS Trading or a carrier confirms delivery, ideally with a count per carton.
 
-1. **Movement Log.** Filter Shipment = that shipment and change C from `On the way to 3PL` to `Received at 3PL`. Set A to the delivery date and note it in I ("Delivered to MUS Trading 8-Dec (both cartons)").
+1. **Movement Log.** Filter Shipment = that shipment and change C from `On the way to 3PL` to `Received at 3PL`. Set A to the delivery date and note it in J ("Delivered to MUS Trading 8-Dec (both cartons)").
 2. If the count differs from the packing list, keep the packing-list rows and add `Adjustment (+ / -)` rows for the difference (see below). Don't edit the received units.
 3. **Cartons.** Set G to `At MUS Trading`.
 4. **Summary.** Set the shipment row's status to `Delivered to 3PL dd-Mmm · cartons …` and I to `Delivered`. Update the J6 caption.
@@ -142,7 +144,7 @@ Cancelling it in Seller Central is Yasir's job; list it as an open item.
 Use these when MUS Trading counts a carton or SKU and it differs from the sheet, e.g. Ship 55 cartons 50, 56 and 68, which are marked differently from MIMA's packing list (MBJBL-L/XL, MBJB-L/XL, MLVBR-XL/XXL).
 
 1. Type the count in Stock by SKU **O** (yellow). P then shows the difference.
-2. **Movement Log.** For each SKU that differs, add a row with C `Adjustment (+ / -)`, F the signed difference, and I `Count by MUS Trading dd-Mmm · carton NN · was X, counted Y`.
+2. **Movement Log.** For each SKU that differs, add a row with C `Adjustment (+ / -)`, F the signed difference, and J `Count by MUS Trading dd-Mmm · carton NN · was X, counted Y`.
 3. Update the Cartons C/D/G entries for the counted carton, then clear the count-pending wording.
 
 ## Returns
