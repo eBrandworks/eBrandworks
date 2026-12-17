@@ -50,7 +50,7 @@ Every recipe also ends the same way:
    - Link the tracking no.
    - Bump the order count in row 2 and the date range in row 1.
    - Extend the by-date summary.
-5a. **3PL Ledger.** One `FBM order` line per parcel (Qty 1, even with 2 jackets in one parcel): Reference = order ID, Details = `SKU · carton N · carrier tracking`, Check it in = `FBM Handover #N`. If MUS Trading bought the label, type its cost in H (Label cost) on the same line; Amount becomes $3.50 + label. Orders sent from Amazon FBA by MCF get no line.
+5a. **3PL Ledger.** One `FBM order` line per parcel (Qty 1, even with 2 jackets in one parcel): Reference = order ID, Details = `SKU · carton N`, Carrier (E) = e.g. `GOFO` / `UPS Ground Saver`, Tracking no. (F) = the tracking number, Check it in = `FBM Handover #N`. If MUS Trading bought the label, type its cost in J (Label cost) on the same line; Amount becomes $3.50 + label. Orders sent from Amazon FBA by MCF get no line.
 6. **Stacking Plan.**
    - Update K "Do this" for cartons that are nearly empty, e.g. "Its last Brown M goes to the 10-Dec FBM order. Then flatten carton 25 and tell STREGA."
    - Delete a row only if the carton is gone.
@@ -137,7 +137,7 @@ Cancelling it in Seller Central is Yasir's job; list it as an open item.
 4. **Summary.** Set the shipment row's status to `Delivered to 3PL dd-Mmm · cartons …` and I to `Delivered`. Update the J6 caption.
 5. **Warehouse Notice.** Set the status to `Delivered to MUS Trading (dd-Mmm)`.
 6. **Stacking Plan.** The status follows automatically. Check that row 43 reads ✔.
-7. **3PL Ledger.** One `Carton in` line dated the delivery date, Qty = cartons delivered, Details = carton numbers, pcs and AWB.
+7. **3PL Ledger.** One `Carton in` line dated the delivery date, Qty = cartons delivered, Details = carton numbers, pcs and kg; Carrier (E) = e.g. `FedEx`; Tracking no. (F) = the AWB (`AWB TBC` until known).
 
 ## Adjustments (counts)
 
@@ -183,10 +183,11 @@ What MUS Trading charges and how each line is written (rates on the 3PL Billing 
 | Return check & restock | A customer return MUS Trading checks and repacks (whether it stays at the 3PL or goes back to FBA) | returned jackets | date received (Returns Log) |
 | Single order to FBA | Units picked loose from an opened carton into a new FBA box | loose units | same as the FBA shipment |
 | Storage | Once a month, dated the last day of the month | pallets used (MUS Trading confirms; blank until then) | month end |
-| Shipping label (at cost) | Only a label MUS Trading bought that has no line of its own; for an FBM order, put the cost in H on the order's line instead | 1, cost typed in Label cost | label date |
+| Shipping label (at cost) | Only a label MUS Trading bought that has no line of its own; for an FBM order, put the cost in J (Label cost) on the order's line instead | 1, cost typed in Label cost | label date |
 
 - MUS Trading staff update these billing tabs themselves (from 11-Dec-2026). Read both tabs live before writing; never overwrite their rates, quantities, label costs or statuses; before adding a line, look for one they already entered for the same shipment / order / return.
-- Amount (column I) = Qty × Rate + Label cost, so a label bought by MUS Trading can sit on any line.
+- Ledger columns (from 17-Dec-2026): A Date · B Service · C Reference · D Details (cartons, SKU) · E Carrier · F Tracking no. · G Qty · H Unit · I Rate · J Label cost · K Amount · L Check it in · M Status · N Invoice no. · O Notes.
+- Amount (column K) = Qty × Rate + Label cost, so a label bought by MUS Trading can sit on any line.
 - Labels STREGA sends (Amazon Buy Shipping, FBA box labels) are not charged. Returns have their own rate (Return check & restock, $3 a jacket, added 10-Dec-2026); a return sent on to FBA also gets a Carton out line for its box.
 - "Single order to FBA" is taken as per unit packed loose into an FBA box. MUS Trading has not confirmed this yet; if they define it differently, fix the lines and the rate card text together.
 - When MUS Trading sends an invoice: set 3PL Billing B16 to the month, type their total in F26, and compare line by line. Report missing or extra charges; once a line matches, Status = Checked (accounts set Invoiced / Paid and the invoice no.).

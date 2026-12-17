@@ -1,6 +1,6 @@
 # STREGA · 3PL stock report (MUS Trading, Chino CA)
 
-**As of 16-Dec-2026**, copied from the live tracker: [STREGA 3PL Inventory Tracker v2](https://docs.google.com/spreadsheets/d/1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4) (Summary, Stock by SKU, Cartons).
+**As of 17-Dec-2026**, copied from the live tracker: [STREGA 3PL Inventory Tracker v2](https://docs.google.com/spreadsheets/d/1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4) (Summary, Stock by SKU, Cartons).
 Claude refreshes this file every time it changes the tracker. If someone edits the sheet directly, the sheet wins: read it first, then refresh this file.
 
 ## Headline
@@ -230,5 +230,5 @@ Next MIMA → 3PL shipment starts at **carton 83**. Cartons: 48 at MUS Trading (
 9. ASINs for SKUs marked TBC: W-BikerDChoc, MVest-Cognac S/M/XXL, MB-AGray, MB-A2-A.Brown, W-BikerAGray-M, WOver-L, MZegBL-L.
 10. Exact receipt date for Ship 55 and MUS Trading's box count.
 11. FBA1B0KFBMCN (127-pc plan) did not ship. Cancel it in Seller Central, or make a new plan from the stock now at MUS Trading.
-12. Billing ledger (tracker tabs 3PL Billing and 3PL Ledger, made 10-Dec-2026, $620.00 priced so far over 131 lines (incl. 9 FBM order lines for the 14-Dec orders) (incl. the 5-carton Carton out line for 3PL Ship 06, 25 FBM order lines for 12–13 Dec and Carton in lines for Ship 81 (2 cartons) and Ship 79 (3 cartons)) at Carton in/out $1.25, incl. a $12.00 label on order 114-1626327-7641829, Ship 55 Carton in at a typed $1.00 a carton, and the new Return check & restock rate of $3 a jacket for Return batch 01): MUS Trading to confirm pallets per month for storage, the carton count of Ship 54 and the box counts of 3PL Ships 02 and 03 (8 lines show TBC), what "Single order to FBA" covers, and whether the Aug–Oct (TEXPERTS) months were already billed.
+12. Billing ledger (tracker tabs 3PL Billing and 3PL Ledger, made 10-Dec-2026; MUS Trading staff now fill in label costs and statuses themselves). On 17-Dec the ledger reads 131 lines, $1,460.16 in all (MUS Trading's label costs included), 7 lines with Qty TBC; 3PL Billing check ✔ adds up. From 17-Dec the ledger's Details column is split in three: D Details (cartons, SKU) · E Carrier · F Tracking no. Still open with MUS Trading: pallets per month for storage, the carton count of Ship 54, the box counts of 3PL Ships 02 and 03, what "Single order to FBA" covers, and whether the Aug–Oct (TEXPERTS) months were already billed.
 13. Stock check: FBM order 114-5587618-4494608 (23-Nov, tracking TBA336767459142) is in the Movement Log twice, as MBJBL-M ×1 (23-Nov) and as the MBJBL-L ×1 replacement (30-Nov), with the same tracking number. If only the MBJBL-L left the warehouse, MBJBL-M stock is 1 higher than the sheet shows.
