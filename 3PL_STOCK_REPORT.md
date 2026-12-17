@@ -25,7 +25,7 @@ Cartons (Cartons tab summary): **43 with stock at MUS Trading** (21 sealed · 18
 |---|---|---|---|---|
 | 3PL Ship 04 | 3PL to FBA (220 pcs) FBA STA (11/27/2026)-ABQ2 | FBA19YSY592F → ABQ2 | 220 | rows 105–126, 22 SKUs, all match the plan (ID added 14-Dec) |
 | 3PL Ship 05 (EP-27) | 3PL to FBA STA 103pcs (12/03/2026)-GEU2 | FBA19ZL5Y9WR → GEU2 | 103 | rows 237–248, 12 SKUs, all match the plan (ID added 14-Dec) |
-| 3PL Ship 06 | 3PL to FBA 48 Pcs STA (12/11/2026)-BNA6 | FBA1B0Q9Z0M0 → BNA6 | 48 | rows 265–269, **logged 14-Dec**: 5 whole cartons (16, 17, 28, 7, 33), UPS Ground |
+| 3PL Ship 06 | 3PL to FBA 48 Pcs STA (12/11/2026)-BNA6 | FBA1B0Q9Z0M0 → BNA6 | 48 | rows 265–269, **handed over to UPS 16-Dec**: 5 whole cartons (16, 17, 28, 7, 33), UPS Ground |
 
 3PL Ship 06 took 48 pcs out of stock (MBJB-L −20, MBJB-XL −10, MBJBN-XXL −9, MBJB-3XL −9), so in stock went from 449 to 401. FBM orders are logged up to the 11-Dec orders. Order 114-2966781-2602651 (MBJB-L, carton 15) was cancelled by the buyer on 14-Dec, so customer orders are 78 and carton 15 still holds about 1 Brown L (then carton 18). MUS Trading found carton 72 empty of Brown M on 14-Dec; a recount of the Brown M cartons 25, 26 and 72 has been asked for.
 
@@ -178,7 +178,7 @@ In the tracker: 12 Movement Log rows (237–248, dated 3-Dec-2026, "3PL Ship 05 
 
 ## 3PL Ship 06 → FBA (FBA1B0Q9Z0M0 → BNA6, 48 pcs)
 
-Send to Amazon plan "3PL to FBA 48 Pcs STA (12/11/2026)-BNA6" and STREGA's EP-27 email to MUS Trading: 5 whole Ship 55 cartons, sent sealed, to Amazon BNA6 (Nashville TN) by UPS Ground. Logged 14-Dec-2026 at the plan date 11-Dec; the pickup date is still to come.
+Send to Amazon plan "3PL to FBA 48 Pcs STA (12/11/2026)-BNA6" and STREGA's EP-27 email to MUS Trading: 5 whole Ship 55 cartons, sent sealed, to Amazon BNA6 (Nashville TN) by UPS Ground. Logged 14-Dec-2026 (planned 11-Dec). **All 5 cartons were handed over to UPS by MUS Trading on 16-Dec-2026** and are out of the 3PL: box 1 (FBA1B0Q9Z0M0U000001, carton 16, UPS 1Z23A6V80360211066) was rescanned "arrived at a carrier facility" in Ontario CA on 16-Dec 9:46 pm. The Movement Log rows are now dated 16-Dec.
 
 | Box | Carton | SKU | Pcs | FBA box label | UPS tracking |
 |---|---|---|---|---|---|
@@ -208,7 +208,7 @@ In the tracker: 5 Movement Log rows (265–269), cartons 7, 16, 17, 28 and 33 ma
 | Ship 79 | MIMA → MUS Trading | dispatched 09-Dec-26 | 37 | 78–80 | **Received** (confirmed 16-Dec, 44.65 kg, AWB TBC) |
 | Ship 81 | MIMA → MUS Trading | dispatched 09-Dec-26 | 22 | 81–82 | **Delivered** 14-Dec (27.05 kg, AWB TBC) |
 | 3PL Ship 05 | MUS Trading → FBA GEU2 | dispatched 03-Dec-26 | 103 | 8 whole cartons + 3 new boxes | EP-27 · FBA19ZL5Y9WR · Delivered · tracking TBC |
-| 3PL Ship 06 | MUS Trading → FBA BNA6 | plan 11-Dec-26 | 48 | 5 whole cartons (16, 17, 28, 7, 33) | FBA1B0Q9Z0M0 · UPS Ground · **to be delivered** · pickup date TBC |
+| 3PL Ship 06 | MUS Trading → FBA BNA6 | 16-Dec-26 (planned 11-Dec) | 48 | 5 whole cartons (16, 17, 28, 7, 33) | FBA1B0Q9Z0M0 · UPS Ground · handed over 16-Dec · **in transit to BNA6** |
 
 Next MIMA → 3PL shipment starts at **carton 83**. Cartons: 48 at MUS Trading (43 with stock, 5 empty), 34 sent to FBA, 0 on the way (82 in total). New SKUs added 10-Dec from the New UPCs list (ASIN TBC): MZegBL-L (Men's Zeg, new product line), MB-AGray-3XL, W-BikerAGray-M, WOver-L.
 
@@ -218,7 +218,7 @@ Next MIMA → 3PL shipment starts at **carton 83**. Cartons: 48 at MUS Trading (
 2. MUS Trading to send the received quantity for each Ship 77, Ship 79 and Ship 81 line (Warehouse Notice column H). If any line differs from the label, add an Adjustment row.
 3. Mlama colour: carton 77 is labelled "M-Lama R/Earth" (Rustic Earth). The sheet lists Men's Heritage Patchwork as Black, so confirm that the 3 pcs now in stock belong under Mlama-L (B0GQCP9547).
 4. 3PL Ship 04 (FBA19YSY592F → ABQ2, 220 pcs): check that Amazon received all 220.
-4a. 3PL Ship 06 (FBA1B0Q9Z0M0 → BNA6, 48 pcs): MUS Trading to confirm the UPS pickup date. Also confirm the box labels on cartons 7 and 28: the EP-27 email has box 3 = carton 28 (MBJBN-XXL) and box 4 = carton 7 (MBJB-XL), while the box-content file made on 11-Dec had them the other way round; the box contents in Send to Amazon must match the labels on the cartons.
+4a. 3PL Ship 06 (FBA1B0Q9Z0M0 → BNA6, 48 pcs): handed over to UPS 16-Dec (box 1 at UPS Ontario CA 16-Dec 9:46 pm); check that Amazon BNA6 receives all 48. Also confirm the box labels on cartons 7 and 28: the EP-27 email has box 3 = carton 28 (MBJBN-XXL) and box 4 = carton 7 (MBJB-XL), while the box-content file made on 11-Dec had them the other way round; the box contents in Send to Amazon must match the labels on the cartons.
 4b. Brown M recount (cartons 25 and 72): MUS Trading found carton 72 empty on 14-Dec although the sheet expected about 8. Carton 26 (10 Brown M) is now used up by the 11-Dec order 113-4032993 and 9 orders of 12–13 Dec, so the 8 MBJB-M the sheet still shows have no carton. Record any difference with an Adjustment row and do not promise Brown M to new FBM orders until the count is in.
 4c. 25 FBM orders of 12–13 Dec: MUS Trading to confirm the cartons picked (logged by the pick order: 4/8, 15/18, 26, 29, 34, 36, 45) and the handover. UPS check on 15-Dec: all 6 UPS parcels (1Z850A77YW97651843, …58808506, …51179208, …80817080, …82444461 and UPS Ground 1Z0GF6850310934421) show "label created 14-Dec, UPS has not received the package yet", with no estimated date; the 19 GOFO labels were not scanned yet either. So none of the 25 parcels had been handed to a carrier by 15-Dec: MUS Trading to confirm the pickup. Carton 25's note contains the word "empty", so the Cartons tab counts it as empty until the recount.
 4d. Order 111-2633143-7019419 (6-Dec, MBJB-M + MBJB-L, GOFO GFUS01087786536195, delivered 14-Dec): the buyer received only 1 of the 2 jackets. The two jackets were packed as two parcels under one tracking number, so the second parcel did not go out. Seller Central shows one refund applied on the order; amount and item still to check. The Movement Log still counts both jackets as sent: if the refund is for the missing jacket, add a +1 Adjustment for that SKU once MUS Trading confirms which jacket (Brown M, carton 25, or Brown L, carton 12) is still at the warehouse.
