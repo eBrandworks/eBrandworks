@@ -1,23 +1,25 @@
 # STREGA · 3PL stock report (MUS Trading, Chino CA)
 
-**As of 17-Dec-2026**, copied from the live tracker: [STREGA 3PL Inventory Tracker v2](https://docs.google.com/spreadsheets/d/1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4) (Summary, Stock by SKU, Cartons).
+**As of 18-Dec-2026**, copied from the live tracker: [STREGA 3PL Inventory Tracker v2](https://docs.google.com/spreadsheets/d/1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4) (Summary, Stock by SKU, Cartons).
 Claude refreshes this file every time it changes the tracker. If someone edits the sheet directly, the sheet wins: read it first, then refresh this file.
 
 ## Headline
 
 | Received at 3PL | Sent to Amazon FBA | Customer orders (MCF/FBM) | **In stock now** | On the way | After arrival | Returns held |
 |---|---|---|---|---|---|---|
-| 1,001 | 463 | 113 | **425** | 0 | 425 | 0 |
+| 1,001 | 463 | 130 | **408** | 0 | 408 | 0 |
 
-Check: 1,001 − 463 − 113 + 0 = 425 ✔
+Check: 1,001 − 463 − 130 + 0 = 408 ✔
 
-Cartons (Cartons tab summary): **43 with stock at MUS Trading** (21 sealed · 18 opened · 4 count pending: 25, 50, 56, 68) · 5 empty (4, 12, 15, 26, 72) · 34 sent to Amazon FBA · 0 on the way. Sent and empty cartons show in hot red on the Cartons tab.
+Cartons (Cartons tab summary): **41 with stock at MUS Trading** (20 sealed · 17 opened · 4 count pending: 25, 50, 56, 68) · 7 empty (4, 12, 15, 26, 36, 45, 72) · 34 sent to Amazon FBA · 0 on the way. Sent and empty cartons show in hot red on the Cartons tab.
 
 **Ship 81 delivered to MUS Trading on 14-Dec-2026** (MUS Trading, 15-Dec: "EP-26 / 585 Jackets carton No-81 & 82 last night"): cartons 81 and 82, 22 pcs, logged as Received at 3PL at the packing-list quantities (line count still to confirm). In stock went from 375 to 397 and on the way from 59 to 37 (Ship 79 only). WBikerJB-M is back in stock: 2 pcs in carton 81 for FBM picks.
 
 **Ship 79 received at MUS Trading, confirmed 16-Dec-2026** (MUS Trading: both in-transit shipments received, 5 boxes, cartons 78–82; exact delivery date of Ship 79 not given, so it is logged on 16-Dec): cartons 78–80, 37 pcs, logged as Received at 3PL at the packing-list quantities (line count still to confirm). In stock went from 397 to 434 and **nothing is on the way** now. The Stacking Plan carton list now holds only cartons at MUS Trading: cartons sent to Amazon FBA were already off it, and the empty cartons 4, 12, 15, 26 and 72 were taken off on 16-Dec. Carton 25 stays on it as "count pending" until the Brown M recount.
 
 **9 FBM orders of 14-Dec logged 16-Dec** (order list and tracking numbers from STREGA, checked against the label barcodes): MBJB-XL ×4 (carton 8), MBJB-L ×3 (carton 18), MBJB-3XL ×1 (carton 34), MBJB-M ×1 (carton TBC: no Brown M is located on the sheet). Carriers: 6 GOFO, all departed the GOFO hub in Chino on 16-Dec; 2 UPS Ground and 1 UPS Ground Saver, status to check on ups.com. In stock went from 434 to 425.
+
+**17 FBM orders of 15–16 Dec logged 18-Dec** (FBM Handover #120–136, with the labels and tracking numbers MUS Trading made on 16 and 17 Dec): 15-Dec orders (#120–127, labels created 16-Dec): MBJB-XL ×2 (carton 71, as carton 8 was reported out of stock), WBikerJB-L ×2 (carton 45, now empty), MLVB-XL ×1 (65), MVest-Cognac-XXL ×1 (74; shipped 16-Dec although the buyer asked to cancel on 17-Dec), MBJB-3XL ×1 (50, else 34), MBJB-M ×1 (carton TBC: ship only if a Brown M is found); 7 GOFO, 1 UPS Ground Saver. 16-Dec orders (#128–136, labels created 17-Dec): MVest-Cognac 3XL, XL, 2XL and M (carton 74), MBJB-L ×2 (18), MBJB-XL ×1 (71), MBJBN-XXL ×1 (29), MBJB-S ×1 (36, now empty); 4 UPS Ground Saver, 2 UPS Ground, 2 USPS Ground Advantage, 1 GOFO. GOFO check on 18-Dec: all 8 GOFO labels created, none scanned yet. Carton 71 is now opened (≈8 Brown XL left). In stock went from 425 to 408. Each order also has an FBM order line on the 3PL Ledger.
 
 **All three 3PL → FBA shipment plans are now in the tracker** (checked 14-Dec-2026 against the Send to Amazon files):
 
@@ -35,17 +37,17 @@ Cartons (Cartons tab summary): **43 with stock at MUS Trading** (21 sealed · 18
 
 | Product line | Received | Sent to FBA | Customer orders | In stock | On the way | After arrival |
 |---|---|---|---|---|---|---|
-| Women Biker (Moto) | 202 | 82 | 13 | 107 | – | 107 |
+| Women Biker (Moto) | 202 | 82 | 15 | 105 | – | 105 |
 | Women's Bomber | 33 | 7 | 1 | 25 | – | 25 |
 | Women's Oversized | 8 | – | – | 8 | – | 8 |
-| Men's Bomber | 540 | 301 | 90 | 149 | – | 149 |
+| Men's Bomber | 540 | 301 | 99 | 140 | – | 140 |
 | Men's A2 Aviator | 8 | – | – | 8 | – | 8 |
-| Men's Puffer Vest | 149 | 73 | 6 | 70 | – | 70 |
+| Men's Puffer Vest | 149 | 73 | 12 | 64 | – | 64 |
 | Men's Quilted Biker | 26 | – | – | 26 | – | 26 |
 | Men's Collar | 21 | – | 1 | 20 | – | 20 |
 | Men's Zeg | 2 | – | – | 2 | – | 2 |
 | Men's Heritage Patchwork | 12 | – | 2 | 10 | – | 10 |
-| **Total** | **1,001** | **463** | **113** | **425** | **–** | **425** |
+| **Total** | **1,001** | **463** | **130** | **408** | **–** | **408** |
 
 ## Stock by SKU (SKUs with stock)
 
@@ -54,7 +56,7 @@ Cartons = Pulse Fashion carton sticker numbers still at MUS Trading, with the qu
 | SKU | Product · colour · size | ASIN | In stock | On the way | Cartons at MUS Trading |
 |---|---|---|---|---|---|
 | WBikerJB-M | Women Biker · Black · M | B0DLH1L2WW | 7 | – | 79 (3), 80 (2), 81 (2) · carton 45 has none left |
-| WBikerJB-L | Women Biker · Black · L | B0DLGZ2SBK | 6 | – | 45 (2), 80 (4) |
+| WBikerJB-L | Women Biker · Black · L | B0DLGZ2SBK | 4 | – | 80 (4) · carton 45 now empty |
 | WBikerJB-XL | Women Biker · Black · XL | B0DLGZ8KTF | 7 | – | 80 (1), 81 (6) |
 | WBikerJB-XXL | Women Biker · Black · XXL | B0DLGY566C | 5 | – | 46 (5) |
 | WBikerBR-XS | Women Biker · Brown · XS | B0GJKCDW98 | 3 | – | 52 (3) |
@@ -86,12 +88,12 @@ Cartons = Pulse Fashion carton sticker numbers still at MUS Trading, with the qu
 | MBJBL-L | Men's Bomber · Black · L | B0DSV6WYX9 | 5 | – | 78 (4), 50* (3), 56* (3), 70 (1) · cartons show 11: packing list is 3 fewer than the marks on 50/56, and 3 orders (23-Nov ×2, 30-Nov replacement) have no carton noted |
 | MBJBL-XL | Men's Bomber · Black · XL | B0DSV7146G | 15 | – | 49 (4), 56* (4), 77 (4) · +3 by packing list vs carton marks (50/56) |
 | MBJBL-3XL | Men's Bomber · Black · 3XL | B0DSV7M6V6 | 8 | – | 78 (5), 50* (3) |
-| MBJB-S | Men's Bomber · Brown · S | B0DLGTXQ73 | 6 | – | 9 (5), 36 (1) |
-| MBJB-M | Men's Bomber · Brown · M | B0DLGTW2K4 | 7 | – | **none located**: carton 26 is used up by the orders of 11–13 Dec and carton 72 was found empty on 14-Dec; the 7 exist only if the recount finds them in carton 25 (or 72). A 14-Dec Brown M order did ship (GOFO scan 16-Dec), so MUS Trading found one somewhere: carton TBC |
-| MBJB-L | Men's Bomber · Brown · L | B0DLGV2J73 | 25 | – | 18 (4), 19 (10), 56* (3), 69 (11), 70 (1) · carton 15 now empty · cartons show 29: packing list is 3 fewer than the marks on 56, and 1 order (23-Nov) has no carton noted |
-| MBJB-XL | Men's Bomber · Brown · XL | B0DLGRRFP7 | 25 | – | 9 (5), 70 (5), 71 (11), 73 (1) · carton 8 ≈0 by the sheet after the 14-Dec orders · +3 by packing list vs carton marks (56) · carton 4 now empty, carton 7 went to FBA in 3PL Ship 06 |
-| MBJBN-XXL | Men's Bomber · Brown · XXL | B0DR7HFB53 | 24 | – | 29 (7), 30 (9), 37 (8) · carton 28 went to FBA in 3PL Ship 06 |
-| MBJB-3XL | Men's Bomber · Brown · 3XL | B0DLGV163B | 11 | – | 34 (6), 37 (1), 50* (4) · carton 33 went to FBA in 3PL Ship 06 |
+| MBJB-S | Men's Bomber · Brown · S | B0DLGTXQ73 | 5 | – | 9 (5) · carton 36 now empty (last one for a 16-Dec order) |
+| MBJB-M | Men's Bomber · Brown · M | B0DLGTW2K4 | 6 | – | **none located** (a 15-Dec order, FBM Handover #127, is logged with carton TBC and ships only if a Brown M is found): carton 26 is used up by the orders of 11–13 Dec and carton 72 was found empty on 14-Dec; the 7 exist only if the recount finds them in carton 25 (or 72). A 14-Dec Brown M order did ship (GOFO scan 16-Dec), so MUS Trading found one somewhere: carton TBC |
+| MBJB-L | Men's Bomber · Brown · L | B0DLGV2J73 | 23 | – | 18 (2), 19 (10), 56* (3), 69 (11), 70 (1) · carton 15 now empty · cartons show 27: packing list is 3 fewer than the marks on 56, and 1 order (23-Nov) has no carton noted |
+| MBJB-XL | Men's Bomber · Brown · XL | B0DLGRRFP7 | 22 | – | 9 (5), 70 (5), 71 (8), 73 (1) · carton 8 ≈0 by the sheet (MUS Trading reported it out of stock 16-Dec; 3 orders of 15–16 Dec taken from 71) · +3 by packing list vs carton marks (56) · carton 4 now empty, carton 7 went to FBA in 3PL Ship 06 |
+| MBJBN-XXL | Men's Bomber · Brown · XXL | B0DR7HFB53 | 23 | – | 29 (6), 30 (9), 37 (8) · carton 28 went to FBA in 3PL Ship 06 |
+| MBJB-3XL | Men's Bomber · Brown · 3XL | B0DLGV163B | 10 | – | 34 (6), 37 (1), 50* (3) · the 15-Dec order is logged from 50 (34 if 50 has no Brown 3XL) · carton 33 went to FBA in 3PL Ship 06 |
 | MB-AGray-M | Men's Bomber · Antique Grey · M | TBC | 2 | – | 74 (1), 81 (1) |
 | MB-AGray-L | Men's Bomber · Antique Grey · L | TBC | 2 | – | 74 (1), 81 (1) |
 | MB-AGray-XL | Men's Bomber · Antique Grey · XL | TBC | 2 | – | 75 (2) |
@@ -106,7 +108,7 @@ Cartons = Pulse Fashion carton sticker numbers still at MUS Trading, with the qu
 | MLVB-S | Men's Puffer Vest · Black · S | B0DSV6KKF9 | 2 | – | 58 (2) |
 | MLVB-M | Men's Puffer Vest · Black · M | B0DSV7RWZV | 4 | – | 63 (4) |
 | MLVB-L | Men's Puffer Vest · Black · L | B0DSV6VR8R | 4 | – | 63 (4) |
-| MLVB-XL | Men's Puffer Vest · Black · XL | B0DSV8QR4Z | 7 | – | 65 (1), 80 (4), 82 (2) |
+| MLVB-XL | Men's Puffer Vest · Black · XL | B0DSV8QR4Z | 6 | – | 80 (4), 82 (2) · carton 65 has none left |
 | MLVB-3XL | Men's Puffer Vest · Black · 3XL | B0DSV78J8T | 7 | – | 65 (3), 82 (4) |
 | MLVBR-M | Men's Puffer Vest · Brown · M | B0DLLGR7Q9 | 5 | – | Ship 54 stock (no carton no.) |
 | MLVBR-L | Men's Puffer Vest · Brown · L | B0DLLJNF4G | 5 | – | 64 (3), 68* (2) |
@@ -114,11 +116,11 @@ Cartons = Pulse Fashion carton sticker numbers still at MUS Trading, with the qu
 | MLVBR-XXL | Men's Puffer Vest · Brown · XXL | B0DLLHWVW4 | 7 | – | 79 (4), 82 (3), 68* (8) |
 | MLVBR-3XL | Men's Puffer Vest · Brown · 3XL | B0DLLJCYT1 | 3 | – | 65 (3) |
 | MVest-Cognac-S | Men's Puffer Vest · Cognac · S | TBC | 2 | – | 74 (1), 76 (1) |
-| MVest-Cognac-M | Men's Puffer Vest · Cognac · M | TBC | 3 | – | 74 (1), 76 (2) |
+| MVest-Cognac-M | Men's Puffer Vest · Cognac · M | TBC | 2 | – | 76 (2) |
 | MVest-Cognac-L | Men's Puffer Vest · Cognac · L | B0HN4LGMDZ | 5 | – | 74 (2), 76 (3) |
-| MVest-Cognac-XL | Men's Puffer Vest · Cognac · XL | B0HN4MJQDJ | 3 | – | 74 (1), 76 (2) |
-| MVest-Cognac-XXL | Men's Puffer Vest · Cognac · XXL | TBC | 3 | – | 74 (2), 76 (1) |
-| MVest-Cognac-3XL | Men's Puffer Vest · Cognac · 3XL | B0HN4FQN2T | 2 | – | 74 (1), 76 (1) |
+| MVest-Cognac-XL | Men's Puffer Vest · Cognac · XL | B0HN4MJQDJ | 2 | – | 76 (2) |
+| MVest-Cognac-XXL | Men's Puffer Vest · Cognac · XXL | TBC | 1 | – | 76 (1) |
+| MVest-Cognac-3XL | Men's Puffer Vest · Cognac · 3XL | B0HN4FQN2T | 1 | – | 76 (1) |
 | MBikerBL-S | Men's Quilted Biker · Black · S | B0F43NXSRP | 3 | – | Ship 54 stock (no carton no.) |
 | MBikerBL-M | Men's Quilted Biker · Black · M | B0F43PF3FH | 5 | – | Ship 54 stock (no carton no.) |
 | MBikerBL-L | Men's Quilted Biker · Black · L | B0F43TR4FP | 7 | – | Ship 54 stock (no carton no.) |
@@ -198,7 +200,7 @@ In the tracker: 5 Movement Log rows (265–269), cartons 7, 16, 17, 28 and 33 ma
 | Ship 54 (sea) | MIMA → MUS Trading | dispatched 27-Jun-26 | 130 | not on file | Received by 17-Aug |
 | 3PL Ship 02 | MUS Trading → FBA TCY1 | 17-Sep-26 | 49 | – | Delivered to FBA |
 | 3PL Ship 03 | MUS Trading → FBA | 05-Oct-26 | 43 | – | Last seen in transit 14-Oct, check Amazon receipt |
-| MCF / FBM orders | MUS Trading → customers | Sep–Dec-26 | 113 | – | 2 × WBikerBR-M (Sep); 1 × MBJBL-L replacement 30-Nov (TBA336767459142); 5 FBM orders 11–23 Nov; 48 FBM orders 29-Nov–6-Dec, 49 units; 6 FBM orders 7–9 Dec; 6 FBM orders to ship 10-Dec and 5 shipped 11-Dec (labels created; GOFO had not scanned the 6 GOFO parcels by 12-Dec); 5 FBM orders of 11-Dec, labels created 12-Dec (4 GOFO, 1 USPS); 1 of them (114-2966781-2602651) cancelled by the buyer 14-Dec; 25 FBM orders of 12–13 Dec (26 jackets), labels created 14-Dec (19 GOFO, 5 UPS Ground Saver, 1 UPS Ground); 9 FBM orders of 14-Dec (MBJB-XL ×4 carton 8, MBJB-L ×3 carton 18, MBJB-3XL ×1 carton 34, MBJB-M ×1 carton TBC; 6 GOFO all scanned 16-Dec, 2 UPS Ground, 1 UPS Ground Saver) |
+| MCF / FBM orders | MUS Trading → customers | Sep–Dec-26 | 130 | – | 2 × WBikerBR-M (Sep); 1 × MBJBL-L replacement 30-Nov (TBA336767459142); 5 FBM orders 11–23 Nov; 48 FBM orders 29-Nov–6-Dec, 49 units; 6 FBM orders 7–9 Dec; 6 FBM orders to ship 10-Dec and 5 shipped 11-Dec (labels created; GOFO had not scanned the 6 GOFO parcels by 12-Dec); 5 FBM orders of 11-Dec, labels created 12-Dec (4 GOFO, 1 USPS); 1 of them (114-2966781-2602651) cancelled by the buyer 14-Dec; 25 FBM orders of 12–13 Dec (26 jackets), labels created 14-Dec (19 GOFO, 5 UPS Ground Saver, 1 UPS Ground); 9 FBM orders of 14-Dec (MBJB-XL ×4 carton 8, MBJB-L ×3 carton 18, MBJB-3XL ×1 carton 34, MBJB-M ×1 carton TBC; 6 GOFO all scanned 16-Dec, 2 UPS Ground, 1 UPS Ground Saver); 8 FBM orders of 15-Dec, labels created 16-Dec (7 GOFO, 1 UPS Ground Saver); 9 FBM orders of 16-Dec, labels created 17-Dec (4 UPS Ground Saver, 2 UPS Ground, 2 USPS, 1 GOFO) |
 | Ship 55 (sea) | MIMA → MUS Trading | dispatched 16-Sep-26 | 710 | 1–68 | Received by 25-Nov |
 | Ship 62 | MIMA → MUS Trading | packed 29-Oct-26 | 22 | 69–70 | Delivered (FedEx 384389886755) |
 | Ship 64 | MIMA → MUS Trading | dispatched 31-Oct-26 | 35 | 71–73 | Received |
@@ -210,7 +212,7 @@ In the tracker: 5 Movement Log rows (265–269), cartons 7, 16, 17, 28 and 33 ma
 | 3PL Ship 05 | MUS Trading → FBA GEU2 | dispatched 03-Dec-26 | 103 | 8 whole cartons + 3 new boxes | EP-27 · FBA19ZL5Y9WR · Delivered · tracking TBC |
 | 3PL Ship 06 | MUS Trading → FBA BNA6 | 16-Dec-26 (planned 11-Dec) | 48 | 5 whole cartons (16, 17, 28, 7, 33) | FBA1B0Q9Z0M0 · UPS Ground · handed over 16-Dec · **in transit to BNA6** |
 
-Next MIMA → 3PL shipment starts at **carton 83**. Cartons: 48 at MUS Trading (43 with stock, 5 empty), 34 sent to FBA, 0 on the way (82 in total). New SKUs added 10-Dec from the New UPCs list (ASIN TBC): MZegBL-L (Men's Zeg, new product line), MB-AGray-3XL, W-BikerAGray-M, WOver-L.
+Next MIMA → 3PL shipment starts at **carton 83**. Cartons: 48 at MUS Trading (41 with stock, 7 empty), 34 sent to FBA, 0 on the way (82 in total). New SKUs added 10-Dec from the New UPCs list (ASIN TBC): MZegBL-L (Men's Zeg, new product line), MB-AGray-3XL, W-BikerAGray-M, WOver-L.
 
 ## Open items
 
@@ -219,11 +221,11 @@ Next MIMA → 3PL shipment starts at **carton 83**. Cartons: 48 at MUS Trading (
 3. Mlama colour: carton 77 is labelled "M-Lama R/Earth" (Rustic Earth). The sheet lists Men's Heritage Patchwork as Black, so confirm that the 3 pcs now in stock belong under Mlama-L (B0GQCP9547).
 4. 3PL Ship 04 (FBA19YSY592F → ABQ2, 220 pcs): check that Amazon received all 220.
 4a. 3PL Ship 06 (FBA1B0Q9Z0M0 → BNA6, 48 pcs): handed over to UPS 16-Dec (box 1 at UPS Ontario CA 16-Dec 9:46 pm); check that Amazon BNA6 receives all 48. Also confirm the box labels on cartons 7 and 28: the EP-27 email has box 3 = carton 28 (MBJBN-XXL) and box 4 = carton 7 (MBJB-XL), while the box-content file made on 11-Dec had them the other way round; the box contents in Send to Amazon must match the labels on the cartons.
-4b. Brown M recount (cartons 25 and 72): MUS Trading found carton 72 empty on 14-Dec although the sheet expected about 8. Carton 26 (10 Brown M) is now used up by the 11-Dec order 113-4032993 and 9 orders of 12–13 Dec, so the 8 MBJB-M the sheet still shows have no carton. Record any difference with an Adjustment row and do not promise Brown M to new FBM orders until the count is in.
+4b. Brown M recount (cartons 25 and 72): MUS Trading found carton 72 empty on 14-Dec although the sheet expected about 8. Carton 26 (10 Brown M) is now used up by the 11-Dec order 113-4032993 and 9 orders of 12–13 Dec, so the 6 MBJB-M the sheet still shows (after the 15-Dec order #127, carton TBC) have no carton. Record any difference with an Adjustment row and do not promise Brown M to new FBM orders until the count is in.
 4c. 25 FBM orders of 12–13 Dec: MUS Trading to confirm the cartons picked (logged by the pick order: 4/8, 15/18, 26, 29, 34, 36, 45) and the handover. UPS check on 15-Dec: all 6 UPS parcels (1Z850A77YW97651843, …58808506, …51179208, …80817080, …82444461 and UPS Ground 1Z0GF6850310934421) show "label created 14-Dec, UPS has not received the package yet", with no estimated date; the 19 GOFO labels were not scanned yet either. So none of the 25 parcels had been handed to a carrier by 15-Dec: MUS Trading to confirm the pickup. Carton 25's note contains the word "empty", so the Cartons tab counts it as empty until the recount.
 4d. Order 111-2633143-7019419 (6-Dec, MBJB-M + MBJB-L, GOFO GFUS01087786536195, delivered 14-Dec): the buyer received only 1 of the 2 jackets. The two jackets were packed as two parcels under one tracking number, so the second parcel did not go out. Seller Central shows one refund applied on the order; amount and item still to check. The Movement Log still counts both jackets as sent: if the refund is for the missing jacket, add a +1 Adjustment for that SKU once MUS Trading confirms which jacket (Brown M, carton 25, or Brown L, carton 12) is still at the warehouse.
 4e. 14-Dec orders (9): MUS Trading to say which carton the Brown M for order 113-6212243-4130664 came from (the sheet has none located), and to confirm carton 8 is now empty of Brown XL. UPS status of 1Z0GF6850324163390, 1Z850A77YW98010088 and 1Z0GF6850328964384 still to check.
-4f. FBM orders not yet counted in stock: the 8 orders of 15-Dec (FBM Handover #120–127, labels made 16-Dec; #121 Cognac Vest 2XL on hold, buyer asked to cancel) and the 9 orders of 16-Dec (#128–136, order file sent to MUS Trading for labels: Cognac Vest 3XL / XL / 2XL / M from cartons 74/76, Brown Bomber L ×2 from 18, XL from 71 (carton 8 reported empty), 2XL from 29, S from 36 or 9). They go into the Movement Log, Cartons and the 3PL Ledger once the labels and tracking numbers are in. Until then, the in-stock figures above still include these 17 units.
+4f. 17 FBM orders of 15–16 Dec (FBM Handover #120–136) logged 18-Dec at label stage: MUS Trading to confirm the handover to the carriers. GOFO check on 18-Dec: all 8 GOFO labels created 16/17-Dec, no scan yet. UPS and USPS statuses (#124, #128, #129, #131–136) to be pasted in. #127 (MBJB-M, carton TBC) ships only if a Brown M is found; if not, take its row out of the Movement Log and set its ledger Qty to 0. #121 (Cognac Vest 2XL) shipped 16-Dec although the buyer asked to cancel on 17-Dec: STREGA to confirm shipment in Seller Central and tell the buyer. #124 (MBJB-3XL) logged from carton 50 (count pending), else 34.
 5. MUS Trading to count cartons 50, 56 and 68. The marks differ from the packing list for MBJBL-L/XL (±3), MBJB-L/XL (±3) and MLVBR-XL/XXL (±8); after the count, add Adjustment rows.
 6. Cartons for 5 FBM orders with no carton noted: 23-Nov MBJBL-M ×1, MBJB-L ×1, MBJBL-L ×2; and the 30-Nov MBJBL-L replacement.
 7. MUS Trading to confirm handover of the FBM orders from 29-Nov to 13-Dec (labels created), using the FBM Handover tab of the tracker. Live check on 10-Dec: all 21 GOFO parcels and the UPS/USPS parcels re-checked (rows 39–44, 57, 68, 72 of the handover checklist) are now scanned by the carrier; the other UPS, USPS and Amazon parcels still need a re-check. GOFO check on 15-Dec (all 49 GOFO parcels in use): 18 delivered, 1 out for delivery, 7 in transit (2 with no scan since 12/13-Dec: orders 113-0210276-8054649 Malden MA and 114-1209759-8561048 Chino CA), 1 delivery exception unchanged since 13-Dec (order 114-8793504-9499457, MBJB-M, business closed at the delivery address, Centreville MD), and 22 labels not yet scanned: the 19 of 14-Dec plus 3 of the 11-Dec orders (112-6255511-9869027, 113-4380651-8380223, 114-5482966-4780246), still unscanned 3 days after the label, so probably not picked up. USPS (pasted 14-Dec): 4 of 5 delivered (7-Dec ×2, 12-Dec ×2); the 11-Dec order 113-4032993-4981858 is still "label created, USPS awaiting item". UPS (pasted 14-Dec, all 30 parcels): 14 delivered, 11 in transit (est. 15–21 Dec), and **5 UPS Ground Saver parcels of 29–30 Nov delayed with no scan since 4-Dec** (orders 111-4388600-7640225 MBJB-L, 111-3639987-1129034 MCLJ-3XL, 114-8802815-3277064 MVest-Cognac-L, 113-4483360-2229825 WBikerJB-M, 112-1275623-3829827 Mlama-L): all 5 buyers messaged on 14-Dec with an update promised by Thu 17-Dec. UPS re-check on 15-Dec: no change, all 5 still "UPS is working on a new delivery date", last scan 4-Dec 7:34 pm, no estimated date. UPS traces still to be opened (MUS Trading / the label account to open them). UPS check of the other in-transit parcels on 15-Dec (11 parcels): 5 handed to the local post office for USPS delivery on 14-Dec (est. 15-Dec), 5 moving normally (est. 16–18 Dec), and order 113-8410268-6183454 (MBJB-M, 1Z850A77YW99251236, Brattleboro VT) with no scan since leaving Ontario CA on 12-Dec (est. 21-Dec). USPS (MCF order 111-6663357-8284229 and order 113-4032993-4981858) and the 2 Amazon Shipping parcels (TBA337107943903, TBA337364258236) could not be checked on 15-Dec: the pages did not load or showed no status. The 5 Amazon / MCF parcels were last checked on 10-Dec or earlier; ups.com and usps.com refuse automated checks, so their statuses have to be pasted in. Order 114-2966781-2602651 (11-Dec, MBJB-L from carton 15) was cancelled by the buyer on 14-Dec before shipping; it is logged at 0 units and its GOFO label is not used.
@@ -231,5 +233,5 @@ Next MIMA → 3PL shipment starts at **carton 83**. Cartons: 48 at MUS Trading (
 9. ASINs for SKUs marked TBC: W-BikerDChoc, MVest-Cognac S/M/XXL, MB-AGray, MB-A2-A.Brown, W-BikerAGray-M, WOver-L, MZegBL-L.
 10. Exact receipt date for Ship 55 and MUS Trading's box count.
 11. FBA1B0KFBMCN (127-pc plan) did not ship. Cancel it in Seller Central, or make a new plan from the stock now at MUS Trading.
-12. Billing ledger (tracker tabs 3PL Billing and 3PL Ledger, made 10-Dec-2026; MUS Trading staff now fill in label costs and statuses themselves). On 17-Dec the ledger reads 131 lines, $1,460.16 in all (MUS Trading's label costs included), 7 lines with Qty TBC; 3PL Billing check ✔ adds up. From 17-Dec the ledger's Details column is split in three: D Details (cartons, SKU) · E Carrier · F Tracking no. Still open with MUS Trading: pallets per month for storage, the carton count of Ship 54, the box counts of 3PL Ships 02 and 03, what "Single order to FBA" covers, and whether the Aug–Oct (TEXPERTS) months were already billed.
+12. Billing ledger (tracker tabs 3PL Billing and 3PL Ledger; MUS Trading staff fill in label costs, rates and statuses themselves). On 18-Dec the ledger reads 148 lines, $1,686.80 in all, 5 lines with Qty TBC; 3PL Billing check ✔ adds up. Added 18-Dec: 17 FBM order lines for #120–136 (label cost for MUS Trading to fill in), a part-month invoice check on 3PL Billing (set to 1–15 Dec 2026: 98 lines, $1,039.66), month colours on the Label cost column, and a 13-point review on 3PL Billing (rows 60–73) of what MUS Trading changed. Points to agree with MUS Trading: (a) rate card raised (Carton in / out $1.25 → $1.50, Return check $3.00 → $3.50, Single order to FBA $1.00 → $1.50), which also re-prices Aug–Nov lines; (b) 3PL Ship 03 Carton out charged as 43 pcs × $1.00 = $43 instead of per carton; (c) Ship 55 Carton in at $1.50 instead of the agreed one-off $1.00 (+$34); (d) storage Oct 1 pallet, Nov 3 pallets, Aug / Sep / Dec TBC; (e) the cancelled order 114-2966781 still carries a $7.01 label cost; (f) Ship 64 Carton in dated 31-Oct but delivered around 13-Nov; (g) USPS label $19.99 on FBM Handover #11 looks high. MUS Trading re-entered the label costs on 63 lines (net +$4.15); the new figures fit the carriers and were kept. Ledger carrier "GOFO" renamed "GOFO (ECO)" on the 31 GOFO parcels of 2–11 Dec to match FBM Handover. Also still open: the carton count of Ship 54, the box count of 3PL Ship 02, and whether the Aug–Oct (TEXPERTS) months were already billed.
 13. Stock check: FBM order 114-5587618-4494608 (23-Nov, tracking TBA336767459142) is in the Movement Log twice, as MBJBL-M ×1 (23-Nov) and as the MBJBL-L ×1 replacement (30-Nov), with the same tracking number. If only the MBJBL-L left the warehouse, MBJBL-M stock is 1 higher than the sheet shows.
