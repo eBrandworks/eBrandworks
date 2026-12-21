@@ -80,7 +80,7 @@ and ingest handles that.
   | `MQH-Black` / `MQH` | Men's Cafe Racer, Black Hooded (new 7–13 Dec, $134.89; label to confirm) |
   | `WBlazer` | Women's Leather Blazer (fee-only rows on 7–13 Dec, no sale yet; label to confirm) |
   | `MZeg` | Men's Zeg, the stand-collar jacket (new 9–15 Nov; label to confirm). Its title says "Bomber Style", so it must map by SKU, never by title |
-  | `FBM-<sku>` | Merchant-fulfilled copy of an FBA SKU, also written `FBM- <sku>` with a space (stripped since the 30 Nov – 6 Dec pack). It maps to the same line. Its COGS matched FBA in 30 Nov – 6 Dec ($58 for Men's Bomber; $40 in earlier weeks) and it carries about $15 shipping instead of FBA fees. FBM orders can also carry the plain FBA SKU (7 WBikerJB-M units in 30 Nov – 6 Dec): the channel is the last field of the Order number, so count FBM from there, not from the SKU |
+  | `FBM-<sku>` | Merchant-fulfilled copy of an FBA SKU, also written `FBM- <sku>` and `FBM <sku>` (e.g. `FBM WBJ-L`, `FBM MB AGray-3XL` on 14–20 Dec); the prefix is stripped and inner spaces become hyphens. It maps to the same line. Its COGS matched FBA in 30 Nov – 6 Dec ($58 for Men's Bomber; $40 in earlier weeks) and it carries about $15 shipping instead of FBA fees. FBM orders can also carry the plain FBA SKU (7 WBikerJB-M units in 30 Nov – 6 Dec): the channel is the last field of the Order number, so count FBM from there, not from the SKU |
 
   Never map on the word "Quilted": the bomber has a quilted lining and the vest is a
   quilted puffer.
@@ -111,9 +111,20 @@ SKUs to lines as for Order Items. Ask for Order Items next time and say why: thi
   or reimbursed units); ingest notes both;
 - has a price in each product title that is Sellerboard's price at the pull, which may
   postdate the week (on 20 Dec: $158.69 Men's Bomber and vests, $147.59 Women's Moto);
-- gives one net Refund cost per SKU, so gross losses and credits can't be split.
+- gives one net Refund cost per SKU, so gross losses and credits can't be split;
+- can carry **COG 0** for a SKU with no cost set (FBM-W-BikerDChoc-XL on 14–20 Dec). ingest
+  flags it; add the unit cost to that line's `cogs` in week.json by hand and say so in the DATA NOTE.
 Its Ads columns match the campaign export by type (7–13 Dec: SP and SD to the cent; SB is
 not in Sellerboard's ad total), which is a good check of the campaign export's date range.
+When Sellerboard is pulled late on the Sunday, that night's spend is missing (14–20 Dec: $7.25).
+
+**Business Report downloaded on the Sunday** (14–20 Dec: `BusinessReport-12-20-26_1.csv`)
+probably misses part of that day: 240 units against Sellerboard's 273. Unit Session % stays
+usable (same days on both sides), but sessions read low; don't call that falling traffic.
+
+**Two campaign exports on one day** (`Campaign_Dec_21_2026.csv` and `..._1.csv`): budgets are
+the settings at each download, so comparing them shows budget changes made in between
+(21 Dec: $387 a day, then $190).
 
 ## 2. Campaign export (Mon–Sun)
 

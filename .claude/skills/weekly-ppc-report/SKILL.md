@@ -30,8 +30,8 @@ because the Director acts on those.
 | **Business Report** (by week, by day or by child ASIN) | `BusinessReport-<mm-dd-yy>.csv` | Sessions, plus page views and Unit Session % when present |
 
 If last week's report wasn't uploaded, use the newest pack in `assets/`, but only when
-the new week directly follows it. At 21 Dec 2026 that pack is 7–13 Dec, so it seeds
-14–20 Dec. If the newest pack you have is older than last week, there are two cases:
+the new week directly follows it. At 21 Dec 2026 that pack is 14–20 Dec, so it seeds
+21–27 Dec. If the newest pack you have is older than last week, there are two cases:
 - **A pack exists but you don't have it.** Ask for it, because history can't be rebuilt without it.
 - **A week was simply never reported.** For example, nobody made a 19–25 Oct pack. Build
   the new week on the latest pack. The script inserts a red **NOT REPORTED** row (and a

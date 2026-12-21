@@ -1,0 +1,556 @@
+{
+ "week": {
+  "start": "2026-12-14",
+  "end": "2026-12-20"
+ },
+ "account": {
+  "sessions": 10113,
+  "page_views": 13942,
+  "unit_session_pct": 0.0237,
+  "returns_net_impact": -3465.52
+ },
+ "product_lines": [
+  {
+   "name": "Men's Bomber",
+   "units": 133,
+   "sales": 20904.23,
+   "cogs": 7714.0,
+   "fees": 5004.32,
+   "refunds": 20,
+   "refund_cost": 1213.78
+  },
+  {
+   "name": "Men's Puffer Vest",
+   "units": 53,
+   "sales": 8236.16,
+   "cogs": 2856.0,
+   "fees": 2032.03,
+   "refunds": 8,
+   "refund_cost": 507.16
+  },
+  {
+   "name": "Women's Moto",
+   "units": 41,
+   "sales": 5860.15,
+   "cogs": 2173.0,
+   "fees": 1279.73,
+   "refunds": 12,
+   "refund_cost": 619.53,
+   "verdict": "PROFITABLE — 15.2% (SP alone 19.4%)",
+   "verdict_tone": "green"
+  },
+  {
+   "name": "Women's Cropped Moto",
+   "units": 15,
+   "sales": 2049.35,
+   "cogs": 795.0,
+   "fees": 482.37,
+   "refunds": 4,
+   "refund_cost": 279.74,
+   "verdict": "No ad spend; +$492.24 after 4 refunds",
+   "verdict_tone": "green"
+  },
+  {
+   "name": "Women's Bomber",
+   "units": 14,
+   "sales": 1819.3,
+   "cogs": 770.0,
+   "fees": 458.06,
+   "refunds": 6,
+   "refund_cost": 407.46,
+   "verdict": "PROFITABLE on ads — 17.6%; −$45.53 after 6 refunds",
+   "verdict_tone": "amber"
+  },
+  {
+   "name": "Men's A2 Bomber",
+   "units": 10,
+   "sales": 1564.9,
+   "cogs": 580.0,
+   "fees": 360.23,
+   "refunds": 1,
+   "refund_cost": 75.39,
+   "verdict": "No ad spend; +$549.28",
+   "verdict_tone": "green"
+  },
+  {
+   "name": "Men's Cafe Racer",
+   "units": 3,
+   "sales": 407.85,
+   "cogs": 168.0,
+   "fees": 135.96,
+   "refunds": 0,
+   "refund_cost": 4.09,
+   "verdict": "No ad spend; +$99.80",
+   "verdict_tone": "green"
+  },
+  {
+   "name": "Men's Classic Collar",
+   "units": 2,
+   "sales": 277.92,
+   "cogs": 110.0,
+   "fees": 69.16,
+   "refunds": 5,
+   "refund_cost": 355.39,
+   "verdict": "No ad spend; −$256.63 after 5 refunds",
+   "verdict_tone": "red"
+  },
+  {
+   "name": "Men's Heritage Patchwork",
+   "units": 1,
+   "sales": 137.69,
+   "cogs": 55.0,
+   "fees": 23.41,
+   "refunds": 0,
+   "refund_cost": 2.98,
+   "verdict": "No ad sales — $25.66 spent; +$30.64 overall",
+   "verdict_tone": "amber"
+  },
+  {
+   "name": "Men's Zeg",
+   "units": 1,
+   "sales": 135.95,
+   "cogs": 56.0,
+   "fees": 27.1,
+   "refunds": 0,
+   "refund_cost": 0.0,
+   "verdict": "No ad spend; +$52.85",
+   "verdict_tone": "green"
+  },
+  {
+   "name": "Brand (multi-product)",
+   "units": 0,
+   "sales": 0,
+   "cogs": 0,
+   "fees": 0,
+   "refunds": 0,
+   "refund_cost": 0,
+   "verdict": "HALVE / PAUSE — 53.5% (49.1% over two weeks)",
+   "verdict_tone": "red"
+  }
+ ],
+ "campaigns": [
+  {
+   "name": "SP | Men's Bomber Leather Jacket | KW | Lumian",
+   "type": "SP",
+   "status": "Out of budget",
+   "daily_budget": 14.0,
+   "utilisation": null,
+   "spend": 310.63,
+   "clicks": 296,
+   "orders": 10,
+   "sales": 1573.5,
+   "product_line": "Men's Bomber"
+  },
+  {
+   "name": "SP | Men's Bomber  | 4 Exact KW | Yasir (28th Oct)",
+   "type": "SP",
+   "status": "Out of budget",
+   "daily_budget": 12.0,
+   "utilisation": null,
+   "spend": 306.72,
+   "clicks": 267,
+   "orders": 15,
+   "sales": 2343.15,
+   "product_line": "Men's Bomber"
+  },
+  {
+   "name": "SP | Men's Leather Puffer Vest | Auto | Lumian",
+   "type": "SP",
+   "status": "Out of budget",
+   "daily_budget": 14.0,
+   "utilisation": null,
+   "spend": 298.75,
+   "clicks": 439,
+   "orders": 25,
+   "sales": 3832.64,
+   "product_line": "Men's Puffer Vest"
+  },
+  {
+   "name": "SP | Women's Bomber Leather Jacket | KW | Lumian",
+   "type": "SP",
+   "status": "Out of budget",
+   "daily_budget": 12.0,
+   "utilisation": null,
+   "spend": 181.85,
+   "clicks": 196,
+   "orders": 6,
+   "sales": 779.7,
+   "product_line": "Women's Bomber"
+  },
+  {
+   "name": "SP | Women's Moto Leather Jacket (Black) | Exact 6 KW's | Yasir",
+   "type": "SP",
+   "status": "Out of budget",
+   "daily_budget": 10.0,
+   "utilisation": null,
+   "spend": 177.05,
+   "clicks": 155,
+   "orders": 9,
+   "sales": 1324.41,
+   "product_line": "Women's Moto"
+  },
+  {
+   "name": "Brand-SB-NewStyles (19th Nov)",
+   "type": "SB",
+   "status": "Out of budget",
+   "daily_budget": 8.0,
+   "utilisation": null,
+   "spend": 159.16,
+   "clicks": 123,
+   "orders": 2,
+   "sales": 297.65,
+   "product_line": "Brand (multi-product)"
+  },
+  {
+   "name": "SP | Women's Moto Leather Jacket (26th Oct) | Spanish Exact 5 KW's | Yasir",
+   "type": "SP",
+   "status": "Out of budget",
+   "daily_budget": 10.0,
+   "utilisation": null,
+   "spend": 86.96,
+   "clicks": 241,
+   "orders": 0,
+   "sales": 0.0,
+   "product_line": "Women's Moto"
+  },
+  {
+   "name": "SP | Women's Moto Leather Jacket (Brown) | Exact 5 KW's | Yasir",
+   "type": "SP",
+   "status": "Out of budget",
+   "daily_budget": 10.0,
+   "utilisation": null,
+   "spend": 78.25,
+   "clicks": 104,
+   "orders": 3,
+   "sales": 438.87,
+   "product_line": "Women's Moto"
+  },
+  {
+   "name": "SDI | Men's Bomber Leather Jacket | Brand | Views Remarketing | VCPM | Lumian",
+   "type": "SD",
+   "status": "Delivering",
+   "daily_budget": 20.0,
+   "utilisation": null,
+   "spend": 74.32,
+   "clicks": 101,
+   "orders": 10,
+   "sales": 1566.1,
+   "product_line": "Men's Bomber"
+  },
+  {
+   "name": "SDI | Men's Leather Puffer Vest | Brand | Views Remarketing | VCPM | Lumian",
+   "type": "SD",
+   "status": "Delivering",
+   "daily_budget": 20.0,
+   "utilisation": null,
+   "spend": 60.3,
+   "clicks": 67,
+   "orders": 4,
+   "sales": 629.36,
+   "product_line": "Men's Puffer Vest"
+  },
+  {
+   "name": "SP | Women's Bomber Leather Jacket | Auto | Lumian",
+   "type": "SP",
+   "status": "Delivering",
+   "daily_budget": 10.0,
+   "utilisation": null,
+   "spend": 47.46,
+   "clicks": 102,
+   "orders": 4,
+   "sales": 519.8,
+   "product_line": "Women's Bomber"
+  },
+  {
+   "name": "SDI | Women's Moto Leather Jacket | Brand | Views Remarketing | VCPM | Lumian",
+   "type": "SD",
+   "status": "Delivering",
+   "daily_budget": 20.0,
+   "utilisation": null,
+   "spend": 39.03,
+   "clicks": 56,
+   "orders": 5,
+   "sales": 737.95,
+   "product_line": "Women's Moto"
+  },
+  {
+   "name": "SP | Men's Quilted & Premium Jacket | 6 Exact KW | Yasir",
+   "type": "SP",
+   "status": "Out of budget",
+   "daily_budget": 10.0,
+   "utilisation": null,
+   "spend": 25.66,
+   "clicks": 47,
+   "orders": 0,
+   "sales": 0.0,
+   "product_line": "Men's Heritage Patchwork"
+  },
+  {
+   "name": "SP | Men's Bomber Leather Jacket | Phrase 1 KW | Yasir",
+   "type": "SP",
+   "status": "Delivering",
+   "daily_budget": 10.0,
+   "utilisation": null,
+   "spend": 7.68,
+   "clicks": 7,
+   "orders": 0,
+   "sales": 0.0,
+   "product_line": "Men's Bomber"
+  },
+  {
+   "name": "SDVI-NewStyles-Yasir (19-11-2026)",
+   "type": "SD",
+   "status": "Delivering",
+   "daily_budget": 10.0,
+   "utilisation": null,
+   "spend": 0.01,
+   "clicks": 1,
+   "orders": 0,
+   "sales": 0.0,
+   "product_line": "Brand (multi-product)"
+  }
+ ],
+ "campaign_source": "Amazon Ads console export",
+ "_ingest_notes": [
+  "Sellerboard PRODUCTS export (one row per SKU, no order dates or statuses), not Order Items: no daily curve, no units marked Return or Unshipped, no channel except the FBM- SKU prefix, and no return rates by order week (cohorts needs the Order Items export)",
+  "Products: 273 units sold; 56 refunds processed; net refund impact $-3,465.52",
+  "Left out of the product lines (rows with no sale or refund): fees $52.26 (storage and similar), fee credits +$0.00 (reimbursements?) and COGS $0.00 on those rows; net $-52.26. Detail: []",
+  "FBM- SKUs: 49 units, $7,503.13 (FBM orders on plain SKUs can't be seen in this export)",
+  "104 of 273 units sold more than $1 below the price in the product title, which is Sellerboard's price at the pull and may postdate the week (average per SKU): MBJBL-XL x14 at $157.48 vs $158.69; MBJBL-L x11 at $157.18 vs $158.69; MBJBL-M x10 at $156.94 vs $158.69; MLVB-XL x9 at $157.38 vs $158.69; FBM-MBJB-L x8 at $155.72 vs $158.69; FBM-MBJB-XL x7 at $155.32 vs $156.89; MLVBR-L x5 at $157.61 vs $158.69; MBJBN-XXL x5 at $157.60 vs $158.69; WBikerJB-XXL x4 at $145.64 vs $147.59; MLVBR-XL x4 at $155.79 vs $156.89; FBM-MBJBN-XXL x4 at $155.29 vs $156.89; MLVB-L x4 at $157.34 vs $158.69; FBM- MBJB-3XL x3 at $156.76 vs $158.69; MLVB-3XL x3 at $156.76 vs $158.69; MB-AGray-XL x3 at $157.36 vs $158.69; WBikerJB-M x2 at $71.84 vs $143.69; MLVBR-XXL x2 at $156.69 vs $158.69; MBJBL-S x2 at $155.79 vs $156.89; MVestB-AGray-L x2 at $156.69 vs $158.69; MB-A2-A.Brown-M x2 at $156.69 vs $158.69",
+  "COGS on sold SKUs includes $53.00 beyond units x unit cost (replacements or reimbursed units): WBikerJB-M 53.00",
+  "Fee credits netted inside sold SKUs' fees (reimbursements?): WBikerJB-M +66.77",
+  "amzn.gr.WBikerJB-L-v80UPY0M_R-aY_Zttv-LN x1 at $123.64 (Grade & Resell, COGS 0.00)",
+  "amzn.gr.MLVBR-M-GSJWZsIeHucb8SiqfiWsa-LN x1 at $109.85 (Grade & Resell, COGS 0.00)",
+  "amzn.gr.MLVB-XL-TneQWckMQsQF0pC7nI011-LN x1 at $131.72 (Grade & Resell, COGS 0.00)",
+  "Campaign export has no Units column; PPC orders use 'purchases'",
+  "Campaign export has no budget-utilisation column; utilisation left blank",
+  "Amazon Ads console export: the file does not state its date range; confirm it was exported for the report week. Budgets and states are as at the export date; it lists enabled campaigns only (a campaign paused mid-week would be missing)",
+  "Business Report is by CHILD ASIN (85 rows, 68 children, no date column — confirm its date range). The listed children hold 67.38% of sessions; account totals derived as listed sessions ÷ their share: sessions ≈ 10,113, page views ≈ 13,942 (estimates, ±1% from rounding). Units 240, ordered product sales $36,196.37; Unit Session % = units ÷ derived sessions = 2.37%",
+  "FBM-W-BikerDChoc-XL: Sellerboard COG 0; $53.00 added by hand (cost of the other Dark Chocolate Cropped Moto sizes)"
+ ],
+ "_colourway_split": [
+  {
+   "line": "Men's Bomber",
+   "colourway": "Brown",
+   "units": 70,
+   "sales": 10981.49,
+   "refunds": 14,
+   "refund_cost": 833.21,
+   "returned_in_week": 0
+  },
+  {
+   "line": "Men's Bomber",
+   "colourway": "Black",
+   "units": 55,
+   "sales": 8657.22,
+   "refunds": 6,
+   "refund_cost": 380.57,
+   "returned_in_week": 0
+  },
+  {
+   "line": "Women's Moto",
+   "colourway": "Black",
+   "units": 36,
+   "sales": 5122.2,
+   "refunds": 12,
+   "refund_cost": 615.44,
+   "returned_in_week": 0
+  },
+  {
+   "line": "Men's Puffer Vest",
+   "colourway": "Black",
+   "units": 25,
+   "sales": 3906.08,
+   "refunds": 5,
+   "refund_cost": 304.18,
+   "returned_in_week": 0
+  },
+  {
+   "line": "Men's Puffer Vest",
+   "colourway": "Brown",
+   "units": 16,
+   "sales": 2463.8,
+   "refunds": 2,
+   "refund_cost": 142.68,
+   "returned_in_week": 0
+  },
+  {
+   "line": "Women's Bomber",
+   "colourway": "Black",
+   "units": 14,
+   "sales": 1819.3,
+   "refunds": 6,
+   "refund_cost": 407.46,
+   "returned_in_week": 0
+  },
+  {
+   "line": "Men's Bomber",
+   "colourway": "Antique Grey",
+   "units": 8,
+   "sales": 1265.52,
+   "refunds": 0,
+   "refund_cost": 0.0,
+   "returned_in_week": 0
+  },
+  {
+   "line": "Women's Cropped Moto",
+   "colourway": "Dark Chocolate",
+   "units": 5,
+   "sales": 612.45,
+   "refunds": 0,
+   "refund_cost": 4.09,
+   "returned_in_week": 0
+  },
+  {
+   "line": "Men's Puffer Vest",
+   "colourway": "Cognac",
+   "units": 9,
+   "sales": 1394.21,
+   "refunds": 1,
+   "refund_cost": 60.3,
+   "returned_in_week": 0
+  },
+  {
+   "line": "Men's A2 Bomber",
+   "colourway": "Distressed Brown",
+   "units": 9,
+   "sales": 1410.21,
+   "refunds": 1,
+   "refund_cost": 75.39,
+   "returned_in_week": 0
+  },
+  {
+   "line": "Men's Classic Collar",
+   "colourway": "Black",
+   "units": 2,
+   "sales": 277.92,
+   "refunds": 5,
+   "refund_cost": 355.39,
+   "returned_in_week": 0
+  },
+  {
+   "line": "Women's Moto",
+   "colourway": "Brown",
+   "units": 5,
+   "sales": 737.95,
+   "refunds": 0,
+   "refund_cost": 4.09,
+   "returned_in_week": 0
+  },
+  {
+   "line": "Women's Cropped Moto",
+   "colourway": "Antique Grey",
+   "units": 5,
+   "sales": 718.45,
+   "refunds": 1,
+   "refund_cost": 62.2,
+   "returned_in_week": 0
+  },
+  {
+   "line": "Women's Cropped Moto",
+   "colourway": "Cognac",
+   "units": 4,
+   "sales": 574.76,
+   "refunds": 3,
+   "refund_cost": 213.45,
+   "returned_in_week": 0
+  },
+  {
+   "line": "Men's Puffer Vest",
+   "colourway": "Antique Grey",
+   "units": 3,
+   "sales": 472.07,
+   "refunds": 0,
+   "refund_cost": 0.0,
+   "returned_in_week": 0
+  },
+  {
+   "line": "Men's Cafe Racer",
+   "colourway": "Black",
+   "units": 3,
+   "sales": 407.85,
+   "refunds": 0,
+   "refund_cost": 4.09,
+   "returned_in_week": 0
+  },
+  {
+   "line": "Men's Zeg",
+   "colourway": "Black",
+   "units": 1,
+   "sales": 135.95,
+   "refunds": 0,
+   "refund_cost": 0.0,
+   "returned_in_week": 0
+  },
+  {
+   "line": "Men's Heritage Patchwork",
+   "colourway": "—",
+   "units": 1,
+   "sales": 137.69,
+   "refunds": 0,
+   "refund_cost": 2.98,
+   "returned_in_week": 0
+  },
+  {
+   "line": "Women's Cropped Moto",
+   "colourway": "Capri Blue",
+   "units": 1,
+   "sales": 143.69,
+   "refunds": 0,
+   "refund_cost": 0.0,
+   "returned_in_week": 0
+  },
+  {
+   "line": "Men's A2 Bomber",
+   "colourway": "Cognac",
+   "units": 1,
+   "sales": 154.69,
+   "refunds": 0,
+   "refund_cost": 0.0,
+   "returned_in_week": 0
+  }
+ ],
+ "data_note": "DATA NOTE. Written on Mon 21 Dec, the day after the week: on time. Sales, units, COGS, fees and refunds come from the Sellerboard PRODUCTS export for 14–20 Dec (pulled 23:02 on Sun 20 Dec), one row per SKU, again instead of the Order Items export. It has no order dates or statuses, so this pack has no daily curve, no count of units unshipped or already marked as returns, no FBM figure beyond SKUs starting FBM (49 units, $7,503.13), and no return rates by order week. Rows with no sale or refund are left out of the product lines ($52.26 of storage-type fees). Sellerboard has no cost set for FBM-W-BikerDChoc-XL (COG 0), so $53.00, the cost of the other Dark Chocolate Cropped Moto sizes, was added by hand. WBikerJB-M carries $53.00 of COGS and a $66.77 fee credit beyond its sales (2 units for $143.69: one looks like a replacement). Three Grade & Resell units sold for $365.21 with no COGS. 56 refunds were processed in the week, net $3,465.52. No promotion cost was recorded; prices rose during the week (see the P&L note). PPC figures from the Amazon Ads console campaign export downloaded on 21 Dec (the second export of that day), taken as 14–20 Dec: its Sponsored Products ($1,521.01) and Sponsored Display ($173.66) spend are within $7.25 of Sellerboard’s ad cost for the week, the gap being Sunday-night spend not yet in Sellerboard at 23:02, which confirms the range. It lists enabled campaigns only, budgets and states are as at that download (they differ from the first 21 Dec download: $190 a day against $387), there is no utilisation column and PPC Orders = Purchases. Pulled one day after the week, the 7-day SP and 14-day SD/SB attribution windows are still open, so PPC sales are slightly understated and ACOS slightly overstated. The Business Report is the by-child-ASIN view with no dates, downloaded on 20 Dec, taken as 14–20 Dec; its 240 units are 33 fewer than Sellerboard’s 273 (7 fewer last week), so it probably misses part of Sunday. The 68 children listed hold 67.38% of sessions, so sessions (10,113) and page views (13,942) are derived estimates and probably short by part of a day; Unit Session % = 240 ÷ 10,113 = 2.37% uses the same days on both sides.",
+ "summary": [
+  "THE GATE HELD FOR AN ELEVENTH WEEK, AND THE LAST FULL WEEK BEFORE CHRISTMAS BROKE ALMOST EVERY RECORD: sales, units, organic orders, ACOS, ROAS, TACOS and net profit. Unit Session % was 2.37% (2.08%) and click-to-order 4.22% (3.71%); Sponsored Products alone converted 3.88% of clicks, up from 2.78%. Conversion rose while prices went up: Men’s Bomber and vests moved from $154.69 towards $158.69 and Women’s Moto from $143.69 to $147.59 during the week.",
+  "Targets for 14–20 Dec: 6 met, 2 missed, 1 partly done, 2 unconfirmed. Met: both gate conditions; SP ACOS ≤ 22% (14.1%); account ACOS below the fully-loaded break-even (13.2% against 30.9%); spend within the $2,000 proposed ($1,853.83); NewStyles cut ($20 → $8) after its two-week ACOS went above the pre-return break-even; net returns under 2x ad spend (1.87x, only just). Missed: zero-return spend under $50 ($120.31); the Order Items export (Products again). Partly done: Brown Exact 5 KW halved ($23 → $10), but Spanish Exact 5 KW and SDVI-NewStyles were still enabled at the 21 Dec download (due 23 Dec). Unconfirmed: reason codes; the size chart.",
+  "Record week: $41,393.50, up 24.5% on last week’s record and 24.6% above Black Friday week, on a record 273 units (+23.5%; the best before was 261) at a $151.62 AOV (+0.8%). AOV rose less than prices because the mix moved to lower-priced lines and three Grade & Resell units. A second week of growth: the last four weeks took $140,875.50 against $69,994.25 in the four before (+101.3%). 21–27 Dec spans Christmas, so expect sales to fall well below this.",
+  "The growth spread beyond Men’s Bomber. Puffer Vest units rose 89.3% to 53, Women’s Moto 46.4% to 41, Cropped Moto went from 5 to 15, and the A2 Bomber sold 10 ($1,564.90) after none; Men’s Bomber fell 7.6% to 133 and its share of units to 48.7% from 65.2%. Organic did most of the work: organic orders rose 34.3% to a record 180 and organic share to 65.9% from 60.6%, a fourth week above the 60% goal. PPC orders rose 6.9% to 93 on 2.9% less spend ($1,853.83). Estimated sessions fell 1.5% to 10,113, but the Business Report probably misses part of Sunday, so read the 2.37% Unit Session % rather than the session count.",
+  "Paid efficiency set records on all three measures: ACOS 13.2% (best before 13.3%), ROAS 7.58x (7.53x) and TACOS 4.48% (5.01%). CPC rose 3.6% to $0.84 and clicks fell 6.2% to 2,202, but click-to-order rose to 4.22%, so PPC sales grew 9.7% to $14,043.13. Account ACOS sat 17.7 points inside the 30.9% fully-loaded break-even, against 16.2 points the week before.",
+  "By ad type, Sponsored Products ran at 14.1% (19.0%): $1,521.01 for 72 orders and $10,812.07, 77.0% of ad sales, so this week’s efficiency came from search, not remarketing. Sponsored Display views remarketing took 19 orders and $2,933.41 for $173.66 (5.9%), 20.9% of ad sales on 9.4% of spend (34.5% the week before). Sponsored Brands NewStyles took $159.16 for 2 orders and $297.65 (53.5%).",
+  "Puffer Vest Auto was the week’s best campaign: 25 orders and $3,832.64 at 12.83x on $298.75 (11 at 6.00x), taking Puffer Vest’s ACOS to 8.0%. 4 Exact KW took 15 orders at 7.64x, Women’s Moto Black Exact 6 KW 9 at 7.48x, Men’s Bomber KW 10 at 5.07x and Women’s Bomber Auto 4 at 10.95x. Brown Women’s Moto Exact 5 KW recovered to 3 orders at 5.61x (21.8% over two weeks, now in the scale band). Ten campaigns at 4x or better spent $1,574.36 for $13,745.48 (8.73x).",
+  "Brand (multi-product), the Sponsored Brands NewStyles campaign, is the line with the worst ad economics: 53.5% this week and 49.1% over two weeks, above the 39.2% pre-return break-even, so it is in the halve-or-pause band even after the cut to $8 a day. Every product line advertised ran well inside break-even: Puffer Vest 8.0%, Men’s Bomber 12.8%, Women’s Moto 15.2% and Women’s Bomber 17.6%. Account ACOS excluding Brand (multi-product) was 12.3%.",
+  "Four campaigns sold nothing: $120.31 (6.5% of spend, 296 clicks). Spanish Exact 5 KW took $86.96 on 241 clicks, its second zero week running ($202.80 and 552 clicks over two weeks); Men’s Quilted & Premium 6 Exact KW $25.66 on 47 clicks (one order the week before); Phrase 1 KW $7.68 (nothing in two weeks); SDVI-NewStyles $0.01. Without the Spanish campaign alone, account ACOS would have been 12.6% and SP 13.3%.",
+  "Daily budgets were cut on 21 Dec, and the cut fell on the winners. The two campaign exports downloaded that day show budgets falling from $387 a day to $190: Puffer Vest Auto $48 → $14 (it spent $42.68 a day this week at 12.83x), 4 Exact KW $48 → $12, Men’s Bomber KW $48 → $14, Women’s Moto Black Exact 6 KW $22 → $10 and Women’s Bomber KW $32 → $12. Spanish, Phrase 1 KW and SDVI-NewStyles, which sold nothing, kept $10 each. At $190 a day spend can reach about $1,330 a week, and most of it would come out of the campaigns earning 5x–13x.",
+  "FBA is catching up in Brown Men’s Bomber. In the Business Report, Brown Medium sold 11 from FBA and 2 by FBM (1 and 16 last week); Large is still split, 7 FBA and 8 FBM (8 and 13), and XL 8 and 7. SKUs starting FBM sold 49 units ($7,503.13), 17.9% of units (20.8%). The Cognac vest sells almost only by FBM: 8 of its 9 units.",
+  "Returns are rising as holiday orders come back. 56 refunds came to a net $3,465.52 (+83.1%), $61.88 each and 1.87x ad spend (0.99x the week before), close to the 2x limit. Men’s Bomber 20 ($1,213.78), Women’s Moto 12, all Black ($619.53; Large 6, Medium 4), Puffer Vest 8 ($507.16), Women’s Bomber 6 ($407.46) against 14 sold, Classic Collar 5 ($355.39) against 2 sold, Cropped Moto 4 (3 of them Cognac, $213.45) and the A2 Bomber 1. Higher prices lifted contribution margin to 39.2% from 36.8%, so the fully-loaded break-even held at 30.9% (31.1%). Return rates by order week can’t be updated: the Products export has no order dates.",
+  "Record profit for a fifth week running. Contribution before advertising was $16,244.13 (39.2%). After $3,465.52 of returns and $1,853.83 of ad spend, net profit was $10,924.78, a 26.4% net margin, against $8,442.79 and 25.4% (+29.4%). Higher contribution added $4,000.30 and lower ad spend $55.03; returns cost $1,573.34 more. Men’s Bomber earned $6,272.78 of it (57.4%) and Puffer Vest $2,481.92 (22.7%).",
+  "Bottom line for Director. The full-price Christmas run peaked at $41,393.50 with the best ad efficiency on record and organic share back near 66%. Two things need a decision today: the 21 Dec budget cut took the money from the winners and left it on campaigns that sell nothing, so rebalance it within whatever ceiling you choose; and holiday returns are coming back at close to 2x ad spend and will keep coming through January, so expect profit to fall faster than sales after Christmas."
+ ],
+ "recommendations": [
+  "REBALANCE THE 21 DEC BUDGET CUT TODAY (owner: Director + PPC, by Tue 22 Dec). Budgets fell from $387 to $190 a day, mostly from the three best campaigns. If $190 a day (about $1,330 a week) is the ceiling for the Christmas and New Year weeks, keep the total but move it: pause the four in item 2 (−$38), trim the three SD views campaigns from $20 to $14 each (−$18; they spent $10.62, $8.61 and $5.58 a day, so $14 doesn’t limit them), and raise Puffer Vest Auto $14 → $40, 4 Exact KW $12 → $28, Men’s Bomber KW $14 → $22 and Women’s Moto Black Exact 6 KW $10 → $16 (+$56). If the cut wasn’t meant as a ceiling, restore the three Men’s Bomber and vest winners to $48.",
+  "PAUSE SPANISH EXACT 5 KW, PHRASE 1 KW, SDVI-NEWSTYLES AND BRAND-SB-NEWSTYLES (owner: PPC, by Tue 22 Dec). Spanish: $202.80 and 552 clicks over two weeks without an order; the fourth pack to ask. Phrase 1 KW: nothing in two weeks ($21.22). SDVI-NewStyles: $0.11 in total since 19 Nov. NewStyles SB: 49.1% over two weeks, above the 39.2% pre-return break-even, and 53.5% this week after the cut to $8.",
+  "HOLD THE REST (owner: PPC). Brown Women’s Moto Exact 5 KW at $10 (21.8% over two weeks after the halving), Women’s Bomber KW at $12 (28.1%, just under the 30.9% fully-loaded break-even) and Women’s Bomber Auto at $10 (9.4%). Hold Men’s Quilted & Premium 6 Exact KW at $10 (32.4%, hold band) and pause it if 21–27 Dec brings no order again.",
+  "JUDGE THE CHRISTMAS WEEKS ON EFFICIENCY, NOT SALES (owner: Director). 21–27 Dec spans Christmas and 28 Dec – 3 Jan follows it, so sales will fall. Judge them on TACOS, ACOS against the break-even, and organic share. Review the ceiling on Mon 4 Jan with both weeks in hand and set January’s figure then.",
+  "PLAN FOR HOLIDAY RETURNS THROUGH JANUARY (owner: Brand + Director). Refunds rose to 56 ($3,465.52, 1.87x ad spend). Amazon’s usual holiday return window keeps most November and December orders returnable until 31 Jan, so the Black Friday, Cyber Monday and this week’s units can keep coming back. Expect net returns above ad spend in January and read net profit, not sales, as the measure.",
+  "RETURNS: REASON CODES, NOW WITH THREE NEW NAMES (owner: Brand, by Wed 23 Dec). Black Women’s Moto (12 refunds this week, Large 6 and Medium 4; 32–36% of 9–22 Nov units), Black Men’s Bomber (14% of 23–29 Nov units), Women’s Bomber (6 refunds against 14 sold), Classic Collar (5 against 2 sold, −$256.63 after refunds) and Cognac Cropped Moto Medium (2 refunds in each of the last two weeks).",
+  "SEND THE ORDER ITEMS EXPORT (owner: Yasir, with the 21–27 Dec pack on Mon 28 Dec). Second week on the Products export. With holiday returns arriving, return rates by order week are the figure the Director needs, and only Order Items gives them. Send the Sellerboard Order Items export for 7–13, 14–20 and 21–27 Dec, plus a Business Report by date downloaded after the week ends.",
+  "FBA: FINISH THE BROWN MEN’S BOMBER RESTOCK AND ADD THE COGNAC VEST (owner: Brand). Brown Medium is back in FBA; Large (8 of 15 by FBM) and XL (7 of 15) still lean on MUS Trading. The Cognac vest sold 8 of 9 by FBM. Send FBA inbound for Brown Men’s Bomber L/XL and the Cognac vest before January, and keep same-day FBM dispatch at MUS Trading until then.",
+  "CONFIRM THE NEW PRICES (owner: Brand + Director). Men’s Bomber and vests sold at a mix of $154.69, $156.89 and $158.69, and Women’s Moto at $143.69 and $147.59, so prices rose during the week; the Products export can’t show the day. Conversion rose at the higher prices (SP click-to-order 3.88% from 2.78%), so they look safe. Also new: Men’s Heritage Patchwork sold at $137.69 (was $114.97) and Men’s Zeg at $135.95.",
+  "PUBLISH THE STREGA SIZE CHART — EIGHTEENTH CARRY-FORWARD (status unconfirmed since 27 Sep). With returns rising it matters more now. It needs a named owner and a date, or an explicit decision to drop it.",
+  "STILL OPEN (owner: Brand / Yasir). Set Sellerboard’s cost for FBM-W-BikerDChoc-XL (COG 0). Confirm labels: the A2 Bomber (10 units, $1,564.90 this week; reported as its own line), the hooded Cafe Racer (MQH-Black), Women’s Leather Blazer (WBlazerJB), Puffer Vest Antique Grey, Men’s Zeg and Cropped Moto Capri Blue. Also open: the four stuck Cognac vest orders from 15–19 Nov and the repeat refunds (seven orders from 12–25 Oct, 111-2483020-2423434, 112-9147634-1952251).",
+  "TARGETS FOR DIRECTOR SIGN-OFF. For 21–27 Dec and 28 Dec – 3 Jan: both gate conditions ≥ 1.5%; Sponsored Products ACOS ≤ 22%; account ACOS below each week’s fully-loaded break-even (30.9% this week); spend within the ceiling the Director confirms ($190 a day at 21 Dec); zero-return spend below $50; the four campaigns in item 2 paused and the freed budget on the four winners by 22 Dec; net returns below 2x ad spend; the Order Items export supplied; reason codes reported; size chart live. December so far (30 Nov – 20 Dec): organic share 64.5% (goal ≥ 60%), TACOS 5.03% (≤ 10%), ROAS 6.99x (≥ 4.0x)."
+ ],
+ "what_this_means": [
+  "Net profit was $10,924.78 on $41,393.50 of sales, a 26.4% net margin and the fifth record week running, against $8,442.79 and 25.4% the week before (+29.4%). Higher contribution added $4,000.30 and lower ad spend $55.03; returns cost $1,573.34 more.",
+  "Break-even ACOS is 39.2% before returns (36.8% the week before) and 30.9% fully loaded (31.1%). Account ACOS was 13.2%, 17.7 points inside; excluding Brand (multi-product), the line with the highest ACOS, it was 12.3%.",
+  "Brand (multi-product) is the Sponsored Brands NewStyles campaign (and SDVI-NewStyles, $0.01): $159.17 (8.6% of spend) for 2 orders and $297.65, a 53.5% ACOS above both break-evens. Its sales are counted in the product lines it sold, so the line shows spend only.",
+  "By ad type: SP spent $1,521.01 for $10,812.07 (14.1% ACOS), SD $173.66 for $2,933.41 (5.9%) and SB $159.16 for $297.65 (53.5%). SP ACOS by line: Puffer Vest 7.8%, Men’s Bomber 16.0%, Women’s Bomber 17.6% and Women’s Moto 19.4%; Men’s Quilted & Premium (charged to Heritage Patchwork) spent $25.66 for nothing.",
+  "Line results after refunds and advertising: Men’s Bomber +$6,272.78, Puffer Vest +$2,481.92, Women’s Moto +$1,406.60, A2 Bomber +$549.28, Cropped Moto +$492.24, Cafe Racer +$99.80, Zeg +$52.85, Heritage Patchwork +$30.64, Women’s Bomber −$45.53 (6 refunds), Brand (multi-product) −$159.17 and Classic Collar −$256.63 (5 refunds against 2 sold).",
+  "Returns cost $3,465.52 net (from $1,892.18), against $1,853.83 of advertising: 1.87x (0.99x the week before). 56 refunds against 273 units reads as 20.5%, but refunds land on earlier orders; this week’s export can’t show rates by order week.",
+  "Returns reconciliation: 56 refunds processed in the week, net $3,465.52 ($61.88 each). The Products export gives one net refund cost per SKU, so gross losses and credits can’t be split.",
+  "Caveats: built from the Products export (rows with no sale or refund left out, $52.26 of fees; $53.00 of COGS added for one FBM Cropped Moto unit Sellerboard had at zero). Sessions (10,113) and page views (13,942) are derived from a by-child Business Report covering 67.38% of sessions and probably part of Sunday short. COGS are Sellerboard’s per-unit figures; re-verify against Mima’s landed cost."
+ ],
+ "pl_note": "Note: built from Sellerboard’s Products export (one row per SKU), not Order Items. No promotion cost; prices rose during the week: Men’s Bomber and vests sold at a mix of $154.69, $156.89 and $158.69, Women’s Moto at $143.69 and $147.59, Women’s Bomber at $129.95. SKUs starting FBM sold 49 units ($7,503.13). Three Grade & Resell units ($365.21) are counted in their lines with no COGS. Women’s Cropped Moto includes $53.00 of COGS added for FBM-W-BikerDChoc-XL (zero in Sellerboard). The A2 Bomber is reported as its own line. Men’s Quilted & Premium 6 Exact KW is charged to Heritage Patchwork. Brand (multi-product) carries the Sponsored Brands NewStyles campaign and SDVI-NewStyles ($0.01).",
+ "campaign_subtitle": "Latest week 14–20 Dec highlighted (Amazon Ads console export, second download of 21 Dec, enabled campaigns only: budgets and states as at that download, after budgets were cut from $387 to $190 a day; no utilisation column; ‘out of budget’ is the status at 21 Dec, not during the week; SP and SD spend within $7.25 of Sellerboard’s 14–20 Dec ad cost). Brand-SB-NewStyles is Sponsored Brands across several lines; Men’s Quilted & Premium 6 Exact KW is charged to Heritage Patchwork. GAP REMAINS: 13 Jul – 13 Sep (nine weeks) still missing. Red = zero sales. Green = 4x ROAS or better."
+}

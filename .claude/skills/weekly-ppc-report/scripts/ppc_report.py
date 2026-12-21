@@ -1337,7 +1337,9 @@ def _money(v):
 
 
 def sku_line(sku, title):
-    base = re.sub(r"^(amzn\.gr\.|FBM-\s*)", "", (sku or "").strip(), flags=re.I)  # Grade & Resell / merchant-fulfilled copies ("FBM- MBJBL-XL" seen 3 Dec)
+    # Grade & Resell / merchant-fulfilled copies: "FBM-MBJB-L", "FBM- MBJBL-XL" (3 Dec), "FBM WBJ-L" (14–20 Dec)
+    base = re.sub(r"^(amzn\.gr\.|FBM[-\s]+)", "", (sku or "").strip(), flags=re.I)
+    base = re.sub(r"\s+", "-", base)  # "MB AGray-3XL" (14–20 Dec) → "MB-AGray-3XL"
     for pat, line, colour in SKU_LINES:
         if re.match(pat, base, re.I):
             return line, colour
@@ -1454,7 +1456,7 @@ def ingest_sellerboard_products(path, notes):
     no channel (except the FBM- SKU prefix) and no return rates by order week."""
     rows = _read_csv(path)
     lines, colour = OrderedDict(), OrderedDict()
-    net, fbm, gr, replacements, below, extra, credit = 0.0, [0, 0.0], [], [], [], [], []
+    net, fbm, gr, replacements, below, extra, credit, nocost = 0.0, [0, 0.0], [], [], [], [], [], []
     other = dict(fees_cost=0.0, credits=0.0, cogs=0.0, skus=[])  # rows with no sale or refund
     for r in rows:
         sku, title = _col(r, "sku") or "", _col(r, "product") or ""
@@ -1493,6 +1495,8 @@ def ingest_sellerboard_products(path, notes):
                 extra.append((sku, -cogs - units * float(uc.group(1))))
             if fees > 0:
                 credit.append(f"{sku} {fees:+,.2f}")
+            if not cogs and not sku.lower().startswith("amzn.gr."):  # no cost set in Sellerboard ("COG: 0", seen 14–20 Dec)
+                nocost.append(f"{sku} x{int(units)}")
             if sku.lower().startswith("amzn.gr."):
                 gr.append(f"{sku} x{int(units)} at ${sales:,.2f} (Grade & Resell, COGS {cogs:,.2f})")
         L["refunds"] += int(refunds); L["refund_cost"] -= rcost
@@ -1524,6 +1528,9 @@ def ingest_sellerboard_products(path, notes):
                      f"(replacements or reimbursed units): " + ", ".join(f"{s} {e:,.2f}" for s, e in extra))
     if credit:
         notes.append("Fee credits netted inside sold SKUs' fees (reimbursements?): " + ", ".join(credit))
+    if nocost:
+        notes.append("WARNING-LEVEL: sold SKUs with zero COGS in Sellerboard (no cost set), so profit is overstated; add the "
+                     "unit cost to that line's cogs in week.json and say so in the DATA NOTE: " + ", ".join(nocost))
     for g in gr:
         notes.append(g)
     ordered = sorted(lines.values(), key=lambda l: (l["sales"] == 0, -l["sales"]))
