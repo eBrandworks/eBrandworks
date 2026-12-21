@@ -43,8 +43,8 @@ account 14.9%, record net profit) and 14–20 Dec $1,853.83 (SP 14.1%, account 1
 **Budgets were cut on 21 Dec from $387/day to $190/day** (about $1,330/week), between two campaign
 exports downloaded that day. The cut fell on the winners (Puffer Vest Auto $48 → $14 after 12.83x,
 4 Exact KW $48 → $12, Men's Bomber KW $48 → $14, Women's Moto Black Exact 6 KW $22 → $10, Women's
-Bomber KW $32 → $12) while Spanish, Phrase 1 KW and SDVI-NewStyles kept $10 each. Whether $190/day
-is the Director's ceiling is unconfirmed.
+Bomber KW $32 → $12) while Spanish, Phrase 1 KW and SDVI-NewStyles kept $10 each. **$190/day was confirmed
+on 21 Dec as the ceiling for the Christmas and New Year weeks** (about $1,330/week); review Mon 4 Jan.
 
 The 11 Nov pack proposed a **$1,000–1,200/week band**; 9–15 Nov held it (SP ACOS 23.8%).
 Budgets at the 21 Dec pull (set between 8 and 21 Dec; the export doesn't say when): Men's Bomber
@@ -62,7 +62,6 @@ the cut to $8); **trim** the three SD views campaigns $20 → $14 (they spend $5
 **raise** Puffer Vest Auto $14 → $40, 4 Exact KW $12 → $28, Men's Bomber KW $14 → $22, Women's Moto
 Black Exact 6 KW $10 → $16. Hold Brown Exact 5 KW $10 (21.8%), Women's Bomber KW $12 (28.1%), Women's
 Bomber Auto $10 (9.4%) and Quilted & Premium $10 (32.4%, hold band; pause if no order in 21–27 Dec).
-If $190/day was not meant as a ceiling, restore the three Men's Bomber / vest winners to $48.
 **Judge budgets on full-price weeks**; 7–13 Dec was the first full one since 9–15 Nov. A deal
 budget for 16 Nov – 6 Dec was never confirmed, so those weeks' spend stays unconfirmed. The
 30 Nov – 6 Dec pack proposed $1,500/week, the 7–13 Dec pack $2,000/week for the Christmas weeks;
@@ -144,7 +143,7 @@ Partly done: Brown Exact 5 KW halved ($23 → $10) but Spanish and SDVI-NewStyle
 - Unit Session % ≥ 1.5% **and** click-to-order ≥ 1.5%
 - SP ACOS ≤ 22%
 - Account ACOS below that week's fully-loaded break-even (30.9% on 14–20 Dec)
-- Spend within the ceiling the Director confirms ($190/day at 21 Dec)
+- Spend within the $190/day ceiling (about $1,330/week; confirmed 21 Dec)
 - Zero-return spend below $50
 - Spanish Exact 5 KW, Phrase 1 KW, SDVI-NewStyles and Brand-SB-NewStyles paused, and the freed budget
   on Puffer Vest Auto, 4 Exact KW, Men's Bomber KW and Women's Moto Black Exact 6 KW, by 22 Dec
@@ -160,7 +159,7 @@ Partly done: Brown Exact 5 KW halved ($23 → $10) but Spanish and SDVI-NewStyle
 | # | Item | Owner | Status at 20 Dec (as seen 21 Dec) |
 |---|---|---|---|
 | 1 | **Report 21–27 Dec on Mon 28 Dec** with the Sellerboard **Order Items** export (also for 7–13 and 14–20 Dec, for return rates by order week), the campaign export and a Business Report downloaded after the week | Yasir | Due Mon 28 Dec |
-| 2 | **Rebalance the 21 Dec budget cut** within $190/day (see Spend level) or restore the winners to $48 | Director + PPC | Due Tue 22 Dec |
+| 2 | **Rebalance within the $190/day ceiling** (confirmed 21 Dec; see Spend level): pause the four zero/loss campaigns, trim SD views to $14, raise the four winners | PPC | Due Tue 22 Dec |
 | 3 | **Pause** Spanish Exact 5 KW (fourth pack to ask), Phrase 1 KW, SDVI-NewStyles, Brand-SB-NewStyles | PPC | Due Tue 22 Dec |
 | 4 | **Holiday returns**: 56 refunds, 1.87x ad spend; plan for returns above ad spend to 31 Jan | Brand + Director | Open |
 | 5 | **Return reason codes**: Black Women's Moto (12 refunds 14–20 Dec), Black Men's Bomber, Women's Bomber (6 on 14 sold), Classic Collar (5 on 2 sold), Cognac Cropped Moto M (2 a week, two weeks) | Brand | Due Wed 23 Dec |
