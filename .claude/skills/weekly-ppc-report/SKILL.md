@@ -25,13 +25,13 @@ because the Director acts on those.
 | Input | Typical file | Gives |
 |---|---|---|
 | **Last week's report** | `STREGA_Weekly_PPC_Report_<dates>.xlsx` | All history: weekly rows, campaign blocks, last week's P&L and recommendations. It is the only source of history. |
-| **Sellerboard Order Items** (Mon–Sun) | `STREGA_Dashboard_Order_Items_<dd_mm_yyyy>-<dd_mm_yyyy>_…csv` | Units, sales, COGS, fees and refunds by product line and colourway |
+| **Sellerboard Order Items** (Mon–Sun) | `STREGA_Dashboard_Order_Items_<dd_mm_yyyy>-<dd_mm_yyyy>_…csv` | Units, sales, COGS, fees and refunds by product line and colourway. The Sellerboard **Products** export (`STREGA_Dashboard_Products_…csv`) also works, but has no order dates or statuses; ask for Order Items |
 | **Campaign export** (Mon–Sun) | `Campaign_<Mon_DD_YYYY>.csv` (Amazon Ads console) or the Sellerboard Campaigns export | Per-campaign type, budget, spend, clicks, orders, sales |
 | **Business Report** (by week, by day or by child ASIN) | `BusinessReport-<mm-dd-yy>.csv` | Sessions, plus page views and Unit Session % when present |
 
 If last week's report wasn't uploaded, use the newest pack in `assets/`, but only when
-the new week directly follows it. At 8 Dec 2026 that pack is 30 Nov – 6 Dec, so it seeds
-7–13 Dec. If the newest pack you have is older than last week, there are two cases:
+the new week directly follows it. At 21 Dec 2026 that pack is 7–13 Dec, so it seeds
+14–20 Dec. If the newest pack you have is older than last week, there are two cases:
 - **A pack exists but you don't have it.** Ask for it, because history can't be rebuilt without it.
 - **A week was simply never reported.** For example, nobody made a 19–25 Oct pack. Build
   the new week on the latest pack. The script inserts a red **NOT REPORTED** row (and a

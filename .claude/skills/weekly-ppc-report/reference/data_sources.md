@@ -77,6 +77,8 @@ and ingest handles that.
   | `W-BikerCapri` | Women's Cropped Moto, Capri Blue (first sale 9–15 Nov; label to confirm) |
   | `MB-A2-Cognac` / `MB-A2-A.Brown` | Men's A2 Bomber, Cognac / Distressed Brown (new 24 Nov; shares the Men's Bomber parent ASIN but is a different jacket; label to confirm) |
   | `MVestB-AGray` | Men's Puffer Vest, Antique Grey (new 28 Nov; label to confirm) |
+  | `MQH-Black` / `MQH` | Men's Cafe Racer, Black Hooded (new 7–13 Dec, $134.89; label to confirm) |
+  | `WBlazer` | Women's Leather Blazer (fee-only rows on 7–13 Dec, no sale yet; label to confirm) |
   | `MZeg` | Men's Zeg, the stand-collar jacket (new 9–15 Nov; label to confirm). Its title says "Bomber Style", so it must map by SKU, never by title |
   | `FBM-<sku>` | Merchant-fulfilled copy of an FBA SKU, also written `FBM- <sku>` with a space (stripped since the 30 Nov – 6 Dec pack). It maps to the same line. Its COGS matched FBA in 30 Nov – 6 Dec ($58 for Men's Bomber; $40 in earlier weeks) and it carries about $15 shipping instead of FBA fees. FBM orders can also carry the plain FBA SKU (7 WBikerJB-M units in 30 Nov – 6 Dec): the channel is the last field of the Order number, so count FBM from there, not from the SKU |
 
@@ -88,6 +90,30 @@ and ingest handles that.
   - `returns_net_impact` is the sum of all Refund cost values, negative for a cost.
   - The colourway split (`_colourway_split` in week.json) gives the Black and Brown
     breakdown of units, sales, refunds and already-returned units.
+
+## 1b. Sellerboard: Products export (fallback)
+
+`STREGA_Dashboard_Products_<dd_mm_yyyy>-<dd_mm_yyyy>_..._sellerboard.com.csv`, used for
+7–13 Dec 2026. Semicolon-separated, **one row per SKU** for the date range: `Product; ASIN;
+SKU; Units; Refunds; Sales; Promo; Ads; Sponsored products (PPC); Sponsored Display;
+Sponsored brands (HSA); …; Refund cost; Amazon fees; Cost of Goods; Shipping; …; Sessions;
+Unit Session Percentage; Average Sales Price; …`. Thousands can be written with a space
+("2 475.04"). ingest detects it from the header (no `Order number`, has `Units`) and maps
+SKUs to lines as for Order Items. Ask for Order Items next time and say why: this export
+- has **no order dates or statuses**, so there is no daily curve, no units marked Return or
+  Unshipped (no stock-out signal), and `cohorts` can't run;
+- shows FBM only through the `FBM-` SKU prefix, never FBM orders on plain SKUs;
+- carries **non-order rows** (storage fees, reimbursement credits with the reimbursed units'
+  COGS, no units and no refunds). ingest leaves them out of the lines and notes them, because
+  the Order Items basis never carried them (7–13 Dec: fees $129.05, credits +$284.72, COGS
+  $221.00, net −$65.33);
+- can include COGS beyond units × unit cost, and fee credits, inside sold SKUs (replacements
+  or reimbursed units); ingest notes both;
+- has a price in each product title that is Sellerboard's price at the pull, which may
+  postdate the week (on 20 Dec: $158.69 Men's Bomber and vests, $147.59 Women's Moto);
+- gives one net Refund cost per SKU, so gross losses and credits can't be split.
+Its Ads columns match the campaign export by type (7–13 Dec: SP and SD to the cent; SB is
+not in Sellerboard's ad total), which is a good check of the campaign export's date range.
 
 ## 2. Campaign export (Mon–Sun)
 

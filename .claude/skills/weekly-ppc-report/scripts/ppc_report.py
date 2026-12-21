@@ -1278,6 +1278,8 @@ SKU_LINES = [
     (r"^MCLJ", "Men's Classic Collar", "Black"),
     (r"^WOver", "Women's Oversized Cropped", "Black"),
     (r"^MBikerBL", "Men's Cafe Racer", "Black"), (r"^MBiker", "Men's Cafe Racer", ""),
+    (r"^MQH-Black", "Men's Cafe Racer", "Black Hooded"), (r"^MQH", "Men's Cafe Racer", "Hooded"),  # hooded variant on the Cafe Racer parent, first sale 7–13 Dec
+    (r"^WBlazer", "Women's Leather Blazer", ""),  # WBlazerJB-*: fees only so far
     (r"^MVest-Cognac", "Men's Puffer Vest", "Cognac"), (r"^MVestB-AGray", "Men's Puffer Vest", "Antique Grey"),
     (r"^MVest", "Men's Puffer Vest", ""),
     (r"^W-BikerDChoc", "Women's Cropped Moto", "Dark Chocolate"),
@@ -1326,7 +1328,8 @@ def _col(row, *names):
 def _money(v):
     if v is None:
         return 0.0
-    s = str(v).replace("$", "").replace(",", "").replace("%", "").strip()
+    # Sellerboard's Products export writes thousands with a space ("2 475.04")
+    s = str(v).replace("$", "").replace(",", "").replace("%", "").replace("\u00a0", "").replace("\u202f", "").replace(" ", "").strip()
     try:
         return float(s) if s not in ("", "-") else 0.0
     except ValueError:
@@ -1439,6 +1442,90 @@ def ingest_order_items(path, start, end, notes):
     if daily:
         notes.append("Daily units / sales / avg price: " + "; ".join(
             f"{d:%a %d %b} {u} / ${s_:,.2f} / ${s_ / u:,.2f}" for d, (u, s_) in sorted(daily.items())))
+    ordered = sorted(lines.values(), key=lambda l: (l["sales"] == 0, -l["sales"]))
+    split = [dict(line=k[0], colourway=k[1] or "—", **{kk: (round(vv, 2) if isinstance(vv, float) else vv)
+                                                          for kk, vv in v.items()}) for k, v in colour.items()]
+    return ordered, round(net, 2), split
+
+
+def ingest_sellerboard_products(path, notes):
+    """Sellerboard Dashboard → Products export: one row per SKU for the chosen range. Same money columns as
+    Order Items, but no order number, date or status, so there is no daily curve, no Return / Unshipped status,
+    no channel (except the FBM- SKU prefix) and no return rates by order week."""
+    rows = _read_csv(path)
+    lines, colour = OrderedDict(), OrderedDict()
+    net, fbm, gr, replacements, below, extra, credit = 0.0, [0, 0.0], [], [], [], [], []
+    other = dict(fees_cost=0.0, credits=0.0, cogs=0.0, skus=[])  # rows with no sale or refund
+    for r in rows:
+        sku, title = _col(r, "sku") or "", _col(r, "product") or ""
+        units, refunds = _money(_col(r, "units")), _money(_col(r, "refunds"))
+        sales, rcost = _money(_col(r, "sales")), _money(_col(r, "refund cost"))
+        fees = _money(_col(r, "amazon fees")) + _money(_col(r, "promo")) + _money(_col(r, "shipping"))
+        cogs = _money(_col(r, "cost of goods"))
+        if not any((units, refunds, sales, rcost, fees, cogs)):
+            continue
+        if not units and not refunds and not rcost:
+            # storage-type fees, FBA reimbursements (a fee credit) and the COGS of reimbursed or removed units:
+            # not order activity, and the Order Items export used by earlier packs never carried them
+            other["fees_cost" if fees < 0 else "credits"] += fees; other["cogs"] -= cogs
+            if fees > 0 or cogs:
+                other["skus"].append(f"{sku} fees {fees:+,.2f} COGS {-cogs:,.2f}")
+            continue
+        line, col = sku_line(sku, title)
+        if line is None:
+            line = "UNMAPPED"
+            notes.append(f"SKU {sku!r} matched no product line ({title[:60]}); fix SKU_LINES/TITLE_LINES")
+        L = lines.setdefault(line, dict(name=line, units=0, sales=0.0, cogs=0.0, fees=0.0, refunds=0, refund_cost=0.0))
+        C = colour.setdefault((line, col), dict(units=0, sales=0.0, refunds=0, refund_cost=0.0, returned_in_week=0))
+        L["cogs"] -= cogs; L["fees"] -= fees
+        if units and not sales:
+            replacements.append(f"{sku} x{int(units)} COGS {-cogs:,.2f}")
+        elif units:
+            L["units"] += int(units); L["sales"] += sales
+            C["units"] += int(units); C["sales"] += sales
+            lp = re.search(r"Price:\s*([\d.]+)", title)
+            if lp and not sku.lower().startswith("amzn.gr.") and sales / units < float(lp.group(1)) - 1:
+                below.append((sku, int(units), sales / units, float(lp.group(1))))
+            if sku.upper().startswith("FBM"):
+                fbm[0] += int(units); fbm[1] += sales
+            uc = re.search(r"COG:\s*([\d.]+)", title)
+            if uc and -cogs > units * float(uc.group(1)) + 0.5:  # COGS for more units than were sold
+                extra.append((sku, -cogs - units * float(uc.group(1))))
+            if fees > 0:
+                credit.append(f"{sku} {fees:+,.2f}")
+            if sku.lower().startswith("amzn.gr."):
+                gr.append(f"{sku} x{int(units)} at ${sales:,.2f} (Grade & Resell, COGS {cogs:,.2f})")
+        L["refunds"] += int(refunds); L["refund_cost"] -= rcost
+        C["refunds"] += int(refunds); C["refund_cost"] -= rcost
+        net += rcost
+    for L in lines.values():
+        for k in ("sales", "cogs", "fees", "refund_cost"):
+            L[k] = round(L[k], 2)
+    tot_u = sum(L["units"] for L in lines.values())
+    notes.append("Sellerboard PRODUCTS export (one row per SKU, no order dates or statuses), not Order Items: "
+                 "no daily curve, no units marked Return or Unshipped, no channel except the FBM- SKU prefix, and "
+                 "no return rates by order week (cohorts needs the Order Items export)")
+    notes.append(f"Products: {tot_u} units sold; {sum(int(L['refunds']) for L in lines.values())} refunds processed; "
+                 f"net refund impact ${net:,.2f}")
+    if other["fees_cost"] or other["credits"] or other["cogs"]:
+        notes.append(f"Left out of the product lines (rows with no sale or refund): fees ${-other['fees_cost']:,.2f} "
+                     f"(storage and similar), fee credits +${other['credits']:,.2f} (reimbursements?) and COGS "
+                     f"${other['cogs']:,.2f} on those rows; net ${other['fees_cost'] + other['credits'] - other['cogs']:,.2f}. "
+                     f"Detail: {other['skus']}")
+    if fbm[0]:
+        notes.append(f"FBM- SKUs: {fbm[0]} units, ${fbm[1]:,.2f} (FBM orders on plain SKUs can't be seen in this export)")
+    if replacements:
+        notes.append(f"SKU rows with units but no sales (replacements?), COGS/fees only: {replacements}")
+    if below:
+        notes.append(f"{sum(b[1] for b in below)} of {tot_u} units sold more than $1 below the price in the product "
+                     "title, which is Sellerboard's price at the pull and may postdate the week (average per SKU): " + "; ".join(f"{s} x{u} at ${a:,.2f} vs ${p:,.2f}" for s, u, a, p in below))
+    if extra:
+        notes.append(f"COGS on sold SKUs includes ${sum(e[1] for e in extra):,.2f} beyond units x unit cost "
+                     f"(replacements or reimbursed units): " + ", ".join(f"{s} {e:,.2f}" for s, e in extra))
+    if credit:
+        notes.append("Fee credits netted inside sold SKUs' fees (reimbursements?): " + ", ".join(credit))
+    for g in gr:
+        notes.append(g)
     ordered = sorted(lines.values(), key=lambda l: (l["sales"] == 0, -l["sales"]))
     split = [dict(line=k[0], colourway=k[1] or "—", **{kk: (round(vv, 2) if isinstance(vv, float) else vv)
                                                           for kk, vv in v.items()}) for k, v in colour.items()]
@@ -1617,7 +1704,11 @@ def cmd_ingest(args):
     start = date.fromisoformat(args.week_start)
     end = start + timedelta(days=6)
     notes = []
-    lines, net, split = ingest_order_items(args.order_items, start, end, notes)
+    head = _read_csv(args.order_items)[:1]
+    if head and "order number" not in head[0] and "units" in head[0]:
+        lines, net, split = ingest_sellerboard_products(args.order_items, notes)
+    else:
+        lines, net, split = ingest_order_items(args.order_items, start, end, notes)
     camps = ingest_campaigns(args.campaigns, notes)
     br = ingest_business_report(args.business_report, start, notes)
     out = OrderedDict()
@@ -1693,7 +1784,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     i = sub.add_parser("ingest", help="turn the raw exports into the data half of week.json")
     i.add_argument("--week-start", required=True, help="Monday, YYYY-MM-DD")
-    i.add_argument("--order-items", required=True, help="Sellerboard Order Items CSV")
+    i.add_argument("--order-items", required=True, help="Sellerboard Order Items CSV (or the Dashboard Products export, detected automatically)")
     i.add_argument("--campaigns", required=True, help="Amazon Ads console or Sellerboard campaigns CSV")
     i.add_argument("--business-report", required=True, help="Business Reports (by week) CSV")
     i.add_argument("--out", required=True)
