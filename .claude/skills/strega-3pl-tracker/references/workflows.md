@@ -158,7 +158,7 @@ Customer returns go in the **Returns Log**, never the Movement Log.
 
 ## Tracking status refresh (FBM Handover column K)
 
-1. Collect the tracking numbers from FBM Handover M for undelivered rows (columns since 22-Dec-2026: A # · B order date · C order ID · D carton · E item · F due date (ship-by) · G SKU · H ASIN · I ship to · J carrier · K delivery status · L Claude update · M tracking · N packed ✔ · O handed ✔ · P handover date · Q warehouse remarks · R STREGA note).
+1. Collect the tracking numbers from FBM Handover M for undelivered rows (columns since 22-Dec-2026: A # · B order date · C order ID · D carton · E item · F deliver-by date (latest delivery date; colour rules compare it with the DELIVERED date in K) · G SKU · H ASIN · I ship to · J carrier · K delivery status · L Claude update · M tracking · N packed ✔ · O handed ✔ · P handover date · Q warehouse remarks · R STREGA note).
 2. GOFO (`GFUS…`): run `node <skill>/scripts/gofo_track.js out.json GFUS… GFUS…` from a directory where `require('playwright')` works.
    - From `data.success[]`, read `lastTrackEvent.processContent`, `processDate` (local wall time), `processTimeZoneMapping`, `processCity` and `processProvince`.
    - Numbers listed under `data.fail` have no scans yet; write "Label created – no scan yet · checked dd-Mmm".
