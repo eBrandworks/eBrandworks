@@ -156,14 +156,14 @@ Customer returns go in the **Returns Log**, never the Movement Log.
 3. If the ASIN shows `⚠ ASIN not found`, check it for typos.
 4. **3PL Ledger.** One `Return check & restock` line per batch of returns MUS Trading checks, Qty = jackets, Check it in = `Returns Log rows N–M`. If they go back to FBA, the box is a separate `Carton out` line.
 
-## Tracking status refresh (FBM Handover column J)
+## Tracking status refresh (FBM Handover column K)
 
-1. Collect the tracking numbers from FBM Handover K for undelivered rows.
+1. Collect the tracking numbers from FBM Handover M for undelivered rows (columns since 22-Dec-2026: A # · B order date · C order ID · D carton · E item · F due date (ship-by) · G SKU · H ASIN · I ship to · J carrier · K delivery status · L Claude update · M tracking · N packed ✔ · O handed ✔ · P handover date · Q warehouse remarks · R STREGA note).
 2. GOFO (`GFUS…`): run `node <skill>/scripts/gofo_track.js out.json GFUS… GFUS…` from a directory where `require('playwright')` works.
    - From `data.success[]`, read `lastTrackEvent.processContent`, `processDate` (local wall time), `processTimeZoneMapping`, `processCity` and `processProvince`.
    - Numbers listed under `data.fail` have no scans yet; write "Label created – no scan yet · checked dd-Mmm".
 3. UPS (`1Z…`), USPS (`9…`) and Amazon (`TBA…`) block automated checks. Ask Yasir to paste the statuses.
-4. Write J in the existing style, e.g. `DELIVERED 08-Dec 10:20 am ET – Allentown PA · checked 10-Dec` or `In transit – Ontario CA, 09-Dec 6:02 pm PT · checked 10-Dec`. Colour the cell with repeatCell:
+4. Write K in the existing style, e.g. `DELIVERED 08-Dec 10:20 am ET – Allentown PA · checked 10-Dec` or `In transit – Ontario CA, 09-Dec 6:02 pm PT · checked 10-Dec`. Colour the cell with repeatCell:
    - delivered: green bold;
    - out for delivery: light green;
    - in transit: blue;

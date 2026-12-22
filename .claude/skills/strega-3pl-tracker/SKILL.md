@@ -87,7 +87,7 @@ Carton numbers are the Pulse Fashion sticker numbers and run on from one MIMA â†
 
 The next shipment starts at **83**. Confirm against the Cartons tab, because the last row there is the truth. Ship 54 (sea, Aug-2026) cartons have no numbers.
 
-## Carrier tracking (FBM Handover tab, column J)
+## Carrier tracking (FBM Handover tab, column K; column F = due date since 22-Dec-2026)
 
 - **GOFO:** check live with `scripts/gofo_track.js`. It uses headless Chromium through the tracking page's own search:
   ```

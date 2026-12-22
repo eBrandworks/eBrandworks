@@ -158,7 +158,7 @@ Spreadsheet ID `1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4`. The layout below 
 - K Amount = Qty × Rate + Label cost (`=G×I+J`; a text rate such as "at cost" counts as 0). It shows `TBC` while Qty is blank, or on a `Shipping label (at cost)` line with no label cost. Write new lines with A–G, J, L–O only, after the last filled row, in date order where possible. Status for a new line = `To check`.
 - Ranges run to row 564 since 18-Dec (3PL Billing reads `'3PL Ledger'!$B$5:$B$564`, `$G`, `$K`). Inserting rows inside the range widens them by itself; when lines pass about row 540, widen `$5:$564` in 3PL Billing and in A3, and copy the H:K formulas further down.
 - Column J has month colours (conditional format, `=AND(ISNUMBER($A5),MONTH($A5)=m)`, one rule per month, bold text; legend in the note on J4): Aug gold · Sep purple · Oct orange · Nov green · Dec blue · Jan pink · Feb teal · Mar rose · Apr light yellow · May sky blue · Jun peach · Jul violet.
-- Carrier names follow FBM Handover column I exactly (e.g. `GOFO (ECO)` for the GOFO parcels of 2–12 Dec, `GOFO` from 14-Dec).
+- Carrier names follow FBM Handover column J exactly (e.g. `GOFO (ECO)` for the GOFO parcels of 2–12 Dec, `GOFO` from 14-Dec).
 
 ## 11. Writing to the sheet: practical notes
 
