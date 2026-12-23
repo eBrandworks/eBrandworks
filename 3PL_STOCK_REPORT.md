@@ -289,8 +289,6 @@ Ship 83 (reported on the way 22-Dec) starts at **carton 83**; its carton numbers
       - #109 1Z0GF6850328964384
       - #124 1Z850A77YW48621646: est. 28-Dec.
       - #128 1Z850A77YW98130430
-      - #129 1Z850A77YW42642376: out for delivery 21-Dec.
-      - #132 1Z0GF6850321560608
       - #133 1Z0GF6850316190438
       - #135 1Z850A77YW42374737
       - #136 1Z850A77YW70267541: no scan since Ontario CA 18-Dec.
@@ -300,3 +298,4 @@ Ship 83 (reported on the way 22-Dec) starts at **carton 83**; its carton numbers
       - #131 9334610549500008743326 and #134 9334610549500008744439: in transit.
       - The 16 labels of 19–21 Dec: not scanned (open item 15).
     - **Amazon Shipping:** #56 TBA337364258236: not picked up; Peak Forecast pickup for 23-Dec.
+    - Delivered (ups.com, pasted by STREGA 23-Dec), both before the 24-Dec deliver-by date: #129 (MVest-Cognac-XL, 1Z850A77YW42642376) on 21-Dec at 4:33 pm in Canton TX, and #132 (MBJB-L, 1Z0GF6850321560608) on 22-Dec at 9:49 pm in Amity OR.
