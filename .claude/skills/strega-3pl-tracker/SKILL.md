@@ -22,8 +22,8 @@ If the live sheet and anything you remember (or the saved report) disagree, the 
 
 ## Answering "what's in stock / is this available"
 
-1. Read `Stock by SKU!A6:L91` (column K = in stock now, L = on the way) and `Summary!B5:J8` for the headline numbers.
-2. For cartons, read `Cartons!A3:H89`: the summary in rows 3–4, then one row per carton from row 8 ("Where now" in column G; red rows = sent to FBA or empty).
+1. Read `Stock by SKU!A6:L101` (column K = in stock now, L = on the way) and `Summary!B5:J8` for the headline numbers.
+2. For cartons, read `Cartons!A3:H103`: the summary in rows 3–4, then one row per carton from row 13 ("Where now" in column G; red rows = sent to FBA or empty).
 3. Answer SKU-wise with the ASIN, and give the carton numbers where the units are. Say which cartons are sealed and whole and which are opened. A "≈" count in a carton is an estimate from the orders logged against it, so say that.
 4. For an FBA plan, check every SKU against column K. Then build it from sealed whole cartons first, so MUS Trading doesn't have to open boxes. Use opened cartons only for the remainder. Then show:
    - a box list: box no. · carton · SKU · ASIN · qty · condition · gross kg from the Cartons tab;
@@ -48,8 +48,8 @@ In short, after any movement:
 
 1. **Movement Log:** append rows after the last filled row. Write columns A–D and F–J only (G order ID, H tracking / FBA ID, I carton, J notes); column E (Product) is a pre-filled formula. Write dates as date serial numbers (formatted dd-Mmm-yy).
 2. **Cartons tab, "Where now":** update every carton that shipped, was opened, or arrived. When pieces leave an opened carton, say how many are left ("≈3 MBJB-S left").
-3. **Summary:** add or update the shipments-table row for a shipment, and its data note in B57.
-4. **Stacking Plan:** delete the rows of cartons that left, and add rows for cartons that arrived or came back. Then check the plan's row 43 still says ✔.
+3. **Summary:** add or update the shipments-table row for a shipment, and its data note in B60.
+4. **Stacking Plan:** delete the rows of cartons that left, and add rows for cartons that arrived or came back. Then check the plan's check row (row 46) still says ✔.
 5. **FBM Handover tab:** add the FBM orders here as well.
 6. **3PL Ledger tab (billing):** add the charge line(s) for the movement. See "Billing ledger" in `references/workflows.md`.
 7. **Verify:**
@@ -84,8 +84,10 @@ Carton numbers are the Pulse Fashion sticker numbers and run on from one MIMA �
 | Ship 77 | 76–77 |
 | Ship 79 | 78–80 |
 | Ship 81 | 81–82 |
+| Ship 83 | 83–87 |
+| Ship 84 | 88–90 |
 
-The next shipment starts at **83**. Confirm against the Cartons tab, because the last row there is the truth. Ship 54 (sea, Aug-2026) cartons have no numbers.
+The next shipment starts at **91**. Confirm against the Cartons tab, because the last row there is the truth. Ship 54 (sea, Aug-2026) cartons have no numbers.
 
 ## Carrier tracking (FBM Handover tab, column K; column F = deliver-by date since 22-Dec-2026)
 

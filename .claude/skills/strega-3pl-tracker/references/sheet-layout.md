@@ -48,40 +48,40 @@ Spreadsheet ID `1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4`. The layout below 
   - **I Carton no.**: Pulse Fashion sticker number(s) only, e.g. `5, 6 (10 each)`, `36 (5)` or `TBC`. If someone types `15 · Order 112-… · name · Status` here, move the order ID to G and the rest to J.
   - **J Notes**: buyer first name (city), status and anything else.
 - Cross-check: every FBM row's order ID + SKU should match one FBM Handover row with the same tracking no. (H = Handover K). On 11-Dec-2026 all 66 FBM rows with order IDs matched; the 12-Nov order 114-1626327-7641829 predates the Handover tab.
-- Stock by SKU counts Movement Log rows **5–388** only. Once the log passes about row 370, widen the ranges `'Movement Log'!$F$5:$F$388` (and D, C) in Stock by SKU G:L for every SKU row. Tell Yasir when you do this.
+- Stock by SKU counts Movement Log rows **5–588** only (widened 24-Dec-2026). When the log nears row 560, insert empty rows above row 580 so every range stretches by itself, copy the column E formula and drop-downs into them, and tell Yasir.
 
 ## 3. Stock by SKU (formulas, don't type over)
 
-- Rows 4–5 are headers, SKU rows run 6–90 and **row 91 is TOTAL**. The rows are grouped in product blocks; column B is the product line name that Summary uses.
+- Rows 4–5 are headers, SKU rows run 6–100 and **row 101 is TOTAL** (24-Dec-2026). The rows are grouped in product blocks; column B is the product line name that Summary uses.
 - Columns:
   - A # · B Product · C Colour · D Size · E SKU · F ASIN (FNSKU = ASIN)
   - G Received at 3PL · H Sent to Amazon FBA · I Customer orders · J Adjustments
   - **K IN STOCK AT 3PL NOW** `=G-H-I+J+T` · **L On the way** · M Expected after arrival `=K+L` · N Status
   - **O MUS Trading physical count** (yellow, typed) · P Difference `=O-K`
   - Q–T Returns from the Returns Log (T = returns held at the 3PL, included in K)
-- G, H, I, J and L are `SUMIFS('Movement Log'!$F$5:$F$388, …D…, $E6, …C…, "<type>")`.
+- G, H, I, J and L are `SUMIFS('Movement Log'!$F$5:$F$588, …D…, $E6, …C…, "<type>")`.
 - **To add a new SKU:**
   1. Insert a row inside its product block, not at the end, so the Summary SUMIFS ranges and the TOTAL row pick it up.
   2. Type A–F.
   3. Copy G:T from the row above (copyPaste PASTE_NORMAL keeps the relative `$E` reference).
   4. Renumber column A.
-  5. Check that TOTAL row 91 (now 92) still sums the whole block.
+  5. Check that the TOTAL row still sums the whole block.
   6. If the SKU is new, add it to the Movement Log SKU drop-down validation too.
 
 ## 4. Summary
 
 - **B5:J8 headline**: B5 Received, D5 Sent to FBA, F5 Customer orders, H5 In stock now, J5 On the way (all SUMs of Stock by SKU). Row 6 has captions; **J6 is typed text** describing what is on the way (e.g. "Ships 79 & 81 · cartons 78–82 · dispatched 9-Dec"), so update it when that changes. **J8 is the check**: it must read `✔ adds up`.
-- **Shipments table**: header row 11, data rows 12–24 (as of 10-Dec). The columns are B Shipment · D From → To · E Mode · F Date · G Units · H Status text · I Delivery (`Delivered` / `To be delivered`). This table is typed.
+- **Shipments table**: header row 11, data rows 12–27 (as of 24-Dec). The columns are B Shipment · D From → To · E Mode · F Date · G Units · H Status text · I Delivery (`Delivered` / `To be delivered`). This table is typed.
   - The MCF / FBM row (row 15) holds a running G total of customer orders (it should equal F5) and a status text listing order batches. When you log FBM orders, update both.
-  - **Row 25** is a formula counting MIMA shipments over `$G$12:$G$23` / `$I$12:$I$23` / `$D$12:$D$23`. When you add a shipment row, insert it *inside* that range (above the last row), or widen the formula's ranges so new MIMA rows are counted.
-- **By product line**: header row 27, lines from row 28 (Women Biker (Moto), Men's Bomber, Women's Bomber, Men's Puffer Vest, …) to about row 38. These are formulas: `SUMIFS('Stock by SKU'!…, 'Stock by SKU'!$B$6:$B$90, $B28)`.
-- **B57**: data notes, typed text. Rewrite it when a shipment is added or changed, keeping it short and dated.
+  - **Row 28** is a formula counting MIMA shipments over `$G$12:$G$25` / `$I$12:$I$25` / `$D$12:$D$25`. When you add a shipment row, insert it *inside* that range (above the last row), or widen the formula's ranges so new MIMA rows are counted.
+- **By product line**: header row 30, lines from row 31 (Women Biker (Moto), Men's Bomber, Women's Bomber, Men's Puffer Vest, …) to row 40, TOTAL row 41. These are formulas: `SUMIFS('Stock by SKU'!…, 'Stock by SKU'!$B$6:$B$100, $B31)`.
+- **B60**: data notes, typed text. Rewrite it when a shipment is added or changed, keeping it short and dated.
 
 ## 5. Cartons
 
-- Rows 3–5 (added 11-Dec-2026): summary block, all formulas — A3:B4 cartons with stock at MUS Trading, C4 units in stock (`=Summary!$H$5`), D4 sealed / opened / count pending, E3:F4 empty cartons, G4 cartons sent to Amazon FBA, H4 cartons and pcs on the way (`Summary!$J$5`); row 5 is the legend. They count column G over `$G$8:$G$90` (TOTAL row included so the range stretches when cartons are inserted above TOTAL).
-- Row 7 holds the headers (rows 1–7 frozen); **carton n is at row n + 7** (carton 1 = row 8, carton 82 = row 89). TOTAL is at row 90 (it moves down as cartons are added).
-- **Hot red rows:** a conditional format on A8:H90 fills a row red with white bold text when G starts `Sent to Amazon FBA` or contains `Empty`. So when a carton ships to FBA or its last piece goes, the row turns red by itself once G is updated.
+- Rows 3–5 (added 11-Dec-2026): summary block, all formulas — A3:B4 cartons with stock at MUS Trading, C4 units in stock (`=Summary!$H$5`), D4 sealed / opened / count pending, E3:F4 empty cartons, G4 cartons sent to Amazon FBA, H4 cartons and pcs on the way (`Summary!$J$5`); row 5 is the legend. They count column G over `$G$13:$G$103` (TOTAL row included so the range stretches when cartons are inserted above TOTAL).
+- Row 12 holds the headers; **carton n is at row n + 12** (carton 1 = row 13, carton 90 = row 102). TOTAL is at row 103 (it moves down as cartons are added).
+- **Hot red rows:** a conditional format on A13:H103 fills a row red with white bold text when G starts `Sent to Amazon FBA` or contains `Empty`. So when a carton ships to FBA or its last piece goes, the row turns red by itself once G is updated.
 - Columns: A Carton no. · B Shipment (`Ship 55 · sea`, `Ship 81`, …) · C Contents as marked · D SKU × qty · E Pcs · F Gross kg · **G Where now** · H Notes.
 - "Where now" always starts with one of these, because the TOTAL row and the Stacking Plan count by prefix:
   - `At MUS Trading` (sealed), or `At MUS Trading · opened (…) · ≈N SKU left`
@@ -89,7 +89,7 @@ Spreadsheet ID `1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4`. The layout below 
   - `On the way · Ship 81 (dispatched 9-Dec-2026)`
   - `At MUS Trading · count pending` (cartons 50, 56 and 68 of Ship 55)
   - `At MUS Trading · Empty · opened for FBM (…) · 0 SKU left` when every piece is out (the row turns red; the Stacking Plan shows "Flatten and remove")
-- TOTAL row: B `=COUNTIF(G8:G89,"At MUS Trading*")&" cartons at MUS Trading"` (includes empty ones), E and F are sums, G counts `Sent*` and `On the way*`. When you add carton rows, insert them above TOTAL and widen these ranges.
+- TOTAL row: B `=COUNTIF(G13:G102,"At MUS Trading*")&" cartons at MUS Trading"` (includes empty ones), E and F are sums, G counts `Sent*` and `On the way*`. When you add carton rows, insert them just above the last carton row and rewrite that carton first, so these ranges stretch by themselves.
 - No customer names in "Where now": the Stacking Plan shows this text to warehouse staff. Use the order date instead ("1 out for FBM 10-Dec").
 
 ## 6. Returns Log
@@ -109,8 +109,8 @@ Spreadsheet ID `1JWphktcsPrULngctzwWSDBuKtrSRmhWYe51GXAVEvn4`. The layout below 
 ## 8. Stacking Plan (for MUS Trading staff)
 
 - A2 is the "Revised …" line. Rows 4–12 are the rules. E14 is the max cartons per stack and E15 the number of front stacks; both are yellow and typed by the warehouse.
-- **Stacks table**: header row 18, stacks A1–F2 in rows 19–41, TOTAL row 42, **check row 43** (E43 must start with `✔`). The whole table is formulas.
-- **Carton list**: header row 46, data from row 47, in stacking order. The columns are:
+- **Stacks table**: header row 18, stacks A1–F2 in rows 19–44 (C4 Vest Antique Grey, E6 Biker Cognac and E7 Biker Beige/Black added 24-Dec-2026), TOTAL row 45, **check row 46** (E46 must start with `✔`). The whole table is formulas.
+- **Carton list**: header row 49, data from row 50, in stacking order. The columns are:
 
   | Column | What it holds | Typed or formula |
   |---|---|---|

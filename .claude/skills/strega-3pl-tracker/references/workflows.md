@@ -7,7 +7,7 @@ Read `sheet-layout.md` first for columns and row numbers. Every recipe starts th
 
 Every recipe also ends the same way:
 
-1. Verify Summary J8 reads ✔ and Stacking Plan row 43 reads ✔.
+1. Verify Summary J8 reads ✔ and Stacking Plan row 46 reads ✔.
 2. Refresh `3PL_STOCK_REPORT.md`, then commit and push it.
 
 ## Contents
@@ -77,8 +77,8 @@ Every recipe also ends the same way:
    - A carton emptied into a new box: `Sent to Amazon FBA · … (emptied into box X)`.
 5. **Summary.** Add a shipments-table row:
    - `3PL Ship 05 → FBA | MUS Trading → Amazon FBA | Carrier TBC | 03-Dec-26 | 103 | <plan name> · <pcs> in <boxes> boxes: whole cartons (…) + new boxes from (…) · dispatched … · FBA ID TBC | Delivered`.
-   - Update the B57 data note.
-6. **Stacking Plan.** Delete the rows of whole cartons that left, update K for opened ones, and check that row 43 reads ✔.
+   - Update the B60 data note.
+6. **Stacking Plan.** Delete the rows of whole cartons that left, update K for opened ones, and check that row 46 reads ✔.
 7. **Totals check.** The plan's stated total must equal the sum of its boxes. If the name says 128 but the boxes add to 127, log what is in the boxes and flag it.
 7a. **3PL Ledger.** One `Carton out` line with Qty = boxes that left (whole cartons + new boxes). If any boxes were packed from loose units, add a `Single order to FBA` line with Qty = those loose units and list them per box in Details.
 8. List the FBA shipment ID and tracking as an open item until Yasir gives them. Later, find/replace `FBA ID TBC` in Movement Log H/J, the Cartons G column and the Summary row.
@@ -99,7 +99,7 @@ If a plan was logged but did not ship (e.g. FBA1B0KFBMCN, the 127-pc plan, was r
 
 1. Delete its Movement Log rows.
 2. Set its cartons' "Where now" back to `At MUS Trading`, or to their opened state.
-3. Remove or rewrite its Summary row and the B57 note.
+3. Remove or rewrite its Summary row and the B60 note.
 4. Re-add its cartons to the Stacking Plan.
 5. Then log the shipment that really went.
 6. Mention the cancelled plan in the new shipment's notes ("replaces the 127-pc plan …, which did not ship").
@@ -110,7 +110,7 @@ Cancelling it in Seller Central is Yasir's job; list it as an open item.
 
 **Input**: a MIMA packing list / GSR, Pulse Fashion carton labels, or an email saying it was dispatched.
 
-1. **Carton numbers.** They continue from the last row of the Cartons tab; the next is **83**. Check against the labels.
+1. **Carton numbers.** They continue from the last row of the Cartons tab; the next is **91**. Check against the labels.
 2. **Movement Log.** Add one row per SKU:
    - B: `Ship NN · MIMA → 3PL`
    - C: `On the way to 3PL`
@@ -119,9 +119,9 @@ Cancelling it in Seller Central is Yasir's job; list it as an open item.
    - J: e.g. `Dispatched by MIMA 9-Dec-2026 · invoice …`
 3. **Cartons.**
    - Insert one row per carton above TOTAL, with A–F from the labels and G `On the way · Ship NN (dispatched dd-Mmm-yyyy)`.
-   - Widen the TOTAL formulas' ranges.
+   - Insert them just above the last carton row (then rewrite that carton first and the new ones after it): the TOTAL and summary ranges stretch by themselves.
 4. **Summary.**
-   - Insert a shipments row inside the row-25 formula range: `Ship NN · MIMA → 3PL | MIMA Lahore → MUS Trading | Air/FedEx | Dispatched dd-Mmm-yy | units | On the way · cartons a–b · kg · AWB TBC | To be delivered`.
+   - Insert a shipments row inside the row-28 formula range: `Ship NN · MIMA → 3PL | MIMA Lahore → MUS Trading | Air/FedEx | Dispatched dd-Mmm-yy | units | On the way · cartons a–b · kg · AWB TBC | To be delivered`.
    - Update the J6 caption.
 5. **Warehouse Notice.** Add the shipment row, fix the Total row and update the A2 "Updated …" line.
 6. **Stacking Plan.** Add a carton-list row for each new carton, with its stack code (A1–F2 by style and colour) in A and the carton no. in B. Copy C:J from a neighbour.
@@ -136,7 +136,7 @@ Cancelling it in Seller Central is Yasir's job; list it as an open item.
 3. **Cartons.** Set G to `At MUS Trading`.
 4. **Summary.** Set the shipment row's status to `Delivered to 3PL dd-Mmm · cartons …` and I to `Delivered`. Update the J6 caption.
 5. **Warehouse Notice.** Set the status to `Delivered to MUS Trading (dd-Mmm)`.
-6. **Stacking Plan.** The status follows automatically. Check that row 43 reads ✔.
+6. **Stacking Plan.** The status follows automatically. Check that row 46 reads ✔.
 7. **3PL Ledger.** One `Carton in` line dated the delivery date, Qty = cartons delivered, Details = carton numbers, pcs and kg; Carrier (E) = e.g. `FedEx`; Tracking no. (F) = the AWB (`AWB TBC` until known).
 
 ## Adjustments (counts)
